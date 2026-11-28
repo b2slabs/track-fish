@@ -1,21 +1,21 @@
 {
   "canonicalFishId": "cf:sci:staurogyne-sp",
-  "commonName": "Staurogyne Porto Velho",
+  "commonName": "Staurogyne Bihar",
   "scientificName": "Staurogyne sp.",
   "listings": [
     {
-      "listingId": "glass-aqua:1921994817622",
-      "storeSlug": "glass-aqua",
-      "storeName": "Glass Aqua",
-      "commonName": "Staurogyne Porto Velho",
-      "lastCheckedAt": "2026-11-27T18:45:56.915Z"
-    },
-    {
-      "listingId": "buce-plant:436029161512+7529801449672",
+      "listingId": "buce-plant:436029063208+436029161512+7529801449672",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
-      "commonName": "Staurogyne sp Porto Velho",
-      "lastCheckedAt": "2026-11-27T18:45:29.953Z"
+      "commonName": "Staurogyne Bihar",
+      "lastCheckedAt": "2026-11-28T17:26:27.466Z"
+    },
+    {
+      "listingId": "glass-aqua:1563151597654",
+      "storeSlug": "glass-aqua",
+      "storeName": "Glass Aqua",
+      "commonName": "Staurogyne Bihar",
+      "lastCheckedAt": "2026-11-28T17:26:47.603Z"
     }
   ],
   "events": [
@@ -36,7 +36,7 @@
       "changedFields": [
         "first-observed"
       ],
-      "listingId": "buce-plant:436029161512+7529801449672",
+      "listingId": "buce-plant:436029063208+436029161512+7529801449672",
       "storeSlug": "buce-plant"
     },
     {
@@ -57,17 +57,17 @@
         "price",
         "variants"
       ],
-      "listingId": "buce-plant:436029161512+7529801449672",
+      "listingId": "buce-plant:436029063208+436029161512+7529801449672",
       "storeSlug": "buce-plant"
     },
     {
-      "observedAt": "2026-11-20T06:27:50.853Z",
+      "observedAt": "2026-11-20T06:27:47.109Z",
       "price": 8.99,
       "currency": "USD",
       "available": false,
       "variants": [
         {
-          "id": "19438447919190",
+          "id": "3736421826600",
           "label": "Title",
           "price": 8.99,
           "available": false
@@ -77,7 +77,33 @@
       "changedFields": [
         "first-observed"
       ],
-      "listingId": "glass-aqua:1921994817622",
+      "listingId": "buce-plant:436029063208+436029161512+7529801449672",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-11-20T06:27:50.853Z",
+      "price": 8.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "40212473413718",
+          "label": "POTTED",
+          "price": 8.99,
+          "available": false
+        },
+        {
+          "id": "40212473479254",
+          "label": "TISSUE CULTURE",
+          "price": 9.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "first-observed"
+      ],
+      "listingId": "glass-aqua:1563151597654",
       "storeSlug": "glass-aqua"
     },
     {
@@ -103,7 +129,7 @@
       "changedFields": [
         "variants"
       ],
-      "listingId": "buce-plant:436029161512+7529801449672",
+      "listingId": "buce-plant:436029063208+436029161512+7529801449672",
       "storeSlug": "buce-plant"
     },
     {
@@ -130,17 +156,17 @@
         "available",
         "variants"
       ],
-      "listingId": "buce-plant:436029161512+7529801449672",
+      "listingId": "buce-plant:436029063208+436029161512+7529801449672",
       "storeSlug": "buce-plant"
     },
     {
-      "observedAt": "2026-11-24T20:01:09.812Z",
+      "observedAt": "2026-11-24T20:00:42.767Z",
       "price": 8.99,
       "currency": "USD",
       "available": true,
       "variants": [
         {
-          "id": "19438447919190",
+          "id": "3736421826600",
           "label": "Title",
           "price": 8.99,
           "available": true
@@ -151,8 +177,67 @@
         "available",
         "variants"
       ],
-      "listingId": "glass-aqua:1921994817622",
+      "listingId": "buce-plant:436029063208+436029161512+7529801449672",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-11-24T20:01:09.812Z",
+      "price": 8.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "40212473413718",
+          "label": "POTTED",
+          "price": 8.99,
+          "available": true
+        },
+        {
+          "id": "40212473479254",
+          "label": "TISSUE CULTURE",
+          "price": 9.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "listingId": "glass-aqua:1563151597654",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-11-28T17:26:27.466Z",
+      "price": 8.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "42613138555080",
+          "label": "Staurogyne Bihar Aquatic Farmer Tissue Culture",
+          "price": 9.99,
+          "available": false
+        },
+        {
+          "id": "3736421990440",
+          "label": "Staurogyne sp Porto Velho",
+          "price": 8.99,
+          "available": true
+        },
+        {
+          "id": "3736421826600",
+          "label": "Staurogyne Bihar",
+          "price": 8.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "listingId": "buce-plant:436029063208+436029161512+7529801449672",
+      "storeSlug": "buce-plant"
     }
   ]
 }

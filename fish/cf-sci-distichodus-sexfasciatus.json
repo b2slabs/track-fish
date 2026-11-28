@@ -8,21 +8,21 @@
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Six-Barred Distichodus (Distichodus sexfasciatus)",
-      "lastCheckedAt": "2026-11-27T18:43:05.978Z"
+      "lastCheckedAt": "2026-11-28T17:24:38.710Z"
     },
     {
       "listingId": "monster-aquarium:7070349197521",
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Six Banded Distichidus (Distichidus Sexfasciatus)",
-      "lastCheckedAt": "2026-11-27T18:43:36.325Z"
+      "lastCheckedAt": "2026-11-28T17:25:02.103Z"
     },
     {
       "listingId": "aqua-imports:71967",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Six Banded Distichodus (Distichodus sexfasciatus)",
-      "lastCheckedAt": "2026-11-27T18:46:57.002Z"
+      "lastCheckedAt": "2026-11-28T17:27:32.354Z"
     }
   ],
   "events": [
@@ -181,6 +181,51 @@
       ],
       "listingId": "aqua-imports:71967",
       "storeSlug": "aqua-imports"
+    },
+    {
+      "observedAt": "2026-11-28T17:25:02.103Z",
+      "price": 53.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "41127947501777",
+          "label": "1.5-2.5”",
+          "price": 19.99,
+          "available": false
+        },
+        {
+          "id": "43559758364881",
+          "label": "3-3.5”",
+          "price": 53.99,
+          "available": true
+        },
+        {
+          "id": "43604494745809",
+          "label": "4-5”",
+          "price": 80,
+          "available": true
+        },
+        {
+          "id": "41363341115601",
+          "label": "6-7”",
+          "price": 149.99,
+          "available": false
+        },
+        {
+          "id": "43604491141329",
+          "label": "5-6”",
+          "price": 19.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-27T18:43:36.325Z",
+      "listingId": "monster-aquarium:7070349197521",
+      "storeSlug": "monster-aquarium"
     }
   ]
 }

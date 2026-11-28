@@ -8,21 +8,21 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Green Swordtail",
-      "lastCheckedAt": "2026-11-27T18:44:37.293Z"
+      "lastCheckedAt": "2026-11-28T17:25:48.017Z"
     },
     {
       "listingId": "imperial-tropicals:8397993935155",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Green Swordtail",
-      "lastCheckedAt": "2026-11-27T18:45:07.523Z"
+      "lastCheckedAt": "2026-11-28T17:26:10.509Z"
     },
     {
       "listingId": "aqua-imports:119081+154425+68423",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Wild Type Green Swordtail (Xiphophorus hellerii)",
-      "lastCheckedAt": "2026-11-27T18:46:57.002Z"
+      "lastCheckedAt": "2026-11-28T17:27:32.354Z"
     },
     {
       "listingId": "aquarium-fish:10436233363755",
@@ -36,7 +36,7 @@
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Wild Type Green Swordtail",
-      "lastCheckedAt": "2026-11-27T18:46:20.969Z"
+      "lastCheckedAt": "2026-11-28T17:27:05.811Z"
     }
   ],
   "events": [
@@ -645,6 +645,45 @@
       "confirmedSameUntil": "2026-11-27T04:39:04.942Z",
       "listingId": "nu-aqua-shop:10284271010108",
       "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-11-28T17:26:10.509Z",
+      "price": 3.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "45611770118451",
+          "label": "1-2\" Female",
+          "price": 3.99,
+          "available": false
+        },
+        {
+          "id": "45611770085683",
+          "label": "1-2\" Male",
+          "price": 3.99,
+          "available": true
+        },
+        {
+          "id": "45611770151219",
+          "label": "1-2” Trio (1 Male, 2 Female)",
+          "price": 9.99,
+          "available": true
+        },
+        {
+          "id": "45611770183987",
+          "label": "(10 Pack) 1-2\" Mixed Sex",
+          "price": 29.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-27T18:45:07.523Z",
+      "listingId": "imperial-tropicals:8397993935155",
+      "storeSlug": "imperial-tropicals"
     }
   ]
 }

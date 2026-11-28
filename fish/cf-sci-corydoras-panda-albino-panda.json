@@ -8,14 +8,14 @@
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Albino Panda Cory (Corydoras panda)",
-      "lastCheckedAt": "2026-11-27T18:43:36.325Z"
+      "lastCheckedAt": "2026-11-28T17:25:02.103Z"
     },
     {
       "listingId": "aquatic-arts:15555685253487",
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Albino Panda Cory (Hoplisoma panda)",
-      "lastCheckedAt": "2026-11-27T18:43:05.978Z"
+      "lastCheckedAt": "2026-11-28T17:24:38.710Z"
     }
   ],
   "events": [
@@ -55,6 +55,39 @@
       "type": "change",
       "changedFields": [
         "first-observed"
+      ],
+      "listingId": "aquatic-arts:15555685253487",
+      "storeSlug": "aquatic-arts"
+    },
+    {
+      "observedAt": "2026-11-28T17:24:38.710Z",
+      "price": 56.4,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "68316805497199",
+          "label": "School of 3 (Tank Bred)",
+          "price": 56.4,
+          "available": false
+        },
+        {
+          "id": "68316805529967",
+          "label": "School of 6 (Tank Bred)",
+          "price": 88.99,
+          "available": false
+        },
+        {
+          "id": "68316805562735",
+          "label": "School of 9 (Tank Bred)",
+          "price": 112.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
       ],
       "listingId": "aquatic-arts:15555685253487",
       "storeSlug": "aquatic-arts"

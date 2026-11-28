@@ -8,14 +8,14 @@
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Tiger Parrot (Amphilophus citrinellus x Paraneetroplus synspilus)",
-      "lastCheckedAt": "2026-11-27T18:43:36.325Z"
+      "lastCheckedAt": "2026-11-28T17:25:02.103Z"
     },
     {
       "listingId": "global-exoticquatics:10249362833600",
       "storeSlug": "global-exoticquatics",
       "storeName": "Global Exoticquatics",
       "commonName": "Tiger Parrot",
-      "lastCheckedAt": "2026-11-27T18:46:13.557Z"
+      "lastCheckedAt": "2026-11-28T17:27:00.192Z"
     }
   ],
   "events": [
@@ -85,6 +85,40 @@
       ],
       "listingId": "global-exoticquatics:10249362833600",
       "storeSlug": "global-exoticquatics"
+    },
+    {
+      "observedAt": "2026-11-28T17:25:02.103Z",
+      "price": 45,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "43604160872657",
+          "label": "3” Red",
+          "price": 45,
+          "available": true
+        },
+        {
+          "id": "40978854543569",
+          "label": "4-5” Red",
+          "price": 65,
+          "available": true
+        },
+        {
+          "id": "40978856771793",
+          "label": "4-5” Yellow",
+          "price": 65,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-27T18:43:36.325Z",
+      "listingId": "monster-aquarium:7007730237649",
+      "storeSlug": "monster-aquarium"
     }
   ]
 }

@@ -8,21 +8,21 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Ludwigia inclinata 'Cuba' - Tissue Culture",
-      "lastCheckedAt": "2026-11-27T18:44:37.293Z"
+      "lastCheckedAt": "2026-11-28T17:25:48.017Z"
     },
     {
       "listingId": "buce-plant:436007370792+9364108301",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Ludwigia Inclinata",
-      "lastCheckedAt": "2026-11-27T18:45:29.953Z"
+      "lastCheckedAt": "2026-11-28T17:26:27.466Z"
     },
     {
       "listingId": "aqua-imports:114197+60082",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Ludwigia inclinata",
-      "lastCheckedAt": "2026-11-27T18:46:57.002Z"
+      "lastCheckedAt": "2026-11-28T17:27:32.354Z"
     },
     {
       "listingId": "buce-plant:436007370792",
@@ -36,7 +36,7 @@
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Ludwigia Inclinata",
-      "lastCheckedAt": "2026-11-27T18:45:56.915Z"
+      "lastCheckedAt": "2026-11-28T17:26:47.603Z"
     }
   ],
   "events": [
@@ -390,6 +390,75 @@
       "confirmedSameUntil": "2026-11-27T04:38:13.782Z",
       "listingId": "buce-plant:436007370792+9364108301",
       "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-11-28T17:26:27.466Z",
+      "price": 6.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "3736255856680",
+          "label": "Lead Bunch",
+          "price": 9.99,
+          "available": false
+        },
+        {
+          "id": "12398342766673",
+          "label": "3 Bunches + 1 Free",
+          "price": 29.99,
+          "available": false
+        },
+        {
+          "id": "34247062413",
+          "label": "Bunch",
+          "price": 6.99,
+          "available": false
+        },
+        {
+          "id": "12396589121617",
+          "label": "3 Bunches + 1 Free",
+          "price": 20.97,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "listingId": "buce-plant:436007370792+9364108301",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-11-28T17:26:47.603Z",
+      "price": 6.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "29830419775574",
+          "label": "Ludwigia Inclinata Twister",
+          "price": 9.99,
+          "available": false
+        },
+        {
+          "id": "5278579851296",
+          "label": "Ludwigia Inclinata",
+          "price": 6.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-27T18:45:56.915Z",
+      "listingId": "glass-aqua:4027151351894+434996674592",
+      "storeSlug": "glass-aqua"
     }
   ]
 }

@@ -8,14 +8,14 @@
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Orange Hatchet",
-      "lastCheckedAt": "2026-11-27T18:46:20.969Z"
+      "lastCheckedAt": "2026-11-28T17:27:05.811Z"
     },
     {
       "listingId": "aqua-imports:133189",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Orange Hatchet Danio (Neochela dadiburjori)",
-      "lastCheckedAt": "2026-11-27T18:46:57.002Z"
+      "lastCheckedAt": "2026-11-28T17:27:32.354Z"
     }
   ],
   "events": [
@@ -80,6 +80,28 @@
       "confirmedSameUntil": "2026-11-27T04:39:04.942Z",
       "listingId": "nu-aqua-shop:10006358753596",
       "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-11-28T17:27:32.354Z",
+      "price": 4.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "133189",
+          "label": "Default",
+          "price": 4.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-27T18:46:57.002Z",
+      "listingId": "aqua-imports:133189",
+      "storeSlug": "aqua-imports"
     }
   ]
 }
