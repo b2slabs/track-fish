@@ -8,70 +8,70 @@
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Ember Tetra",
-      "lastCheckedAt": "2026-11-28T17:27:05.811Z"
+      "lastCheckedAt": "2026-11-29T17:32:06.848Z"
     },
     {
       "listingId": "monster-aquarium:6970076823761",
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Ember Tetra (Hyphessobrycon amandae)",
-      "lastCheckedAt": "2026-11-28T17:25:02.103Z"
+      "lastCheckedAt": "2026-11-29T17:29:26.606Z"
     },
     {
       "listingId": "aquahuna:1710192853035",
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "Ember Tetra",
-      "lastCheckedAt": "2026-11-28T17:25:13.614Z"
+      "lastCheckedAt": "2026-11-29T17:29:41.611Z"
     },
     {
       "listingId": "ck-fish-world:8150006235351",
       "storeSlug": "ck-fish-world",
       "storeName": "CK Fish World",
       "commonName": "Ember Tetra",
-      "lastCheckedAt": "2026-11-28T17:25:23.237Z"
+      "lastCheckedAt": "2026-11-29T17:29:54.014Z"
     },
     {
       "listingId": "shrimpy-business:6715916910677",
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Ember Tetra (Tank-Bred)",
-      "lastCheckedAt": "2026-11-28T17:25:30.626Z"
+      "lastCheckedAt": "2026-11-29T17:30:03.673Z"
     },
     {
       "listingId": "imperial-tropicals:8398116192563",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Ember Tetra",
-      "lastCheckedAt": "2026-11-28T17:26:10.509Z"
+      "lastCheckedAt": "2026-11-29T17:30:55.143Z"
     },
     {
       "listingId": "aquarium-fish:777268559991+9203721011499",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Ember Tetra",
-      "lastCheckedAt": "2026-11-28T17:25:48.017Z"
+      "lastCheckedAt": "2026-11-29T17:30:26.261Z"
     },
     {
       "listingId": "flip-aquatics:458254254120",
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Ember Tetra | Hyphessobrycon Amandae",
-      "lastCheckedAt": "2026-11-28T17:25:36.043Z"
+      "lastCheckedAt": "2026-11-29T17:30:10.804Z"
     },
     {
       "listingId": "dans-fish:10127102312746",
       "storeSlug": "dans-fish",
       "storeName": "Dan's Fish",
       "commonName": "Ember Tetra",
-      "lastCheckedAt": "2026-11-28T17:27:17.650Z"
+      "lastCheckedAt": "2026-11-29T17:32:22.085Z"
     },
     {
       "listingId": "aqua-imports:42664",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Ember Tetra (Hyphessobrycon amandae)",
-      "lastCheckedAt": "2026-11-28T17:27:32.354Z"
+      "lastCheckedAt": "2026-11-29T17:32:41.818Z"
     }
   ],
   "events": [
@@ -1681,6 +1681,74 @@
       "confirmedSameUntil": "2026-11-27T04:39:04.942Z",
       "listingId": "nu-aqua-shop:10006315860284",
       "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-11-29T17:30:10.804Z",
+      "price": 5.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "31441152082022",
+          "label": "Imported / 1 Fish",
+          "price": 5.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-28T17:25:36.043Z",
+      "listingId": "flip-aquatics:458254254120",
+      "storeSlug": "flip-aquatics"
+    },
+    {
+      "observedAt": "2026-11-29T17:30:55.143Z",
+      "price": 26.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "48927499813171",
+          "label": "(3 Pack) 0.25-0.5\" Unsexed Captive Bred",
+          "price": 8.99,
+          "available": false
+        },
+        {
+          "id": "45612140626227",
+          "label": "(10 Pack) 0.25-0.5\" Unsexed Captive Bred",
+          "price": 26.99,
+          "available": true
+        },
+        {
+          "id": "51837498425651",
+          "label": "1-2\" Unsexed Wild Caught Rio Guapore",
+          "price": 24.99,
+          "available": false
+        },
+        {
+          "id": "51837501800755",
+          "label": "(10 Pack) 1-2\" Unsexed Wild Caught Rio Guapore",
+          "price": 224.99,
+          "available": false
+        },
+        {
+          "id": "68083247153459",
+          "label": "BOGO · (3 Pack) 0.25-0.5\" Unsexed Captive Bred · 2 packs",
+          "price": 8.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-28T17:26:10.509Z",
+      "listingId": "imperial-tropicals:8398116192563",
+      "storeSlug": "imperial-tropicals"
     }
   ]
 }

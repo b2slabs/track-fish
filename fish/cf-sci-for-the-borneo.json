@@ -8,21 +8,21 @@
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Borneo Sucker Loach",
-      "lastCheckedAt": "2026-11-28T17:25:36.043Z"
+      "lastCheckedAt": "2026-11-29T17:30:10.804Z"
     },
     {
       "listingId": "imperial-tropicals:8398138605875",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Borneo Sucker Loach",
-      "lastCheckedAt": "2026-11-28T17:26:10.509Z"
+      "lastCheckedAt": "2026-11-29T17:30:55.143Z"
     },
     {
       "listingId": "aqua-imports:220512",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Borneo Sucker Loach (Gastromyzon ctenocephalus)",
-      "lastCheckedAt": "2026-11-28T17:27:32.354Z"
+      "lastCheckedAt": "2026-11-29T17:32:41.818Z"
     }
   ],
   "events": [
@@ -398,6 +398,58 @@
       "type": "change",
       "changedFields": [
         "price",
+        "variants"
+      ],
+      "listingId": "imperial-tropicals:8398138605875",
+      "storeSlug": "imperial-tropicals"
+    },
+    {
+      "observedAt": "2026-11-29T17:30:55.143Z",
+      "price": 5.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "67838564434227",
+          "label": "0.5-1” Unsexed",
+          "price": 5.99,
+          "available": false
+        },
+        {
+          "id": "67838568366387",
+          "label": "(10 Pack) 0.5-1” Unsexed",
+          "price": 53.99,
+          "available": false
+        },
+        {
+          "id": "45612191711539",
+          "label": "1-2” Unsexed",
+          "price": 7.99,
+          "available": false
+        },
+        {
+          "id": "67838531469619",
+          "label": "(10 Pack) 1-2” Unsexed",
+          "price": 69.99,
+          "available": false
+        },
+        {
+          "id": "67838569709875",
+          "label": "2-3” Unsexed",
+          "price": 11.99,
+          "available": false
+        },
+        {
+          "id": "68077297566003",
+          "label": "BOGO · 1-2” Unsexed · 2 fish",
+          "price": 7.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
         "variants"
       ],
       "listingId": "imperial-tropicals:8398138605875",

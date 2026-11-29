@@ -8,21 +8,21 @@
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "Black Galaxy Shrimp Mix",
-      "lastCheckedAt": "2026-11-28T17:25:13.614Z"
+      "lastCheckedAt": "2026-11-29T17:29:41.611Z"
     },
     {
       "listingId": "aquatic-arts:6658640117846",
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Black Galaxy Pinto Shrimp (Caridina cantonensis, A Grade), Tank-Bred",
-      "lastCheckedAt": "2026-11-28T17:24:38.710Z"
+      "lastCheckedAt": "2026-11-29T17:28:56.783Z"
     },
     {
       "listingId": "shrimpy-business:4532625145941",
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Black Galaxy Pinto Shrimp",
-      "lastCheckedAt": "2026-11-28T17:25:30.626Z"
+      "lastCheckedAt": "2026-11-29T17:30:03.673Z"
     }
   ],
   "events": [
@@ -222,6 +222,46 @@
       ],
       "listingId": "aquatic-arts:6658640117846",
       "storeSlug": "aquatic-arts"
+    },
+    {
+      "observedAt": "2026-11-29T17:30:03.673Z",
+      "price": 45,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "31811659989077",
+          "label": "3 Shrimp",
+          "price": 45,
+          "available": false
+        },
+        {
+          "id": "31782440534101",
+          "label": "6 Shrimp",
+          "price": 80.95,
+          "available": false
+        },
+        {
+          "id": "51662854062370",
+          "label": "12 Shrimp",
+          "price": 152.95,
+          "available": false
+        },
+        {
+          "id": "51662854095138",
+          "label": "24 Shrimp",
+          "price": 287.95,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-28T17:25:30.626Z",
+      "listingId": "shrimpy-business:4532625145941",
+      "storeSlug": "shrimpy-business"
     }
   ]
 }

@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Echinodorus Rose",
-      "lastCheckedAt": "2026-11-28T17:26:27.466Z"
+      "lastCheckedAt": "2026-11-29T17:31:17.165Z"
     },
     {
       "listingId": "glass-aqua:1942760783958",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Echinodorus Rose",
-      "lastCheckedAt": "2026-11-28T17:26:47.603Z"
+      "lastCheckedAt": "2026-11-29T17:31:43.096Z"
     }
   ],
   "events": [
@@ -58,6 +58,28 @@
       ],
       "listingId": "glass-aqua:1942760783958",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-11-29T17:31:17.165Z",
+      "price": 6.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "34229123533",
+          "label": "Title",
+          "price": 6.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-28T17:26:27.466Z",
+      "listingId": "buce-plant:9362821133",
+      "storeSlug": "buce-plant"
     }
   ]
 }

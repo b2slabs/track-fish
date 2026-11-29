@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "UNS Drop Checker",
-      "lastCheckedAt": "2026-11-28T17:26:27.466Z"
+      "lastCheckedAt": "2026-11-29T17:31:17.165Z"
     },
     {
       "listingId": "glass-aqua:6926529691734",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "UNS Drop Checker",
-      "lastCheckedAt": "2026-11-28T17:26:47.603Z"
+      "lastCheckedAt": "2026-11-29T17:31:43.096Z"
     }
   ],
   "events": [
@@ -74,6 +74,66 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "glass-aqua:6926529691734",
+      "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-11-29T17:31:17.165Z",
+      "price": 13.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "42885159387336",
+          "label": "SD",
+          "price": 13.99,
+          "available": false
+        },
+        {
+          "id": "42885159420104",
+          "label": "HD",
+          "price": 13.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-28T17:26:27.466Z",
+      "listingId": "buce-plant:7600788078792",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-11-29T17:31:43.096Z",
+      "price": 7.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "40398026702934",
+          "label": "HD",
+          "price": 13.99,
+          "available": true
+        },
+        {
+          "id": "40398026670166",
+          "label": "SD",
+          "price": 13.99,
+          "available": false
+        },
+        {
+          "id": "40398220886102",
+          "label": "30ML Solution Refill",
+          "price": 7.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-28T17:26:47.603Z",
       "listingId": "glass-aqua:6926529691734",
       "storeSlug": "glass-aqua"
     }

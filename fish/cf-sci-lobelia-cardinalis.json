@@ -8,70 +8,70 @@
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Lobelia Cardinalis",
-      "lastCheckedAt": "2026-11-28T17:26:47.603Z"
+      "lastCheckedAt": "2026-11-29T17:31:43.096Z"
     },
     {
       "listingId": "aquarium-fish:8452031185195",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Cardinal Plant",
-      "lastCheckedAt": "2026-11-28T17:25:48.017Z"
+      "lastCheckedAt": "2026-11-29T17:30:26.261Z"
     },
     {
       "listingId": "daku-aquatics:8741038915802",
       "storeSlug": "daku-aquatics",
       "storeName": "Daku Aquatics",
       "commonName": "Cardinal Plant",
-      "lastCheckedAt": "2026-11-28T17:26:25.502Z"
+      "lastCheckedAt": "2026-11-29T17:31:14.546Z"
     },
     {
       "listingId": "nu-aqua-shop:10127078457660",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Cardinal Plant",
-      "lastCheckedAt": "2026-11-28T17:27:05.811Z"
+      "lastCheckedAt": "2026-11-29T17:32:06.848Z"
     },
     {
       "listingId": "buce-plant:1333687353425+8844214413",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Lobelia Cardinalis",
-      "lastCheckedAt": "2026-11-28T17:26:27.466Z"
+      "lastCheckedAt": "2026-11-29T17:31:17.165Z"
     },
     {
       "listingId": "shrimpy-business:10430573609250",
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Crimson Current Plant Bundle",
-      "lastCheckedAt": "2026-11-28T17:25:30.626Z"
+      "lastCheckedAt": "2026-11-29T17:30:03.673Z"
     },
     {
       "listingId": "shrimpy-business:10351541879074",
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Cardinal Plant (Lobelia cardinals)",
-      "lastCheckedAt": "2026-11-28T17:25:30.626Z"
+      "lastCheckedAt": "2026-11-29T17:30:03.673Z"
     },
     {
       "listingId": "flip-aquatics:7034763214950",
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Cardinal Plant | Lobelia cardinalis",
-      "lastCheckedAt": "2026-11-28T17:25:36.043Z"
+      "lastCheckedAt": "2026-11-29T17:30:10.804Z"
     },
     {
       "listingId": "aquatic-arts:1346970615894+14661433524591+14686559306095+1923350331478+8015433957655",
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Stem Plant Bouquet, bunched",
-      "lastCheckedAt": "2026-11-28T17:24:38.710Z"
+      "lastCheckedAt": "2026-11-29T17:28:56.783Z"
     },
     {
       "listingId": "aqua-imports:70159",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Cardinal Plant (Lobelia cardinalis)",
-      "lastCheckedAt": "2026-11-28T17:27:32.354Z"
+      "lastCheckedAt": "2026-11-29T17:32:41.818Z"
     }
   ],
   "events": [
@@ -1442,6 +1442,73 @@
       "confirmedSameUntil": "2026-11-27T18:45:29.953Z",
       "listingId": "buce-plant:1333687353425+8844214413",
       "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-11-29T17:31:17.165Z",
+      "price": 9.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "12249035604049",
+          "label": "Lobelia Cardinalis UNS Tissue Culture",
+          "price": 9.99,
+          "available": true
+        },
+        {
+          "id": "30382455565",
+          "label": "Pot",
+          "price": 6.99,
+          "available": false
+        },
+        {
+          "id": "12425331310673",
+          "label": "3 Pot Package",
+          "price": 18.9,
+          "available": false
+        },
+        {
+          "id": "12425331343441",
+          "label": "5 Pot Package",
+          "price": 26.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "listingId": "buce-plant:1333687353425+8844214413",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-11-29T17:31:43.096Z",
+      "price": 9.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "43416179998806",
+          "label": "Potted",
+          "price": 6.99,
+          "available": false
+        },
+        {
+          "id": "43416180031574",
+          "label": "UNS Tissue Culture - Regular",
+          "price": 9.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-28T17:26:47.603Z",
+      "listingId": "glass-aqua:1341637558358",
+      "storeSlug": "glass-aqua"
     }
   ]
 }

@@ -8,49 +8,49 @@
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Koi Sanke Swordtail (Xiphophorus helleri), Tank-Bred",
-      "lastCheckedAt": "2026-11-28T17:24:38.710Z"
+      "lastCheckedAt": "2026-11-29T17:28:56.783Z"
     },
     {
       "listingId": "aquahuna:4165028905003",
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "Koi Swordtail",
-      "lastCheckedAt": "2026-11-28T17:25:13.614Z"
+      "lastCheckedAt": "2026-11-29T17:29:41.611Z"
     },
     {
       "listingId": "imperial-tropicals:9370657161523",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Sanke Koi Swordtail",
-      "lastCheckedAt": "2026-11-28T17:26:10.509Z"
+      "lastCheckedAt": "2026-11-29T17:30:55.143Z"
     },
     {
       "listingId": "nu-aqua-shop:10006357934396",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Koi Swordtails",
-      "lastCheckedAt": "2026-11-28T17:27:05.811Z"
+      "lastCheckedAt": "2026-11-29T17:32:06.848Z"
     },
     {
       "listingId": "shrimpy-business:9751495901474+9797207982370",
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Sanke Koi Swordtail",
-      "lastCheckedAt": "2026-11-28T17:25:30.626Z"
+      "lastCheckedAt": "2026-11-29T17:30:03.673Z"
     },
     {
       "listingId": "flip-aquatics:7741803724902",
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Sanke Koi Swordtail | Xiphophorus Helleri",
-      "lastCheckedAt": "2026-11-28T17:25:36.043Z"
+      "lastCheckedAt": "2026-11-29T17:30:10.804Z"
     },
     {
       "listingId": "aqua-imports:118437+57425",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Sanke Koi Swordtail (Xiphophorus helleri)",
-      "lastCheckedAt": "2026-11-28T17:27:32.354Z"
+      "lastCheckedAt": "2026-11-29T17:32:41.818Z"
     }
   ],
   "events": [
@@ -1190,6 +1190,98 @@
       "confirmedSameUntil": "2026-11-27T04:39:04.942Z",
       "listingId": "nu-aqua-shop:10006357934396",
       "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-11-29T17:30:03.673Z",
+      "price": 6.25,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "50149125587234",
+          "label": "2 Fish",
+          "price": 11.5,
+          "available": false
+        },
+        {
+          "id": "50149125620002",
+          "label": "4 Fish",
+          "price": 20.95,
+          "available": false
+        },
+        {
+          "id": "51662837547298",
+          "label": "8 Fish",
+          "price": 38.95,
+          "available": false
+        },
+        {
+          "id": "51662837580066",
+          "label": "16 Fish",
+          "price": 73.95,
+          "available": false
+        },
+        {
+          "id": "50000151871778",
+          "label": "1 Fish",
+          "price": 6.25,
+          "available": false
+        },
+        {
+          "id": "50000151904546",
+          "label": "3 Fish",
+          "price": 16.95,
+          "available": false
+        },
+        {
+          "id": "51662838530338",
+          "label": "6 Fish",
+          "price": 31.95,
+          "available": false
+        },
+        {
+          "id": "51662838563106",
+          "label": "12 Fish",
+          "price": 59.95,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-28T17:25:30.626Z",
+      "listingId": "shrimpy-business:9751495901474+9797207982370",
+      "storeSlug": "shrimpy-business"
+    },
+    {
+      "observedAt": "2026-11-29T17:32:41.818Z",
+      "price": 5.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "118437",
+          "label": "Default",
+          "price": 5.99,
+          "available": true
+        },
+        {
+          "id": "57425",
+          "label": "Default",
+          "price": 6.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-28T17:27:32.354Z",
+      "listingId": "aqua-imports:118437+57425",
+      "storeSlug": "aqua-imports"
     }
   ]
 }

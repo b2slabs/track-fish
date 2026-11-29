@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Echinodorus Grandifolius",
-      "lastCheckedAt": "2026-11-28T17:26:27.466Z"
+      "lastCheckedAt": "2026-11-29T17:31:17.165Z"
     },
     {
       "listingId": "glass-aqua:7868307800150",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Echinodorus Grandiflorus",
-      "lastCheckedAt": "2026-11-28T17:26:47.603Z"
+      "lastCheckedAt": "2026-11-29T17:31:43.096Z"
     }
   ],
   "events": [
@@ -142,6 +142,50 @@
       ],
       "listingId": "buce-plant:29033889805",
       "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-11-29T17:31:17.165Z",
+      "price": 7.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "200295317517",
+          "label": "Title",
+          "price": 7.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-28T17:26:27.466Z",
+      "listingId": "buce-plant:29033889805",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-11-29T17:31:43.096Z",
+      "price": 7.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "44673664122966",
+          "label": "Title",
+          "price": 7.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-28T17:26:47.603Z",
+      "listingId": "glass-aqua:7868307800150",
+      "storeSlug": "glass-aqua"
     }
   ]
 }

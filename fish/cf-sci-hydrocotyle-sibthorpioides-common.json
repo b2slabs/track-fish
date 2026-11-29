@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Hydrocotyle Sibthorpioides",
-      "lastCheckedAt": "2026-11-28T17:26:27.466Z"
+      "lastCheckedAt": "2026-11-29T17:31:17.165Z"
     },
     {
       "listingId": "glass-aqua:11277471879",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Hydrocotyle Sibthorpioides",
-      "lastCheckedAt": "2026-11-28T17:26:47.603Z"
+      "lastCheckedAt": "2026-11-29T17:31:43.096Z"
     }
   ],
   "events": [
@@ -212,6 +212,41 @@
         "price",
         "variants"
       ],
+      "listingId": "glass-aqua:11277471879",
+      "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-11-29T17:31:43.096Z",
+      "price": 7.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "52738875527",
+          "label": "UNS Tissue Culture",
+          "price": 9.99,
+          "available": false
+        },
+        {
+          "id": "5260632064032",
+          "label": "Potted",
+          "price": 7.99,
+          "available": false
+        },
+        {
+          "id": "40176253468758",
+          "label": "AF Tissue Culture",
+          "price": 9.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-28T17:26:47.603Z",
       "listingId": "glass-aqua:11277471879",
       "storeSlug": "glass-aqua"
     }
