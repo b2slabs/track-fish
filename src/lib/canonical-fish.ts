@@ -413,12 +413,25 @@ export function mergedListingId(storeSlug: string, productIdentifiers: string[])
  * guarantee, just the best available signal without inventing a second
  * title-normalization vocabulary (the same cost/benefit ADR 0002 already
  * rejected for size/grade).
+ *
+ * The productIdentifier tie-break prefers the LARGER (more recently
+ * created) id, not the smaller one. A tie only happens when both
+ * commonNames are the exact same length -- usually because they're
+ * literally identical, which in practice means a Store has two live
+ * product pages for the true same fish (a duplicate listing, not a
+ * pack-size variant, which would have differently-sized titles and never
+ * reach this tie-break at all). When a Store replaces one duplicate with
+ * another, product ids on every platform this project scrapes (Shopify,
+ * WooCommerce) are assigned in increasing creation order, so the smaller
+ * id is the one more likely to be the stale leftover whose own product
+ * page now 404s -- preferring the larger id picks the survivor's
+ * productUrl/imageUrl instead of the dead one's.
  */
 export function pickRepresentative<T extends { commonName: string; productIdentifier: string }>(
   listings: T[]
 ): T {
   return [...listings].sort(
-    (a, b) => a.commonName.length - b.commonName.length || a.productIdentifier.localeCompare(b.productIdentifier)
+    (a, b) => a.commonName.length - b.commonName.length || b.productIdentifier.localeCompare(a.productIdentifier)
   )[0];
 }
 
