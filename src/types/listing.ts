@@ -63,6 +63,17 @@ export interface Listing extends ParsedListing {
   firstObservedAt: string;
   /** ISO timestamp of the most recent Scrape Run this Listing was observed in. */
   lastObservedAt: string;
+  /**
+   * ISO timestamp of the most recent Scrape Run in which this Listing's
+   * price, availability, or variants actually differed from the run
+   * before (i.e. the most recent run that produced a Change Event via
+   * `diffListing` — see `src/lib/diff.ts`), including the Listing's
+   * first-ever observation. Unlike `lastObservedAt`, which advances on
+   * every run whether or not anything changed, this only advances on a
+   * real change — so the browse page can surface recently-changed
+   * listings without every Listing tying for "most recent" on every run.
+   */
+  lastChangedAt: string;
 }
 
 export type HistoryEventType = 'change';

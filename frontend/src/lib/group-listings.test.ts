@@ -20,6 +20,7 @@ function listing(overrides: Partial<Listing>): Listing {
     scientificName: null,
     firstObservedAt: '2026-01-01T00:00:00.000Z',
     lastObservedAt: '2026-01-01T00:00:00.000Z',
+    lastChangedAt: '2026-01-01T00:00:00.000Z',
     ...overrides,
   };
 }

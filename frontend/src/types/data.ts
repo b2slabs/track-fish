@@ -30,6 +30,13 @@ export interface Listing {
   scientificName?: string | null;
   firstObservedAt: string;
   lastObservedAt: string;
+  /**
+   * ISO timestamp of the most recent Scrape Run in which this Listing's
+   * price, availability, or variants actually changed, including its
+   * first-ever observation. Unlike `lastObservedAt` (which advances every
+   * run regardless), this only advances on a real change.
+   */
+  lastChangedAt: string;
 }
 
 export type HistoryEventType = 'change';

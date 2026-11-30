@@ -252,6 +252,9 @@ export function processStoreRun(params: {
       scientificName,
       firstObservedAt: priorFirstObservedAt ?? now,
       lastObservedAt: now,
+      // Placeholder -- overwritten below once diffEvent (which needs this
+      // very `listing` object to diff against `previous`) is known.
+      lastChangedAt: now,
     };
     nextListings.push(listing);
 
@@ -287,6 +290,12 @@ export function processStoreRun(params: {
     } else {
       unchangedCount++;
     }
+    // lastChangedAt only advances when diffListing found a real change
+    // (including the first-ever observation) -- otherwise it carries
+    // through unchanged, same as firstObservedAt above. Falls back to
+    // firstObservedAt when there's no previous Listing to carry it from,
+    // matching diffListing's own "no previous -> first-observed" rule.
+    listing.lastChangedAt = diffEvent ? now : previous?.lastChangedAt ?? previous?.firstObservedAt ?? now;
 
     // Move every old listingId this group absorbs out of wherever its
     // history currently lives (its own last-known canonicalFishId, which

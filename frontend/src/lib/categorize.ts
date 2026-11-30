@@ -1,8 +1,8 @@
 /**
- * Classifies a Listing into a coarse browse/search ranking tier: fish (or
- * other livestock), plant, or everything else — accessories, equipment,
- * supplies, customization fees, water, tubing, food, and the like (issue
- * #54).
+ * Classifies a Listing into a coarse browse/search ranking tier: fish,
+ * snail, plant, or everything else — accessories, equipment, supplies,
+ * customization fees, water, tubing, food, and the like (issue #54; snail
+ * split out from fish separately).
  *
  * Why this exists: the browse page's default sort (issue #45/#46) ranks
  * in-stock-first, then by price, with no awareness of what's actually
@@ -11,18 +11,23 @@
  * $0.50, "Used Airline - Per Foot" $0.50), so they floated to the top of
  * the grid ahead of genuine fish. This module adds a category as the
  * PRIMARY sort key, ahead of availability/price, which still break ties
- * within a tier.
+ * within a tier. Snails are additionally split into their own tier,
+ * below fish: a page called "Track Fish" should default to showing
+ * actual fish first, even though snails are genuine livestock and still
+ * belong on the page. Other invertebrates (shrimp, crab, coral, ...)
+ * stay bucketed with fish — snails are both the specific case reported
+ * and far more common in these stores' catalogs than other inverts.
  *
  * This is a keyword/pattern heuristic over `commonName`/`description`
  * free text, in the same documented-limitations spirit as
  * `scientific-name.ts` and `variety.ts` on the backend — not a real
  * product taxonomy, and deliberately not exhaustive. Known limitations:
  *
- *   - Precedence is OTHER > PLANT > FISH (see `categorizeListing` below).
- *     An accessory/equipment keyword always wins over a livestock or
- *     plant keyword appearing in the same text, because real-world
- *     accessory titles are routinely themed around a species they are
- *     NOT ("Betta Heater", "Shrimp Food", "Amazon Sword Plant
+ *   - Precedence is OTHER > SNAIL > PLANT > FISH (see `categorizeListing`
+ *     below). An accessory/equipment keyword always wins over a
+ *     livestock or plant keyword appearing in the same text, because
+ *     real-world accessory titles are routinely themed around a species
+ *     they are NOT ("Betta Heater", "Shrimp Food", "Amazon Sword Plant
  *     Fertilizer") — the product noun (heater/food/fertilizer) is the
  *     reliable signal there, not the themed species name. The cost is
  *     the reverse case: a genuine live animal/plant whose title happens
@@ -35,8 +40,8 @@
  *     real-world misses surface, the same way `VARIETY_TERMS` grows in
  *     `variety.ts`.
  *   - Generic terms ("fish", "shrimp", "snail") are included in the
- *     livestock list to catch Listings with no specific species name
- *     (e.g. "Assorted Feeder Fish"). This trades a small amount of
+ *     livestock/snail lists to catch Listings with no specific species
+ *     name (e.g. "Assorted Feeder Fish"). This trades a small amount of
  *     precision for recall — it's safe in practice only because the
  *     OTHER-keyword check runs first and catches most non-livestock
  *     "fish-adjacent" product nouns (food, tanks, nets, bowls, ...).
@@ -58,7 +63,7 @@
  *     expose one across stores anyway).
  */
 
-export type ListingCategory = 'fish' | 'plant' | 'other';
+export type ListingCategory = 'fish' | 'snail' | 'plant' | 'other';
 
 // Product nouns that reliably signal "not a living thing for sale" —
 // equipment, supplies, consumables, fees, and services. Checked first
@@ -69,6 +74,12 @@ const OTHER_KEYWORDS = [
   'customization', 'customizations', 'gift card', 'store credit',
   'shipping', 'warranty', 'membership', 'subscription', 'donation',
   'deposit', 'surcharge', 'service fee', 'restocking fee',
+
+  // Livestock housing/containers — these are consistently themed around
+  // a species name ("Betta Cup", "Betta Bowl") despite being an empty
+  // vessel, not an animal, so they must be checked before FISH_KEYWORDS
+  // ever gets a chance to match "betta".
+  'cup', 'cups', 'bowl', 'bowls',
 
   // Water / chemistry
   'reverse osmosis', 'ro water', 'water conditioner',
@@ -119,9 +130,19 @@ const PLANT_KEYWORDS = [
   'juncus', 'nymphoides', 'syngonium',
 ];
 
+// Snail common names — split out from FISH_KEYWORDS into their own tier.
+// Snails are aquarium livestock, same as fish, but a browse page named
+// "Track Fish" should surface actual fish ahead of them by default
+// instead of mixing the two under one undifferentiated tier. Other
+// invertebrates (shrimp, crab, coral, ...) are deliberately NOT split
+// out the same way — snails are both far more common in these stores'
+// catalogs and the specific case reported, so they're the only one
+// getting their own tier for now.
+const SNAIL_KEYWORDS = ['snail', 'snails', 'nerite', 'mystery snail', 'assassin snail'];
+
 // Common names of livestock sold through these stores: ornamental fish,
-// aquarium invertebrates, and the generic nouns used when a Listing has
-// no specific species name.
+// aquarium invertebrates other than snails (see SNAIL_KEYWORDS above),
+// and the generic nouns used when a Listing has no specific species name.
 const FISH_KEYWORDS = [
   'fish', 'tetra', 'barb', 'danio', 'rasbora', 'cory', 'corydoras',
   'corydora', 'pleco', 'bushynose', 'bristlenose', 'catfish', 'loach',
@@ -132,9 +153,9 @@ const FISH_KEYWORDS = [
   'arowana', 'flowerhorn', 'parrotfish', 'severum', 'jack dempsey',
   'convict', 'glassfish', 'bichir', 'knifefish', 'hatchetfish',
   'pencilfish', 'rainbowfish', 'chromide', 'shiner', 'datnoid',
-  'apistogramma', 'acara', 'shrimp', 'snail', 'crayfish', 'crab',
+  'apistogramma', 'acara', 'shrimp', 'crayfish', 'crab',
   'lobster', 'clam', 'mussel', 'coral', 'anemone', 'starfish', 'urchin',
-  'isopod', 'isopods', 'nerite', 'mystery snail', 'assassin snail',
+  'isopod', 'isopods',
 ];
 
 /**
@@ -151,12 +172,15 @@ function containsAny(normalizedHaystack: string, needles: string[]): boolean {
   return needles.some((needle) => normalizedHaystack.includes(` ${needle} `));
 }
 
-/** Checks one normalized text against all three keyword lists, in OTHER
- * > PLANT > FISH precedence (see module doc). Returns null if nothing
- * matched, so the caller can decide what to fall back to. */
+/** Checks one normalized text against all four keyword lists, in OTHER
+ * > SNAIL > PLANT > FISH precedence (see module doc). Returns null if
+ * nothing matched, so the caller can decide what to fall back to. */
 function classify(normalizedText: string): ListingCategory | null {
   if (containsAny(normalizedText, OTHER_KEYWORDS)) {
     return 'other';
+  }
+  if (containsAny(normalizedText, SNAIL_KEYWORDS)) {
+    return 'snail';
   }
   if (containsAny(normalizedText, PLANT_KEYWORDS)) {
     return 'plant';
@@ -183,14 +207,15 @@ export function categorizeListing(listing: { commonName: string; description: st
   return classify(normalize(listing.description)) ?? 'other';
 }
 
-// Lower rank sorts first. fish (0) < plant (1) < other (2).
+// Lower rank sorts first. fish (0) < snail (1) < plant (2) < other (3).
 const CATEGORY_RANK: Record<ListingCategory, number> = {
   fish: 0,
-  plant: 1,
-  other: 2,
+  snail: 1,
+  plant: 2,
+  other: 3,
 };
 
-/** Sort-key rank for a category tier: fish above plant above other. */
+/** Sort-key rank for a category tier: fish above snail above plant above other. */
 export function categoryRank(category: ListingCategory): number {
   return CATEGORY_RANK[category];
 }
