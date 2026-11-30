@@ -7,6 +7,7 @@ import {
   mergeListingIntoHistory,
   migrateLegacyHistory,
   isLegacyHistory,
+  pickRepresentative,
 } from './canonical-fish.js';
 import type { CanonicalFishHistory, CanonicalFishHistoryEvent, CanonicalFishHistoryListing } from '../types/listing.js';
 
@@ -362,4 +363,24 @@ test('migrateLegacyHistory upgrades a pre-#3 single-Listing history file to the 
   assert.equal(migrated.listings[0].lastCheckedAt, '2026-01-03T00:00:00.000Z');
   assert.equal(migrated.events[0].listingId, 'aquatic-arts:1');
   assert.equal(isLegacyHistory(migrated), false);
+});
+
+test('pickRepresentative prefers the shorter commonName (the generic, species-level title over a pack-size variant)', () => {
+  const generic = { commonName: 'White Cloud Minnow', productIdentifier: '1' };
+  const packSize = { commonName: 'White Cloud Minnow (School of 6)', productIdentifier: '2' };
+  assert.equal(pickRepresentative([packSize, generic]), generic);
+});
+
+// Regression guard for a real-world case: a Store (Wet Spot Tropical
+// Fish) had two live-looking Danio frankei product pages that merged
+// into one Listing with identical-length titles, and the OLDER
+// (smaller, lower productIdentifier) one's page turned out to 404 while
+// the newer one was still live. Preferring the smaller id on a tie
+// picked the dead page's URL every time -- preferring the larger id
+// instead picks the survivor's.
+test('pickRepresentative breaks a same-length commonName tie by preferring the LARGER (more recently created) productIdentifier', () => {
+  const older = { commonName: 'Danio frankei', productIdentifier: '685297' };
+  const newer = { commonName: 'Danio frankei', productIdentifier: '685299' };
+  assert.equal(pickRepresentative([older, newer]), newer);
+  assert.equal(pickRepresentative([newer, older]), newer);
 });
