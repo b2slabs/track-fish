@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Echinodorus Impai",
-      "lastCheckedAt": "2026-11-29T17:31:17.165Z"
+      "lastCheckedAt": "2026-11-30T22:02:16.364Z"
     },
     {
       "listingId": "glass-aqua:6711758028886",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Echinodorus Impai",
-      "lastCheckedAt": "2026-11-29T17:31:43.096Z"
+      "lastCheckedAt": "2026-11-30T22:02:44.397Z"
     }
   ],
   "events": [
@@ -268,6 +268,28 @@
       ],
       "listingId": "glass-aqua:6711758028886",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-11-30T22:02:16.364Z",
+      "price": 7.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "41592185749704",
+          "label": "Title",
+          "price": 7.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-29T17:31:17.165Z",
+      "listingId": "buce-plant:7252359053512",
+      "storeSlug": "buce-plant"
     }
   ]
 }

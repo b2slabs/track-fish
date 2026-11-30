@@ -8,56 +8,56 @@
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Brazilian Pennywort",
-      "lastCheckedAt": "2026-11-29T17:30:55.143Z"
+      "lastCheckedAt": "2026-11-30T22:01:52.437Z"
     },
     {
       "listingId": "daku-aquatics:8741033443546",
       "storeSlug": "daku-aquatics",
       "storeName": "Daku Aquatics",
       "commonName": "Brazilian Pennywort",
-      "lastCheckedAt": "2026-11-29T17:31:14.546Z"
+      "lastCheckedAt": "2026-11-30T22:02:13.624Z"
     },
     {
       "listingId": "nu-aqua-shop:10127075737916",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Brazilian Pennywort",
-      "lastCheckedAt": "2026-11-29T17:32:06.848Z"
+      "lastCheckedAt": "2026-11-30T22:03:09.635Z"
     },
     {
       "listingId": "flip-aquatics:5002072490086",
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Brazilian Pennywort",
-      "lastCheckedAt": "2026-11-29T17:30:10.804Z"
+      "lastCheckedAt": "2026-11-30T22:01:03.606Z"
     },
     {
       "listingId": "glass-aqua:4581901467734",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Hydrocotyle Leucocephala",
-      "lastCheckedAt": "2026-11-29T17:31:43.096Z"
+      "lastCheckedAt": "2026-11-30T22:02:44.397Z"
     },
     {
       "listingId": "aquatic-arts:14650247676271+4740998854",
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Brazilian Pennywort (Hydrocotyle leucocephala), Bunched",
-      "lastCheckedAt": "2026-11-29T17:28:56.783Z"
+      "lastCheckedAt": "2026-11-30T21:59:42.126Z"
     },
     {
       "listingId": "aqua-imports:60110",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Brazilian Pennywort (Hydrocotyle leucocephala)",
-      "lastCheckedAt": "2026-11-29T17:32:41.818Z"
+      "lastCheckedAt": "2026-11-30T22:03:47.319Z"
     },
     {
       "listingId": "buce-plant:4649369796689+9625754253",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Hydrocotyle Leucocephala",
-      "lastCheckedAt": "2026-11-29T17:31:17.165Z"
+      "lastCheckedAt": "2026-11-30T22:02:16.364Z"
     }
   ],
   "events": [
@@ -893,6 +893,89 @@
       ],
       "listingId": "buce-plant:4649369796689+9625754253",
       "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-11-30T22:01:52.437Z",
+      "price": 8.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "45612058968371",
+          "label": "1 Bunch",
+          "price": 5.99,
+          "available": false
+        },
+        {
+          "id": "45612059001139",
+          "label": "1 Potted Plant",
+          "price": 8.99,
+          "available": false
+        },
+        {
+          "id": "68101785321779",
+          "label": "BOGO · 2 Potted Plants",
+          "price": 8.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-29T17:30:55.143Z",
+      "listingId": "imperial-tropicals:8398080672051",
+      "storeSlug": "imperial-tropicals"
+    },
+    {
+      "observedAt": "2026-11-30T22:02:16.364Z",
+      "price": 8.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "32449584627793",
+          "label": "Potted",
+          "price": 8.99,
+          "available": true
+        },
+        {
+          "id": "35886208141",
+          "label": "Hydrocotyle Leucocephala",
+          "price": 7.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-29T17:31:17.165Z",
+      "listingId": "buce-plant:4649369796689+9625754253",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-11-30T22:02:44.397Z",
+      "price": 7.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "32032245088342",
+          "label": "Title",
+          "price": 7.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-29T17:31:43.096Z",
+      "listingId": "glass-aqua:4581901467734",
+      "storeSlug": "glass-aqua"
     }
   ]
 }

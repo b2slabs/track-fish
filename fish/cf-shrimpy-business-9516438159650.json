@@ -8,14 +8,14 @@
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Yellow King Kong",
-      "lastCheckedAt": "2026-11-29T17:30:03.673Z"
+      "lastCheckedAt": "2026-11-30T22:00:55.780Z"
     },
     {
       "listingId": "flip-aquatics:11055878724",
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Yellow King Kong",
-      "lastCheckedAt": "2026-11-29T17:30:10.804Z"
+      "lastCheckedAt": "2026-11-30T22:01:03.606Z"
     }
   ],
   "events": [
@@ -348,6 +348,46 @@
         "variants"
       ],
       "confirmedSameUntil": "2026-11-27T04:36:58.601Z",
+      "listingId": "shrimpy-business:9516438159650",
+      "storeSlug": "shrimpy-business"
+    },
+    {
+      "observedAt": "2026-11-30T22:00:55.780Z",
+      "price": 29.95,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "49245236658466",
+          "label": "5 Shrimp",
+          "price": 29.95,
+          "available": false
+        },
+        {
+          "id": "49245236691234",
+          "label": "10 Shrimp",
+          "price": 54.95,
+          "available": false
+        },
+        {
+          "id": "51662840037666",
+          "label": "20 Shrimp",
+          "price": 102.95,
+          "available": false
+        },
+        {
+          "id": "51662840070434",
+          "label": "40 Shrimp",
+          "price": 192.95,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-29T17:30:03.673Z",
       "listingId": "shrimpy-business:9516438159650",
       "storeSlug": "shrimpy-business"
     }

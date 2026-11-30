@@ -1,21 +1,14 @@
 {
   "canonicalFishId": "cf:sci:pogostemon-stellatus",
-  "commonName": "Pogostemon Stellatus Dassen Tissue Culture",
+  "commonName": "Eusteralis Stellata / Pogostemon Stellatus",
   "scientificName": "Pogostemon stellatus",
   "listings": [
-    {
-      "listingId": "glass-aqua:6808088969302",
-      "storeSlug": "glass-aqua",
-      "storeName": "Glass Aqua",
-      "commonName": "Pogostemon Stellatus Dassen Tissue Culture",
-      "lastCheckedAt": "2026-11-29T17:31:43.096Z"
-    },
     {
       "listingId": "buce-plant:4631526375505+7436209684680+9540505933",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
-      "commonName": "Pogostemon Stellatus Dassen Tissue Culture",
-      "lastCheckedAt": "2026-11-29T17:31:17.165Z"
+      "commonName": "Eusteralis Stellata / Pogostemon Stellatus",
+      "lastCheckedAt": "2026-11-30T22:02:16.364Z"
     }
   ],
   "events": [
@@ -92,26 +85,6 @@
       ],
       "listingId": "buce-plant:4631526375505+7436209684680+9540505933",
       "storeSlug": "buce-plant"
-    },
-    {
-      "observedAt": "2026-11-20T06:27:50.853Z",
-      "price": 12.99,
-      "currency": "USD",
-      "available": true,
-      "variants": [
-        {
-          "id": "40056166645846",
-          "label": "Title",
-          "price": 12.99,
-          "available": true
-        }
-      ],
-      "type": "change",
-      "changedFields": [
-        "first-observed"
-      ],
-      "listingId": "glass-aqua:6808088969302",
-      "storeSlug": "glass-aqua"
     },
     {
       "observedAt": "2026-11-21T20:08:29.473Z",
@@ -242,6 +215,52 @@
       "changedFields": [
         "variants"
       ],
+      "listingId": "buce-plant:4631526375505+7436209684680+9540505933",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-11-30T22:02:16.364Z",
+      "price": 9.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "42308147183816",
+          "label": "Pogostemon Stellatus Dassen Tissue Culture",
+          "price": 12.99,
+          "available": true
+        },
+        {
+          "id": "32383870992465",
+          "label": "Eusteralis Stellata / Pogostemon Stellatus Aquatic Farmer Tissue Culture",
+          "price": 9.99,
+          "available": true
+        },
+        {
+          "id": "36654843725",
+          "label": "Lead Bunch",
+          "price": 6.99,
+          "available": false
+        },
+        {
+          "id": "12396206686289",
+          "label": "3 Bunches + 1 Free",
+          "price": 20.97,
+          "available": false
+        },
+        {
+          "id": "35338153357",
+          "label": "Potted",
+          "price": 9.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-29T17:31:17.165Z",
       "listingId": "buce-plant:4631526375505+7436209684680+9540505933",
       "storeSlug": "buce-plant"
     }

@@ -8,21 +8,21 @@
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Lagenandra Meeboldii Red",
-      "lastCheckedAt": "2026-11-29T17:31:43.096Z"
+      "lastCheckedAt": "2026-11-30T22:02:44.397Z"
     },
     {
       "listingId": "buce-plant:8607958221+9625741645",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Lagenandra Meeboldii 'Red'",
-      "lastCheckedAt": "2026-11-29T17:31:17.165Z"
+      "lastCheckedAt": "2026-11-30T22:02:16.364Z"
     },
     {
       "listingId": "aqua-imports:59971",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Lagenandra meeboldii ‘Red’",
-      "lastCheckedAt": "2026-11-29T17:32:41.818Z"
+      "lastCheckedAt": "2026-11-30T22:03:47.319Z"
     }
   ],
   "events": [
@@ -163,6 +163,72 @@
       ],
       "listingId": "aqua-imports:59971",
       "storeSlug": "aqua-imports"
+    },
+    {
+      "observedAt": "2026-11-30T22:02:16.364Z",
+      "price": 8.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "35886166925",
+          "label": "Pot",
+          "price": 8.99,
+          "available": true
+        },
+        {
+          "id": "12425328066641",
+          "label": "3 Pot Package",
+          "price": 24.99,
+          "available": true
+        },
+        {
+          "id": "12425328099409",
+          "label": "5 Pot Package",
+          "price": 34.99,
+          "available": true
+        },
+        {
+          "id": "29469393677",
+          "label": "Lagenandra Meeboldii 'Red' UNS Tissue Culture",
+          "price": 9.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-29T17:31:17.165Z",
+      "listingId": "buce-plant:8607958221+9625741645",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-11-30T22:02:44.397Z",
+      "price": 8.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "19434158817366",
+          "label": "TISSUE CULTURE",
+          "price": 9.99,
+          "available": false
+        },
+        {
+          "id": "19553496662102",
+          "label": "POTTED",
+          "price": 8.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-29T17:31:43.096Z",
+      "listingId": "glass-aqua:1920742326358",
+      "storeSlug": "glass-aqua"
     }
   ]
 }

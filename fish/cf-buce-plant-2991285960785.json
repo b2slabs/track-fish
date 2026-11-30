@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Echinodorus Chocolate Marble",
-      "lastCheckedAt": "2026-11-29T17:31:17.165Z"
+      "lastCheckedAt": "2026-11-30T22:02:16.364Z"
     },
     {
       "listingId": "glass-aqua:3571147767894",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Echinodorus Chocolate Marble",
-      "lastCheckedAt": "2026-11-29T17:31:43.096Z"
+      "lastCheckedAt": "2026-11-30T22:02:44.397Z"
     }
   ],
   "events": [
@@ -56,6 +56,50 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "glass-aqua:3571147767894",
+      "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-11-30T22:02:16.364Z",
+      "price": 12.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "23072324681809",
+          "label": "Title",
+          "price": 12.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-29T17:31:17.165Z",
+      "listingId": "buce-plant:2991285960785",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-11-30T22:02:44.397Z",
+      "price": 9.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "28243966951510",
+          "label": "Title",
+          "price": 9.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-29T17:31:43.096Z",
       "listingId": "glass-aqua:3571147767894",
       "storeSlug": "glass-aqua"
     }

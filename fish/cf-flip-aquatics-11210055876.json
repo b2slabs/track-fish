@@ -8,7 +8,7 @@
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Bacter AE",
-      "lastCheckedAt": "2026-11-29T17:30:10.804Z"
+      "lastCheckedAt": "2026-11-30T22:01:03.606Z"
     }
   ],
   "events": [
@@ -76,6 +76,40 @@
       "listingId": "flip-aquatics:11210055876",
       "storeSlug": "flip-aquatics",
       "confirmedSameUntil": "2026-11-25T19:01:55.988Z"
+    },
+    {
+      "observedAt": "2026-11-30T22:01:03.606Z",
+      "price": 39.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "43380515602534",
+          "label": "35g",
+          "price": 14.99,
+          "available": false
+        },
+        {
+          "id": "43380515635302",
+          "label": "70g",
+          "price": 23.99,
+          "available": false
+        },
+        {
+          "id": "43380515668070",
+          "label": "140g",
+          "price": 39.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-29T17:30:10.804Z",
+      "listingId": "flip-aquatics:11210055876",
+      "storeSlug": "flip-aquatics"
     }
   ]
 }

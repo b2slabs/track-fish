@@ -8,28 +8,28 @@
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "Strawberry Rasbora",
-      "lastCheckedAt": "2026-11-29T17:29:41.611Z"
+      "lastCheckedAt": "2026-11-30T22:00:31.706Z"
     },
     {
       "listingId": "shrimpy-business:6828277858389",
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Strawberry Rasbora",
-      "lastCheckedAt": "2026-11-29T17:30:03.673Z"
+      "lastCheckedAt": "2026-11-30T22:00:55.780Z"
     },
     {
       "listingId": "nu-aqua-shop:15445002453308",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Strawberry Rasbora",
-      "lastCheckedAt": "2026-11-29T17:32:06.848Z"
+      "lastCheckedAt": "2026-11-30T22:03:09.635Z"
     },
     {
       "listingId": "aquatic-arts:1943269900374",
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Strawberry Rasbora (Boraras naevus)",
-      "lastCheckedAt": "2026-11-29T17:28:56.783Z"
+      "lastCheckedAt": "2026-11-30T21:59:42.126Z"
     },
     {
       "listingId": "ck-fish-world:9071501607127",
@@ -43,14 +43,14 @@
       "storeSlug": "dans-fish",
       "storeName": "Dan's Fish",
       "commonName": "Strawberry Rasbora",
-      "lastCheckedAt": "2026-11-29T17:32:22.085Z"
+      "lastCheckedAt": "2026-11-30T22:03:26.223Z"
     },
     {
       "listingId": "aqua-imports:184197",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Strawberry Rasbora (Boraras naevus)",
-      "lastCheckedAt": "2026-11-29T17:32:41.818Z"
+      "lastCheckedAt": "2026-11-30T22:03:47.319Z"
     }
   ],
   "events": [
@@ -1415,6 +1415,52 @@
       "confirmedSameUntil": "2026-11-27T18:46:57.002Z",
       "listingId": "aqua-imports:184197",
       "storeSlug": "aqua-imports"
+    },
+    {
+      "observedAt": "2026-11-30T21:59:42.126Z",
+      "price": 9.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "19475216957526",
+          "label": "School of 3",
+          "price": 9.99,
+          "available": true
+        },
+        {
+          "id": "19475216990294",
+          "label": "School of 6",
+          "price": 15.99,
+          "available": true
+        },
+        {
+          "id": "19475217023062",
+          "label": "School of 9",
+          "price": 21.99,
+          "available": true
+        },
+        {
+          "id": "19475217055830",
+          "label": "School of 12",
+          "price": 27.99,
+          "available": true
+        },
+        {
+          "id": "19475217088598",
+          "label": "School of 24",
+          "price": 49.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-29T17:28:56.783Z",
+      "listingId": "aquatic-arts:1943269900374",
+      "storeSlug": "aquatic-arts"
     }
   ]
 }

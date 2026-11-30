@@ -8,7 +8,7 @@
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Yellow Tail Acei",
-      "lastCheckedAt": "2026-11-29T17:30:55.143Z"
+      "lastCheckedAt": "2026-11-30T22:01:52.437Z"
     }
   ],
   "events": [
@@ -113,6 +113,58 @@
       "listingId": "imperial-tropicals:8397974044979",
       "storeSlug": "imperial-tropicals",
       "confirmedSameUntil": "2026-11-25T19:02:43.781Z"
+    },
+    {
+      "observedAt": "2026-11-30T22:01:52.437Z",
+      "price": 8.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "45611720606003",
+          "label": "1-2” Unsexed",
+          "price": 8.99,
+          "available": true
+        },
+        {
+          "id": "45611720638771",
+          "label": "2-3” Unsexed",
+          "price": 14.99,
+          "available": true
+        },
+        {
+          "id": "53029775180083",
+          "label": "3-4” Unsexed",
+          "price": 19.99,
+          "available": false
+        },
+        {
+          "id": "50799933587763",
+          "label": "4-5” Male",
+          "price": 34.99,
+          "available": false
+        },
+        {
+          "id": "50799937290547",
+          "label": "5-6” Male",
+          "price": 44.99,
+          "available": false
+        },
+        {
+          "id": "50799938339123",
+          "label": "6-7” Male",
+          "price": 54.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-29T17:30:55.143Z",
+      "listingId": "imperial-tropicals:8397974044979",
+      "storeSlug": "imperial-tropicals"
     }
   ]
 }

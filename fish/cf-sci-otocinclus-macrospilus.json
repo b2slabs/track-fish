@@ -8,49 +8,49 @@
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Otocinclus Catfish (Tank-Bred)",
-      "lastCheckedAt": "2026-11-29T17:30:03.673Z"
+      "lastCheckedAt": "2026-11-30T22:00:55.780Z"
     },
     {
       "listingId": "aquahuna:6578892013643",
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "Otocinclus",
-      "lastCheckedAt": "2026-11-29T17:29:41.611Z"
+      "lastCheckedAt": "2026-11-30T22:00:31.706Z"
     },
     {
       "listingId": "nu-aqua-shop:10006358950204",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Otocinclus",
-      "lastCheckedAt": "2026-11-29T17:32:06.848Z"
+      "lastCheckedAt": "2026-11-30T22:03:09.635Z"
     },
     {
       "listingId": "aquatic-arts:1941276131414+9112786927895",
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Otocinclus Catfish (Otocinclus macrospilus), Tank-Bred",
-      "lastCheckedAt": "2026-11-29T17:28:56.783Z"
+      "lastCheckedAt": "2026-11-30T21:59:42.126Z"
     },
     {
       "listingId": "ck-fish-world:8149535424727",
       "storeSlug": "ck-fish-world",
       "storeName": "CK Fish World",
       "commonName": "Oto Catfish",
-      "lastCheckedAt": "2026-11-29T17:29:54.014Z"
+      "lastCheckedAt": "2026-11-30T22:00:45.374Z"
     },
     {
       "listingId": "monster-aquarium:6992785801425",
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Otto Catfish (Macrotocinclus affinis)",
-      "lastCheckedAt": "2026-11-29T17:29:26.606Z"
+      "lastCheckedAt": "2026-11-30T22:00:15.136Z"
     },
     {
       "listingId": "wet-spot-tropical-fish:683114+688368",
       "storeSlug": "wet-spot-tropical-fish",
       "storeName": "The Wet Spot Tropical Fish",
       "commonName": "Otocinclus sp.",
-      "lastCheckedAt": "2026-11-29T17:32:32.279Z"
+      "lastCheckedAt": "2026-11-30T22:03:37.311Z"
     }
   ],
   "events": [
@@ -1344,6 +1344,45 @@
       "confirmedSameUntil": "2026-11-27T04:39:04.942Z",
       "listingId": "nu-aqua-shop:10006358950204",
       "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-11-30T22:00:55.780Z",
+      "price": 23.95,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "46961537646882",
+          "label": "2 Fish",
+          "price": 23.95,
+          "available": true
+        },
+        {
+          "id": "46961537679650",
+          "label": "4 Fish",
+          "price": 42.95,
+          "available": true
+        },
+        {
+          "id": "51662843642146",
+          "label": "8 Fish",
+          "price": 80.95,
+          "available": false
+        },
+        {
+          "id": "51662843674914",
+          "label": "16 Fish",
+          "price": 152.95,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-29T17:30:03.673Z",
+      "listingId": "shrimpy-business:8714146414882",
+      "storeSlug": "shrimpy-business"
     }
   ]
 }

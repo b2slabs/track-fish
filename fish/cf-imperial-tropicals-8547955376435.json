@@ -8,14 +8,14 @@
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Bucephalandra Green Wavy",
-      "lastCheckedAt": "2026-11-29T17:30:55.143Z"
+      "lastCheckedAt": "2026-11-30T22:01:52.437Z"
     },
     {
       "listingId": "glass-aqua:11277472903",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Bucephalandra Green Wavy",
-      "lastCheckedAt": "2026-11-29T17:31:43.096Z"
+      "lastCheckedAt": "2026-11-30T22:02:44.397Z"
     }
   ],
   "events": [
@@ -194,6 +194,40 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "glass-aqua:11277472903",
+      "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-11-30T22:02:44.397Z",
+      "price": 18.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "31933169074262",
+          "label": "Potted",
+          "price": 18.99,
+          "available": true
+        },
+        {
+          "id": "52738879687",
+          "label": "UNS Tissue Culture",
+          "price": 12.99,
+          "available": false
+        },
+        {
+          "id": "42267492548694",
+          "label": "Aquatic Farmer Tissue Culture",
+          "price": 12.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-29T17:31:43.096Z",
       "listingId": "glass-aqua:11277472903",
       "storeSlug": "glass-aqua"
     }

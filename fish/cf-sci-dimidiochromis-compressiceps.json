@@ -8,21 +8,21 @@
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Malawi Eyebiter Cichlid (Dimidiochromis compressiceps)",
-      "lastCheckedAt": "2026-11-29T17:29:26.606Z"
+      "lastCheckedAt": "2026-11-30T22:00:15.136Z"
     },
     {
       "listingId": "aquarium-fish:5403900550",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Compressiceps Cichlid",
-      "lastCheckedAt": "2026-11-29T17:30:26.261Z"
+      "lastCheckedAt": "2026-11-30T22:01:20.549Z"
     },
     {
       "listingId": "imperial-tropicals:8398073233715",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Malawi Eyebiter",
-      "lastCheckedAt": "2026-11-29T17:30:55.143Z"
+      "lastCheckedAt": "2026-11-30T22:01:52.437Z"
     }
   ],
   "events": [
@@ -230,6 +230,35 @@
       "listingId": "aquarium-fish:5403900550",
       "storeSlug": "aquarium-fish",
       "confirmedSameUntil": "2026-11-25T19:02:12.467Z"
+    },
+    {
+      "observedAt": "2026-11-30T22:00:15.136Z",
+      "price": 34.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "42230136438993",
+          "label": "3.5-4”",
+          "price": 34.99,
+          "available": true
+        },
+        {
+          "id": "42794775150801",
+          "label": "5-6\"",
+          "price": 65,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-29T17:29:26.606Z",
+      "listingId": "monster-aquarium:7466867425489",
+      "storeSlug": "monster-aquarium"
     }
   ]
 }

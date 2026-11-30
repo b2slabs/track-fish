@@ -8,63 +8,63 @@
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Dwarf Pea Puffer (Carinotetraodon travancoricus)",
-      "lastCheckedAt": "2026-11-29T17:28:56.783Z"
+      "lastCheckedAt": "2026-11-30T21:59:42.126Z"
     },
     {
       "listingId": "flip-aquatics:754860392550",
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Freshwater Pea Puffers | Dwarf Puffer Fish",
-      "lastCheckedAt": "2026-11-29T17:30:10.804Z"
+      "lastCheckedAt": "2026-11-30T22:01:03.606Z"
     },
     {
       "listingId": "imperial-tropicals:8398109376819",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Dwarf Pea Puffer (Carinotetraodon travancoricus)",
-      "lastCheckedAt": "2026-11-29T17:30:55.143Z"
+      "lastCheckedAt": "2026-11-30T22:01:52.437Z"
     },
     {
       "listingId": "monster-aquarium:6974830084305",
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Pea Puffer (Carinotetraodon travancoricus)",
-      "lastCheckedAt": "2026-11-29T17:29:26.606Z"
+      "lastCheckedAt": "2026-11-30T22:00:15.136Z"
     },
     {
       "listingId": "aquahuna:4202001498155",
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "Pea Puffer",
-      "lastCheckedAt": "2026-11-29T17:29:41.611Z"
+      "lastCheckedAt": "2026-11-30T22:00:31.706Z"
     },
     {
       "listingId": "shrimpy-business:6740281983061",
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Pea Puffer (Tank-Bred)",
-      "lastCheckedAt": "2026-11-29T17:30:03.673Z"
+      "lastCheckedAt": "2026-11-30T22:00:55.780Z"
     },
     {
       "listingId": "nu-aqua-shop:10046403707196",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Pea Puffer",
-      "lastCheckedAt": "2026-11-29T17:32:06.848Z"
+      "lastCheckedAt": "2026-11-30T22:03:09.635Z"
     },
     {
       "listingId": "daku-aquatics:15308656541914",
       "storeSlug": "daku-aquatics",
       "storeName": "Daku Aquatics",
       "commonName": "Pea Puffers",
-      "lastCheckedAt": "2026-11-29T17:31:14.546Z"
+      "lastCheckedAt": "2026-11-30T22:02:13.624Z"
     },
     {
       "listingId": "aquarium-fish:6574291078+9211142471979",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Indian Pea Puffer",
-      "lastCheckedAt": "2026-11-29T17:30:26.261Z"
+      "lastCheckedAt": "2026-11-30T22:01:20.549Z"
     },
     {
       "listingId": "ck-fish-world:8746318987479",
@@ -78,14 +78,14 @@
       "storeSlug": "dans-fish",
       "storeName": "Dan's Fish",
       "commonName": "Pea Puffer",
-      "lastCheckedAt": "2026-11-29T17:32:22.085Z"
+      "lastCheckedAt": "2026-11-30T22:03:26.223Z"
     },
     {
       "listingId": "aqua-imports:39957",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Dwarf Pea Puffer (Carinotetraodon travancoricus)",
-      "lastCheckedAt": "2026-11-29T17:32:41.818Z"
+      "lastCheckedAt": "2026-11-30T22:03:47.319Z"
     }
   ],
   "events": [
@@ -1348,6 +1348,53 @@
       "confirmedSameUntil": "2026-11-27T04:39:04.942Z",
       "listingId": "nu-aqua-shop:10046403707196",
       "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-11-30T21:59:42.126Z",
+      "price": 24.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "15530500550",
+          "label": "1 Fish",
+          "price": 5.99,
+          "available": false
+        },
+        {
+          "id": "15530500614",
+          "label": "Group of 3",
+          "price": 17.99,
+          "available": false
+        },
+        {
+          "id": "15530500678",
+          "label": "Group of 6",
+          "price": 35.99,
+          "available": false
+        },
+        {
+          "id": "53444192534895",
+          "label": "Group of 3 (Tank-Bred)",
+          "price": 24.99,
+          "available": true
+        },
+        {
+          "id": "53444196368751",
+          "label": "Group of 6 (Tank-Bred)",
+          "price": 44.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-29T17:28:56.783Z",
+      "listingId": "aquatic-arts:4751889734",
+      "storeSlug": "aquatic-arts"
     }
   ]
 }

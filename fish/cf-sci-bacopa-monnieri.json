@@ -8,56 +8,56 @@
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Moneywort (Bacopa monnieri)",
-      "lastCheckedAt": "2026-11-29T17:30:03.673Z"
+      "lastCheckedAt": "2026-11-30T22:00:55.780Z"
     },
     {
       "listingId": "imperial-tropicals:8398000521523",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Moneywort",
-      "lastCheckedAt": "2026-11-29T17:30:55.143Z"
+      "lastCheckedAt": "2026-11-30T22:01:52.437Z"
     },
     {
       "listingId": "glass-aqua:11302745607",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Bacopa Monnieri",
-      "lastCheckedAt": "2026-11-29T17:31:43.096Z"
+      "lastCheckedAt": "2026-11-30T22:02:44.397Z"
     },
     {
       "listingId": "aquatic-arts:3580534751318+4740746886",
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Moneywort (Bacopa monnieri)",
-      "lastCheckedAt": "2026-11-29T17:28:56.783Z"
+      "lastCheckedAt": "2026-11-30T21:59:42.126Z"
     },
     {
       "listingId": "aquarium-fish:10105516327211+9936037019947",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Moneywort aquarium plant",
-      "lastCheckedAt": "2026-11-29T17:30:26.261Z"
+      "lastCheckedAt": "2026-11-30T22:01:20.549Z"
     },
     {
       "listingId": "buce-plant:1346605449297+454169100328+9368780301",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Bacopa Monnieri",
-      "lastCheckedAt": "2026-11-29T17:31:17.165Z"
+      "lastCheckedAt": "2026-11-30T22:02:16.364Z"
     },
     {
       "listingId": "flip-aquatics:1580896780390",
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Bacopa Moneywort | Bacopa monnieri",
-      "lastCheckedAt": "2026-11-29T17:30:10.804Z"
+      "lastCheckedAt": "2026-11-30T22:01:03.606Z"
     },
     {
       "listingId": "aqua-imports:60106",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Moneywort (Bacopa monnieri)",
-      "lastCheckedAt": "2026-11-29T17:32:41.818Z"
+      "lastCheckedAt": "2026-11-30T22:03:47.319Z"
     }
   ],
   "events": [
@@ -521,6 +521,118 @@
       "listingId": "aquarium-fish:10105516327211+9936037019947",
       "storeSlug": "aquarium-fish",
       "confirmedSameUntil": "2026-11-25T19:02:12.467Z"
+    },
+    {
+      "observedAt": "2026-11-30T22:00:55.780Z",
+      "price": 7.95,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "67709056975138",
+          "label": "Title",
+          "price": 7.95,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-29T17:30:03.673Z",
+      "listingId": "shrimpy-business:15399521517858",
+      "storeSlug": "shrimpy-business"
+    },
+    {
+      "observedAt": "2026-11-30T22:01:03.606Z",
+      "price": 7.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "15574966239334",
+          "label": "Title",
+          "price": 7.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-29T17:30:10.804Z",
+      "listingId": "flip-aquatics:1580896780390",
+      "storeSlug": "flip-aquatics"
+    },
+    {
+      "observedAt": "2026-11-30T22:01:52.437Z",
+      "price": 4.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "45611786207539",
+          "label": "1 Bunch",
+          "price": 4.99,
+          "available": false
+        },
+        {
+          "id": "47242097557811",
+          "label": "1 Potted Plant",
+          "price": 7.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-29T17:30:55.143Z",
+      "listingId": "imperial-tropicals:8398000521523",
+      "storeSlug": "imperial-tropicals"
+    },
+    {
+      "observedAt": "2026-11-30T22:02:16.364Z",
+      "price": 6.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "12332485115985",
+          "label": "Bacopa Monnieri Variegatus",
+          "price": 6.99,
+          "available": false
+        },
+        {
+          "id": "3802842660904",
+          "label": "Bacopa Monnieri Aquatic Farmer Tissue Culture",
+          "price": 9.99,
+          "available": false
+        },
+        {
+          "id": "34292057037",
+          "label": "Lead Bunch",
+          "price": 6.99,
+          "available": true
+        },
+        {
+          "id": "12390925303889",
+          "label": "3 Bunches + 1 Free",
+          "price": 20.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-29T17:31:17.165Z",
+      "listingId": "buce-plant:1346605449297+454169100328+9368780301",
+      "storeSlug": "buce-plant"
     }
   ]
 }

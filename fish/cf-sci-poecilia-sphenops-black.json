@@ -8,14 +8,14 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Black Molly",
-      "lastCheckedAt": "2026-11-29T17:30:26.261Z"
+      "lastCheckedAt": "2026-11-30T22:01:20.549Z"
     },
     {
       "listingId": "imperial-tropicals:8397996130611+9018063290675",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Black Molly (Poecilia sphenops)",
-      "lastCheckedAt": "2026-11-29T17:30:55.143Z"
+      "lastCheckedAt": "2026-11-30T22:01:52.437Z"
     },
     {
       "listingId": "aquarium-fish:10130808897835",
@@ -29,7 +29,7 @@
       "storeSlug": "dans-fish",
       "storeName": "Dan's Fish",
       "commonName": "Black Lyretail Molly",
-      "lastCheckedAt": "2026-11-29T17:32:22.085Z"
+      "lastCheckedAt": "2026-11-30T22:03:26.223Z"
     }
   ],
   "events": [
@@ -754,6 +754,39 @@
       "listingId": "aquarium-fish:10130808897835+2416852238417+6553034886+6554865303633",
       "storeSlug": "aquarium-fish",
       "confirmedSameUntil": "2026-11-25T19:02:12.467Z"
+    },
+    {
+      "observedAt": "2026-11-30T22:03:26.223Z",
+      "price": 9.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "51533800341802",
+          "label": "Unsexed",
+          "price": 14.99,
+          "available": false
+        },
+        {
+          "id": "51533800374570",
+          "label": "Male",
+          "price": 9.99,
+          "available": true
+        },
+        {
+          "id": "51533800407338",
+          "label": "Female",
+          "price": 14.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-29T17:32:22.085Z",
+      "listingId": "dans-fish:10127072133418",
+      "storeSlug": "dans-fish"
     }
   ]
 }
