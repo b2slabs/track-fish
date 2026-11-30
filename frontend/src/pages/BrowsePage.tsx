@@ -10,6 +10,7 @@ import { categorizeListing, categoryRank } from '@/lib/categorize';
 import { groupListingsByCanonicalFish } from '@/lib/group-listings';
 import { displayListingStatus } from '@/lib/listing-freshness';
 import { selectPrimaryListing } from '@/lib/select-primary-image';
+import { sortGroups } from '@/lib/sort-groups';
 
 const PAGE_SIZE = 24;
 
@@ -93,12 +94,14 @@ export function BrowsePage() {
   //      (e.g. "Item Customizations" $0.01) can never outrank a genuine
   //      fish the way it could before this sort key existed. `other`-tier
   //      groups never reach this sort at all — see the filter below.
-  //   2. in-stock first (regardless of price direction) within a tier,
-  //   3. most-recently-changed first within an availability tier — a
-  //      listing whose price/availability actually changed recently
-  //      surfaces ahead of one that's been sitting unchanged for months,
-  //      even at the same price,
-  //   4. representative (lowest across Stores) price within that.
+  //   2. in-stock first (regardless of sort direction) within a tier,
+  //   3. the user's chosen sort within an availability tier: price
+  //      (low-to-high or high-to-low) or "Recently changed" — the latter
+  //      ranks by most-recently-changed `lastChangedAt` first, falling
+  //      back to price-asc as its own tiebreaker. These are mutually
+  //      exclusive sort *modes*, not stacked tiebreakers — recency isn't
+  //      silently applied ahead of a chosen price sort, or price sort
+  //      would barely ever get to compare price at all.
   // This same pipeline runs for both the default browse order and search
   // results, since search only affects `filteredListings` upstream — so
   // tiering applies identically either way.
@@ -122,26 +125,7 @@ export function BrowsePage() {
     const livestockOrPlant = grouped.filter(
       (group) => categoryByFishId.get(group.canonicalFishId) !== 'other',
     );
-    return livestockOrPlant.sort((a, b) => {
-      const rankDiff =
-        categoryRank(categoryByFishId.get(a.canonicalFishId)!) -
-        categoryRank(categoryByFishId.get(b.canonicalFishId)!);
-      if (rankDiff !== 0) {
-        return rankDiff;
-      }
-      if (a.available !== b.available) {
-        return a.available ? -1 : 1;
-      }
-      const recencyDiff =
-        new Date(b.representative.lastChangedAt).getTime() -
-        new Date(a.representative.lastChangedAt).getTime();
-      if (recencyDiff !== 0) {
-        return recencyDiff;
-      }
-      return filters.sort === 'price-asc'
-        ? a.representative.price - b.representative.price
-        : b.representative.price - a.representative.price;
-    });
+    return sortGroups(livestockOrPlant, categoryByFishId, categoryRank, filters.sort);
   }, [filteredListings, filters.sort, index]);
 
   function handleFilterChange(next: FilterState) {

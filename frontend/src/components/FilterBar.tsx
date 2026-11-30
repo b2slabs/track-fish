@@ -9,7 +9,7 @@ import {
 import type { StoreIndexMeta } from '@/types/data';
 
 export type AvailabilityFilter = 'all' | 'available' | 'unavailable';
-export type SortOrder = 'price-asc' | 'price-desc';
+export type SortOrder = 'price-asc' | 'price-desc' | 'recent';
 
 export interface FilterState {
   search: string;
@@ -84,7 +84,7 @@ export function FilterBar({ stores, value, onChange }: FilterBarProps) {
 
       <div className="w-full sm:w-44">
         <label htmlFor="sort" className="mb-1 block text-sm font-medium">
-          Sort by price
+          Sort by
         </label>
         <Select
           value={value.sort}
@@ -96,6 +96,7 @@ export function FilterBar({ stores, value, onChange }: FilterBarProps) {
           <SelectContent>
             <SelectItem value="price-asc">Price: low to high</SelectItem>
             <SelectItem value="price-desc">Price: high to low</SelectItem>
+            <SelectItem value="recent">Recently changed</SelectItem>
           </SelectContent>
         </Select>
       </div>
