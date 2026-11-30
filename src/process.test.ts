@@ -133,6 +133,32 @@ test('second run with a real price change and a restock: those Listings get Chan
   });
 });
 
+test('lastChangedAt only advances on a real change, not on every observation', () => {
+  withTempDataDir((dataDir) => {
+    processStoreRun({ store, rawData: cloneRaw(), dataDir, now: new Date('2026-11-18T00:00:00.000Z') });
+    processStoreRun({ store, rawData: cloneRaw(), dataDir, now: new Date('2026-11-19T00:00:00.000Z') });
+
+    const changedRaw = cloneRaw();
+    changedRaw.products[0].variants[0].price = '79.99';
+    processStoreRun({ store, rawData: changedRaw, dataDir, now: new Date('2026-11-20T00:00:00.000Z') });
+
+    const index = readIndexFile(dataDir);
+
+    const tetra = index.listings.find((l) => l.productIdentifier === rawFixture.products[0].id.toString())!;
+    assert.equal(tetra.lastObservedAt, '2026-11-20T00:00:00.000Z');
+    // The price change happened on the third run, so lastChangedAt jumps
+    // straight there -- not the second run's unchanged re-observation.
+    assert.equal(tetra.lastChangedAt, '2026-11-20T00:00:00.000Z');
+
+    const guppy = index.listings.find((l) => l.productIdentifier === '15109197660527')!;
+    assert.equal(guppy.lastObservedAt, '2026-11-20T00:00:00.000Z');
+    // Never changed after its first observation -- lastChangedAt stays
+    // pinned to the run it was first seen in, even though lastObservedAt
+    // has advanced twice since.
+    assert.equal(guppy.lastChangedAt, '2026-11-18T00:00:00.000Z');
+  });
+});
+
 function cloneRawWithLoachAvailable(): typeof rawFixture {
   const raw = cloneRaw();
   raw.products[1].variants[0].available = true; // Chinese Hillstream Loach starts in stock

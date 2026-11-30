@@ -86,16 +86,19 @@ export function BrowsePage() {
 
   // One card per Canonical Fish (issue #20): group the filtered Listings by
   // canonicalFishId, then sort groups by:
-  //   1. category tier (issue #54) — fish/livestock above plants above
-  //      everything else, derived from the group's representative Listing
-  //      since that's the same Listing already driving the card's name/
-  //      price/image. This runs ahead of availability/price so a cheap,
-  //      in-stock accessory (e.g. "Item Customizations" $0.01) can never
-  //      outrank a genuine fish the way it could before this sort key
-  //      existed.
+  //   1. category tier (issue #54) — fish above snails above plants,
+  //      derived from the group's representative Listing since that's the
+  //      same Listing already driving the card's name/price/image. This
+  //      runs ahead of availability/price so a cheap, in-stock accessory
+  //      (e.g. "Item Customizations" $0.01) can never outrank a genuine
+  //      fish the way it could before this sort key existed. `other`-tier
+  //      groups never reach this sort at all — see the filter below.
   //   2. in-stock first (regardless of price direction) within a tier,
-  //   3. representative (lowest across Stores) price within an
-  //      availability tier.
+  //   3. most-recently-changed first within an availability tier — a
+  //      listing whose price/availability actually changed recently
+  //      surfaces ahead of one that's been sitting unchanged for months,
+  //      even at the same price,
+  //   4. representative (lowest across Stores) price within that.
   // This same pipeline runs for both the default browse order and search
   // results, since search only affects `filteredListings` upstream — so
   // tiering applies identically either way.
@@ -109,18 +112,31 @@ export function BrowsePage() {
     // BrowsePage mount" into a multi-second cost on its own, independent of
     // and in addition to the index.json fetch/parse cost fixed by caching
     // in useIndex (issue #60).
-    const rankByFishId = new Map<string, number>();
+    const categoryByFishId = new Map<string, ReturnType<typeof categorizeListing>>();
     for (const group of grouped) {
-      rankByFishId.set(group.canonicalFishId, categoryRank(categorizeListing(group.representative)));
+      categoryByFishId.set(group.canonicalFishId, categorizeListing(group.representative));
     }
-    return grouped.sort((a, b) => {
+    // Accessories, fees, and other non-livestock/plant junk never belong
+    // on the browse page at all — unlike fish/snail/plant, this tier isn't
+    // just sorted last, it's excluded outright (issue #130).
+    const livestockOrPlant = grouped.filter(
+      (group) => categoryByFishId.get(group.canonicalFishId) !== 'other',
+    );
+    return livestockOrPlant.sort((a, b) => {
       const rankDiff =
-        (rankByFishId.get(a.canonicalFishId) ?? 0) - (rankByFishId.get(b.canonicalFishId) ?? 0);
+        categoryRank(categoryByFishId.get(a.canonicalFishId)!) -
+        categoryRank(categoryByFishId.get(b.canonicalFishId)!);
       if (rankDiff !== 0) {
         return rankDiff;
       }
       if (a.available !== b.available) {
         return a.available ? -1 : 1;
+      }
+      const recencyDiff =
+        new Date(b.representative.lastChangedAt).getTime() -
+        new Date(a.representative.lastChangedAt).getTime();
+      if (recencyDiff !== 0) {
+        return recencyDiff;
       }
       return filters.sort === 'price-asc'
         ? a.representative.price - b.representative.price

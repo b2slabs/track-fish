@@ -184,6 +184,7 @@ test('migrating real pre-fix data: two already-separate listingIds with their ow
           scientificName: 'Tanichthys albonubes',
           firstObservedAt: now,
           lastObservedAt: now,
+          lastChangedAt: now,
         },
         {
           productIdentifier: '2',
@@ -202,6 +203,7 @@ test('migrating real pre-fix data: two already-separate listingIds with their ow
           scientificName: 'Tanichthys albonubes',
           firstObservedAt: now,
           lastObservedAt: now,
+          lastChangedAt: now,
         },
       ],
     });
