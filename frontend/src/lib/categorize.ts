@@ -85,7 +85,7 @@ const OTHER_KEYWORDS = [
   'reverse osmosis', 'ro water', 'water conditioner',
   'dechlorinator', 'water treatment', 'aquarium salt', 'marine salt',
   'sea salt', 'fertilizer', 'co2', 'ph up', 'ph down', 'ph buffer',
-  'medication', 'dewormer', 'parasite treatment',
+  'medication', 'dewormer', 'parasite treatment', 'revive',
 
   // Tubing / plumbing / hardware
   'airline', 'air line', 'air pump', 'air stone', 'tubing', 'bulkhead',
@@ -101,10 +101,17 @@ const OTHER_KEYWORDS = [
 
   // Supplies / decor / consumables
   'substrate', 'gravel', 'sand', 'decor', 'ornament', 'background',
-  'test kit', 'test strip', 'net', 'scraper', 'magnet cleaner',
+  'test kit', 'test strip', 'net', 'nets', 'scraper', 'magnet cleaner',
   'algae pad', 'aquarium stand', 'tank stand', 'tank lid', 'tank cover',
   'sealant', 'silicone', 'glue', 'breeding cave', 'spawning cave',
   'hide', 'botanicals', 'replacement', 'kit',
+
+  // Shipping/transport bags -- specifically the two-word "fish bag(s)"
+  // phrase, not bare "bag"/"bags": a bare match would also catch
+  // genuine bulk-livestock listings like "Bag of Danios" or "Bag of
+  // Schooling Fish", where the bag is just how real fish are packaged,
+  // not the product itself.
+  'fish bag', 'fish bags',
 
   // Food / supplements
   'food', 'pellet', 'pellets', 'flake', 'flakes', 'frozen cube',
@@ -113,6 +120,12 @@ const OTHER_KEYWORDS = [
   // Merchandise/apparel (stores occasionally sell branded swag alongside
   // livestock/plants)
   't-shirt', 'tee', 'hoodie', 'sticker', 'apparel', 'keychain', 'mug',
+
+  // Novelty/joke items a Store's title often carries its own branded
+  // name in (e.g. "The Wet Spot Tropical Fish® Condom") -- without this,
+  // the brand name's own "fish"/"tropical" words let it slip through to
+  // the fish tier instead of being excluded as junk.
+  'condom', 'condoms',
 ];
 
 // Aquatic plant names and plant-specific product nouns.
@@ -144,8 +157,8 @@ const SNAIL_KEYWORDS = ['snail', 'snails', 'nerite', 'mystery snail', 'assassin 
 // aquarium invertebrates other than snails (see SNAIL_KEYWORDS above),
 // and the generic nouns used when a Listing has no specific species name.
 const FISH_KEYWORDS = [
-  'fish', 'tetra', 'barb', 'danio', 'rasbora', 'cory', 'corydoras',
-  'corydora', 'pleco', 'bushynose', 'bristlenose', 'catfish', 'loach',
+  'fish', 'tetra', 'barb', 'danio', 'danios', 'rasbora', 'cory', 'corydoras',
+  'corydora', 'pleco', 'bushynose', 'bristlenose', 'catfish', 'loach', 'loaches',
   'cichlid', 'oscar', 'discus', 'angelfish', 'betta', 'gourami',
   'killifish', 'livebearer', 'molly', 'mollies', 'platy', 'platys',
   'guppy', 'swordtail', 'goldfish', 'oranda', 'koi', 'shark', 'ray',
