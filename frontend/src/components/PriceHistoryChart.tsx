@@ -742,20 +742,18 @@ function LinesOverlay({
               );
             })}
             {line.outOfStockSegments.map(([start, end], segIdx) => {
-              const a = pointXY(rect, domain, start);
               const b = pointXY(rect, domain, end);
               const isHovered = end.key === hoveredKey;
               const endIsSynthetic = !realPointKeys.has(end.key);
               return (
                 <g key={`${line.key}-oos-${segIdx}`}>
-                  <line
-                    x1={a.cx}
-                    y1={a.cy}
-                    x2={b.cx}
-                    y2={b.cy}
+                  <path
+                    d={stepPath(rect, domain, [start, end])}
+                    fill="none"
                     stroke={OUT_OF_STOCK_COLOR}
                     strokeOpacity={OUT_OF_STOCK_OPACITY}
                     strokeWidth={LINE_WIDTH}
+                    strokeLinejoin="round"
                     strokeLinecap="round"
                   />
                   {endIsSynthetic && (
