@@ -35,6 +35,26 @@ test('a themed container product is classified as other, not the themed species'
   expect(categorizeListing(listing('Betta Bowl'))).toBe('other');
 });
 
+test('a branded novelty item themed around a store name is classified as other', () => {
+  expect(categorizeListing(listing('The Wet Spot Tropical Fish® Condom'))).toBe('other');
+});
+
+test('shipping/net accessories are classified as other, including plurals', () => {
+  expect(categorizeListing(listing('Fish Nets'))).toBe('other');
+  expect(categorizeListing(listing('4" Fish Bags - 4" x 16" x .003 - Heavy Duty Bags'))).toBe('other');
+  expect(categorizeListing(listing('Filter Wool'))).toBe('other');
+});
+
+test('a branded treatment themed around a species name is classified as other', () => {
+  expect(categorizeListing(listing('Aquarium Solutions Betta Revive 0.08 oz'))).toBe('other');
+});
+
+test('a bulk-fish listing packaged in a bag is still classified as fish, not other', () => {
+  expect(categorizeListing(listing('Bag of Danios'))).toBe('fish');
+  expect(categorizeListing(listing('Bag of Loaches'))).toBe('fish');
+  expect(categorizeListing(listing('Bag of Schooling Fish'))).toBe('fish');
+});
+
 test('category rank orders fish above snail above plant above other', () => {
   expect(categoryRank('fish')).toBeLessThan(categoryRank('snail'));
   expect(categoryRank('snail')).toBeLessThan(categoryRank('plant'));
