@@ -10,29 +10,11 @@ import type { StoreIndexMeta } from '@/types/data';
 
 export type AvailabilityFilter = 'all' | 'available' | 'unavailable';
 export type SortOrder = 'price-asc' | 'price-desc' | 'recent';
-/**
- * "What recently changed" filter (issue #140, problem 3) -- deliberately
- * its own dimension, not folded into `AvailabilityFilter`, even though
- * 'restocked' is availability-adjacent: `availability` answers "is it in
- * stock RIGHT NOW", while this answers "did something notable happen
- * RECENTLY" -- a Listing can be in stock today having been restocked two
- * weeks ago (not recent -> 'all' here), or out of stock today having just
- * gone out of stock an hour ago (recent -> 'went-out-of-stock' here, but
- * `availability: 'unavailable'` either way). Folding them into one radio
- * would force a choice between the two questions instead of letting a
- * shopper combine them (e.g. "in stock" + "recently restocked").
- * 'out-of-stock' is deliberately NOT one of these options -- the existing
- * `availability: 'unavailable'` filter already answers that question
- * (is it out of stock right now), and this dimension's job is specifically
- * the things `availability` can't tell you: recency and direction.
- */
-export type ChangeFilter = 'all' | 'new' | 'restocked' | 'price-change';
 
 export interface FilterState {
   search: string;
   storeSlug: string; // 'all' or a storeSlug key
   availability: AvailabilityFilter;
-  changeFilter: ChangeFilter;
   sort: SortOrder;
 }
 
@@ -96,28 +78,6 @@ export function FilterBar({ stores, value, onChange }: FilterBarProps) {
             <SelectItem value="all">All</SelectItem>
             <SelectItem value="available">In stock</SelectItem>
             <SelectItem value="unavailable">Out of stock</SelectItem>
-          </SelectContent>
-        </Select>
-      </div>
-
-      <div className="w-full sm:w-44">
-        <label htmlFor="change-filter" className="mb-1 block text-sm font-medium">
-          Recent activity
-        </label>
-        <Select
-          value={value.changeFilter}
-          onValueChange={(changeFilter) =>
-            onChange({ ...value, changeFilter: changeFilter as ChangeFilter })
-          }
-        >
-          <SelectTrigger id="change-filter" className="w-full">
-            <SelectValue />
-          </SelectTrigger>
-          <SelectContent>
-            <SelectItem value="all">Any</SelectItem>
-            <SelectItem value="new">Newly added</SelectItem>
-            <SelectItem value="restocked">Recently restocked</SelectItem>
-            <SelectItem value="price-change">Price changed</SelectItem>
           </SelectContent>
         </Select>
       </div>
