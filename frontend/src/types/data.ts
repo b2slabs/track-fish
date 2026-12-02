@@ -37,7 +37,23 @@ export interface Listing {
    * run regardless), this only advances on a real change.
    */
   lastChangedAt: string;
+  /**
+   * What kind of change `lastChangedAt` refers to (issue #140) -- lets the
+   * browse page say *what* changed (restocked, price up/down, etc.), not
+   * just *when*, without fetching each Canonical Fish's full history file.
+   * See `src/types/listing.ts` on `main` for the derivation/precedence
+   * rule this mirrors. Absent on data written before this field existed.
+   */
+  lastChangeType?: LastChangeType;
 }
+
+export type LastChangeType =
+  | 'first-observed'
+  | 'price-increase'
+  | 'price-decrease'
+  | 'restocked'
+  | 'out-of-stock'
+  | 'variants-changed';
 
 export type HistoryEventType = 'change';
 

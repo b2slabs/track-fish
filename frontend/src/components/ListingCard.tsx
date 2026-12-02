@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { Badge } from '@/components/ui/badge';
 import { Card, CardContent, CardHeader } from '@/components/ui/card';
+import { describeLastChange } from '@/lib/change-badge';
 import { getDisplayName } from '@/lib/display-name';
 import { formatPrice } from '@/lib/format';
 import { isSoldOutPlaceholder } from '@/lib/listing-freshness';
@@ -52,6 +53,11 @@ export function ListingCard({
   // reading `commonName`/`scientificName` off the Listing directly, so
   // they can't drift back apart.
   const displayName = getDisplayName(listing);
+  // issue #140: surfaces what kind of change (and how recently) drives
+  // this Listing's `lastChangedAt` -- only set when it's recent enough to
+  // be worth flagging (see `describeLastChange`'s threshold), so most
+  // cards render exactly as before with no extra badge.
+  const changeBadge = describeLastChange(listing);
 
   return (
     <Card className="flex flex-col overflow-hidden">
@@ -88,6 +94,7 @@ export function ListingCard({
                 ? 'In stock'
                 : 'Out of stock'}
           </Badge>
+          {changeBadge && <Badge variant="outline">{changeBadge}</Badge>}
         </div>
       </CardHeader>
       <CardContent className="flex-1 pb-2">
@@ -115,10 +122,20 @@ export function ListingCard({
               .map((v) => v.price)
               .filter((p) => !isSoldOutPlaceholder(p));
             if (realPrices.length === 0) return null;
+            const minVariantPrice = Math.min(...realPrices);
+            // issue #140 (problem 1): `listing.price` already IS the
+            // min in-stock variant price in the common case (see
+            // `src/lib/*-parser.ts`'s "derives price as the lowest
+            // in-stock variant price" logic) -- repeating the exact same
+            // figure just shown above as "From $X" reads as a mistake,
+            // not a useful detail. Only append "from $Y" here when it
+            // actually differs from the price already on screen.
             return (
               <p className="text-xs text-muted-foreground">
-                {listing.variants.length} variants · from{' '}
-                {formatPrice(Math.min(...realPrices), listing.currency)}
+                {listing.variants.length} variants
+                {minVariantPrice !== listing.price && (
+                  <> · from {formatPrice(minVariantPrice, listing.currency)}</>
+                )}
               </p>
             );
           })()}

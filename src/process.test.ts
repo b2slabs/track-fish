@@ -159,6 +159,38 @@ test('lastChangedAt only advances on a real change, not on every observation', (
   });
 });
 
+test('lastChangeType classifies the last real change, and carries through unchanged runs (issue #140)', () => {
+  withTempDataDir((dataDir) => {
+    processStoreRun({ store, rawData: cloneRaw(), dataDir, now: new Date('2026-11-18T00:00:00.000Z') });
+
+    const changedRaw = cloneRaw();
+    // Peugeot Tetra: price increase.
+    changedRaw.products[0].variants[0].price = '79.99';
+    // Chinese Hillstream Loach: restocked.
+    changedRaw.products[1].variants[0].available = true;
+    processStoreRun({ store, rawData: changedRaw, dataDir, now: new Date('2026-11-19T00:00:00.000Z') });
+
+    const index = readIndexFile(dataDir);
+
+    const tetra = index.listings.find((l) => l.productIdentifier === rawFixture.products[0].id.toString())!;
+    assert.equal(tetra.lastChangeType, 'price-increase');
+
+    const loach = index.listings.find((l) => l.productIdentifier === rawFixture.products[1].id.toString())!;
+    assert.equal(loach.lastChangeType, 'restocked');
+
+    // Guppy was observed again, unchanged -- lastChangeType stays whatever
+    // it was first set to (first-observed), same as lastChangedAt.
+    const guppy = index.listings.find((l) => l.productIdentifier === '15109197660527')!;
+    assert.equal(guppy.lastChangeType, 'first-observed');
+
+    // A further unchanged run must not clear lastChangeType away.
+    processStoreRun({ store, rawData: changedRaw, dataDir, now: new Date('2026-11-20T00:00:00.000Z') });
+    const indexAfter = readIndexFile(dataDir);
+    const tetraAfter = indexAfter.listings.find((l) => l.productIdentifier === rawFixture.products[0].id.toString())!;
+    assert.equal(tetraAfter.lastChangeType, 'price-increase');
+  });
+});
+
 function cloneRawWithLoachAvailable(): typeof rawFixture {
   const raw = cloneRaw();
   raw.products[1].variants[0].available = true; // Chinese Hillstream Loach starts in stock

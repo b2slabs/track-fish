@@ -1,4 +1,4 @@
-import type { Listing, ListingVariant, HistoryEvent } from '../types/listing.js';
+import type { Listing, ListingVariant, HistoryEvent, LastChangeType } from '../types/listing.js';
 
 /**
  * Compares a Listing's new state against its previously known state and
@@ -43,6 +43,48 @@ export function diffListing(previous: Listing | undefined, next: Listing): Histo
     return { ...base, type: 'change', changedFields };
   }
 
+  return undefined;
+}
+
+/**
+ * Classifies the *kind* of change a (non-undefined) `diffListing` result
+ * represents, for `Listing.lastChangeType` (issue #140) -- separate from
+ * `diffListing` itself because `diffListing`'s job is "did anything
+ * change, and which top-level fields" (used to decide whether to write a
+ * Change Event at all), while this is a display-oriented classification
+ * only ever needed once that answer is already "yes".
+ *
+ * Precedence when more than one thing changed in the same run: a
+ * restock/out-of-stock flip outranks a same-event price change -- a
+ * shopper cares more that something came back in stock than that its
+ * price also happened to move that day -- which outranks a price
+ * direction, which outranks a bare variants-changed (e.g. a new size
+ * option appearing with no price/availability change at all).
+ *
+ * Returns undefined only if called with a `diffEvent` that doesn't
+ * actually represent a change (callers should guard on `diffListing`'s
+ * own return value instead of calling this speculatively).
+ */
+export function classifyLastChangeType(
+  previous: Listing | undefined,
+  next: Listing,
+  diffEvent: HistoryEvent | undefined
+): LastChangeType | undefined {
+  if (!diffEvent) {
+    return undefined;
+  }
+  if (!previous) {
+    return 'first-observed';
+  }
+  if (previous.available !== next.available) {
+    return next.available ? 'restocked' : 'out-of-stock';
+  }
+  if (previous.price !== next.price) {
+    return next.price > previous.price ? 'price-increase' : 'price-decrease';
+  }
+  if (diffEvent.changedFields?.includes('variants')) {
+    return 'variants-changed';
+  }
   return undefined;
 }
 
