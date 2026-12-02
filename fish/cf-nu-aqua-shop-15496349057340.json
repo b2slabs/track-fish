@@ -8,7 +8,7 @@
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "24K Gold Shrimp",
-      "lastCheckedAt": "2026-11-30T22:03:09.635Z"
+      "lastCheckedAt": "2026-12-02T03:48:41.546Z"
     }
   ],
   "events": [
@@ -70,6 +70,27 @@
       "type": "change",
       "changedFields": [
         "available",
+        "variants"
+      ],
+      "listingId": "nu-aqua-shop:15496349057340",
+      "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-02T03:48:41.546Z",
+      "price": 4.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "68192747323708",
+          "label": "Title",
+          "price": 4.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
         "variants"
       ],
       "listingId": "nu-aqua-shop:15496349057340",

@@ -8,21 +8,21 @@
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Cardinal Sulawesi Shrimp (Caridina dennerli), BREDBY: AQUATIC ARTS",
-      "lastCheckedAt": "2026-11-30T21:59:42.126Z"
+      "lastCheckedAt": "2026-12-02T03:45:11.838Z"
     },
     {
       "listingId": "monster-aquarium:6996353384657",
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Sulawesi Cardinal Shrimp (Caridina dennerli)",
-      "lastCheckedAt": "2026-11-30T22:00:15.136Z"
+      "lastCheckedAt": "2026-12-02T03:45:44.389Z"
     },
     {
       "listingId": "dans-fish:10127113978154",
       "storeSlug": "dans-fish",
       "storeName": "Dan's Fish",
       "commonName": "Cardinal Sulawesi Shrimp, (4 pack)",
-      "lastCheckedAt": "2026-11-30T22:03:26.223Z"
+      "lastCheckedAt": "2026-12-02T03:48:58.614Z"
     }
   ],
   "events": [
@@ -109,6 +109,51 @@
       ],
       "listingId": "dans-fish:10127113978154",
       "storeSlug": "dans-fish"
+    },
+    {
+      "observedAt": "2026-12-02T03:45:11.838Z",
+      "price": 16.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "39960199331926",
+          "label": "1 Shrimp",
+          "price": 16.99,
+          "available": true
+        },
+        {
+          "id": "39960199364694",
+          "label": "3 Shrimp",
+          "price": 49.99,
+          "available": true
+        },
+        {
+          "id": "39960199397462",
+          "label": "5 Shrimp",
+          "price": 76.99,
+          "available": true
+        },
+        {
+          "id": "39960199430230",
+          "label": "10 Shrimp",
+          "price": 138.99,
+          "available": true
+        },
+        {
+          "id": "39960317263958",
+          "label": "20 Shrimp",
+          "price": 249.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T21:59:42.126Z",
+      "listingId": "aquatic-arts:6783197708374",
+      "storeSlug": "aquatic-arts"
     }
   ]
 }

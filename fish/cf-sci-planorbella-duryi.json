@@ -8,14 +8,14 @@
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Ramshorn Snail",
-      "lastCheckedAt": "2026-11-30T22:03:09.635Z"
+      "lastCheckedAt": "2026-12-02T03:48:41.546Z"
     },
     {
       "listingId": "buce-plant:8324769349832",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Ramshorn Snails",
-      "lastCheckedAt": "2026-11-30T22:02:16.364Z"
+      "lastCheckedAt": "2026-12-02T03:47:47.139Z"
     }
   ],
   "events": [
@@ -223,6 +223,34 @@
         "variants"
       ],
       "confirmedSameUntil": "2026-11-27T04:39:04.942Z",
+      "listingId": "nu-aqua-shop:10006359540028",
+      "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-02T03:48:41.546Z",
+      "price": 0.49,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "52741912232252",
+          "label": "Regular",
+          "price": 2.49,
+          "available": false
+        },
+        {
+          "id": "52741912265020",
+          "label": "Small",
+          "price": 0.49,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:03:09.635Z",
       "listingId": "nu-aqua-shop:10006359540028",
       "storeSlug": "nu-aqua-shop"
     }

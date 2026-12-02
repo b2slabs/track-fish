@@ -8,21 +8,21 @@
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "Electric Yellow 1.25\"",
-      "lastCheckedAt": "2026-11-30T22:00:31.706Z"
+      "lastCheckedAt": "2026-12-02T03:46:00.920Z"
     },
     {
       "listingId": "aquarium-fish:5403957318",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Electric Yellow Cichlid",
-      "lastCheckedAt": "2026-11-30T22:01:20.549Z"
+      "lastCheckedAt": "2026-12-02T03:46:50.501Z"
     },
     {
       "listingId": "aquatic-arts:14966292873583",
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Electric Yellow Cichlid (Labidochromis caeruleus) – Tank-Bred",
-      "lastCheckedAt": "2026-11-30T21:59:42.126Z"
+      "lastCheckedAt": "2026-12-02T03:45:11.838Z"
     }
   ],
   "events": [
@@ -344,6 +344,40 @@
       "listingId": "aquarium-fish:5403957318",
       "storeSlug": "aquarium-fish",
       "confirmedSameUntil": "2026-11-25T19:02:12.467Z"
+    },
+    {
+      "observedAt": "2026-12-02T03:46:50.501Z",
+      "price": 9.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "16883629126",
+          "label": "Small (1\")",
+          "price": 3.89,
+          "available": false
+        },
+        {
+          "id": "1057545814041",
+          "label": "Medium (2\")",
+          "price": 9.99,
+          "available": true
+        },
+        {
+          "id": "39617292337233",
+          "label": "Large",
+          "price": 19.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:01:20.549Z",
+      "listingId": "aquarium-fish:5403957318",
+      "storeSlug": "aquarium-fish"
     }
   ]
 }

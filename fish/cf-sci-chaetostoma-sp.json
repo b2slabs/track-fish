@@ -8,21 +8,21 @@
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Spotted Rubber Lip",
-      "lastCheckedAt": "2026-11-30T22:01:52.437Z"
+      "lastCheckedAt": "2026-12-02T03:47:22.735Z"
     },
     {
       "listingId": "nu-aqua-shop:10159242740028",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Pitbull Pleco",
-      "lastCheckedAt": "2026-11-30T22:03:09.635Z"
+      "lastCheckedAt": "2026-12-02T03:48:41.546Z"
     },
     {
       "listingId": "aquarium-fish:222543216665+6655749382+6656071302",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Pitbull Pleco",
-      "lastCheckedAt": "2026-11-30T22:01:20.549Z"
+      "lastCheckedAt": "2026-12-02T03:46:50.501Z"
     }
   ],
   "events": [
@@ -214,6 +214,62 @@
         "variants"
       ],
       "confirmedSameUntil": "2026-11-27T04:39:04.942Z",
+      "listingId": "nu-aqua-shop:10159242740028",
+      "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-02T03:46:50.501Z",
+      "price": 19.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "32267397660753",
+          "label": "Medium",
+          "price": 21.59,
+          "available": true
+        },
+        {
+          "id": "32267402346577",
+          "label": "Medium (2\")",
+          "price": 19.99,
+          "available": true
+        },
+        {
+          "id": "32267402936401",
+          "label": "Medium",
+          "price": 27.29,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:01:20.549Z",
+      "listingId": "aquarium-fish:222543216665+6655749382+6656071302",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-02T03:48:41.546Z",
+      "price": 22.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "52158660346172",
+          "label": "Title",
+          "price": 22.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:03:09.635Z",
       "listingId": "nu-aqua-shop:10159242740028",
       "storeSlug": "nu-aqua-shop"
     }

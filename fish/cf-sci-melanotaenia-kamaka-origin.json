@@ -8,28 +8,28 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Kamaka Rainbowfish",
-      "lastCheckedAt": "2026-11-30T22:01:20.549Z"
+      "lastCheckedAt": "2026-12-02T03:46:50.501Z"
     },
     {
       "listingId": "global-exoticquatics:8514127331520",
       "storeSlug": "global-exoticquatics",
       "storeName": "Global Exoticquatics",
       "commonName": "Kamaka Rainbow Fish",
-      "lastCheckedAt": "2026-11-30T22:03:01.873Z"
+      "lastCheckedAt": "2026-12-02T03:48:33.551Z"
     },
     {
       "listingId": "imperial-tropicals:8398048919859",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Kamaka Rainbowfish",
-      "lastCheckedAt": "2026-11-30T22:01:52.437Z"
+      "lastCheckedAt": "2026-12-02T03:47:22.735Z"
     },
     {
       "listingId": "dans-fish:10127178137898",
       "storeSlug": "dans-fish",
       "storeName": "Dan's Fish",
       "commonName": "Kamaka Rainbowfish",
-      "lastCheckedAt": "2026-11-30T22:03:26.223Z"
+      "lastCheckedAt": "2026-12-02T03:48:58.614Z"
     }
   ],
   "events": [
@@ -323,6 +323,50 @@
       "confirmedSameUntil": "2026-11-29T17:30:55.143Z",
       "listingId": "imperial-tropicals:8398048919859",
       "storeSlug": "imperial-tropicals"
+    },
+    {
+      "observedAt": "2026-12-02T03:46:50.501Z",
+      "price": 13.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "23484162277457",
+          "label": "Title",
+          "price": 13.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:01:20.549Z",
+      "listingId": "aquarium-fish:3073431404625",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-02T03:48:58.614Z",
+      "price": 27.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "51534094270762",
+          "label": "Unsexed",
+          "price": 27.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:03:26.223Z",
+      "listingId": "dans-fish:10127178137898",
+      "storeSlug": "dans-fish"
     }
   ]
 }

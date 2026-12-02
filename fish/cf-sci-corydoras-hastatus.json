@@ -8,49 +8,49 @@
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Tail Spot Pygmy Cory (Corydoras hastatus) - Tank Bred",
-      "lastCheckedAt": "2026-11-30T21:59:42.126Z"
+      "lastCheckedAt": "2026-12-02T03:45:11.838Z"
     },
     {
       "listingId": "aquarium-fish:4676233199697",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Cory Hastatus",
-      "lastCheckedAt": "2026-11-30T22:01:20.549Z"
+      "lastCheckedAt": "2026-12-02T03:46:50.501Z"
     },
     {
       "listingId": "dans-fish:10127107195178",
       "storeSlug": "dans-fish",
       "storeName": "Dan's Fish",
       "commonName": "Corydoras hastatus",
-      "lastCheckedAt": "2026-11-30T22:03:26.223Z"
+      "lastCheckedAt": "2026-12-02T03:48:58.614Z"
     },
     {
       "listingId": "wet-spot-tropical-fish:682585+695400",
       "storeSlug": "wet-spot-tropical-fish",
       "storeName": "The Wet Spot Tropical Fish",
       "commonName": "Corydoras hastatus",
-      "lastCheckedAt": "2026-11-30T22:03:37.311Z"
+      "lastCheckedAt": "2026-12-02T03:49:09.943Z"
     },
     {
       "listingId": "nationwide-aquatics-usa:8503919640729",
       "storeSlug": "nationwide-aquatics-usa",
       "storeName": "Nationwide Aquatics USA",
       "commonName": "Tail Spot Pygmy Cory (Gastrodermus hastatus)",
-      "lastCheckedAt": "2026-11-30T22:00:51.999Z"
+      "lastCheckedAt": "2026-12-02T03:46:21.487Z"
     },
     {
       "listingId": "aqua-imports:152641+39543",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Tail Spot Pygmy Cory (Gastrodermus hastatus)",
-      "lastCheckedAt": "2026-11-30T22:03:47.319Z"
+      "lastCheckedAt": "2026-12-02T03:49:20.402Z"
     },
     {
       "listingId": "nu-aqua-shop:10006360686908",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Tail Spot Pygmy Cory",
-      "lastCheckedAt": "2026-11-30T22:03:09.635Z"
+      "lastCheckedAt": "2026-12-02T03:48:41.546Z"
     }
   ],
   "events": [
@@ -439,6 +439,91 @@
       ],
       "listingId": "aquatic-arts:9453548830999",
       "storeSlug": "aquatic-arts"
+    },
+    {
+      "observedAt": "2026-12-02T03:46:50.501Z",
+      "price": 12.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "32563044548689",
+          "label": "Title",
+          "price": 12.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:01:20.549Z",
+      "listingId": "aquarium-fish:4676233199697",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-02T03:48:41.546Z",
+      "price": 19.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "51633980506428",
+          "label": "Single",
+          "price": 19.99,
+          "available": true
+        },
+        {
+          "id": "51633980440892",
+          "label": "Group of 3",
+          "price": 53.97,
+          "available": false
+        },
+        {
+          "id": "51633980473660",
+          "label": "Group of 6",
+          "price": 101.95,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:03:09.635Z",
+      "listingId": "nu-aqua-shop:10006360686908",
+      "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-02T03:49:20.402Z",
+      "price": 14.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "152641",
+          "label": "Default",
+          "price": 14.99,
+          "available": true
+        },
+        {
+          "id": "39543",
+          "label": "Default",
+          "price": 4.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:03:47.319Z",
+      "listingId": "aqua-imports:152641+39543",
+      "storeSlug": "aqua-imports"
     }
   ]
 }

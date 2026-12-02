@@ -8,14 +8,14 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Naso Tang",
-      "lastCheckedAt": "2026-11-30T22:01:20.549Z"
+      "lastCheckedAt": "2026-12-02T03:46:50.501Z"
     },
     {
       "listingId": "aqua-imports:154588",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Naso Tang (Naso lituratus)",
-      "lastCheckedAt": "2026-11-30T22:03:47.319Z"
+      "lastCheckedAt": "2026-12-02T03:49:20.402Z"
     }
   ],
   "events": [
@@ -104,6 +104,40 @@
       "listingId": "aquarium-fish:7916774854",
       "storeSlug": "aquarium-fish",
       "confirmedSameUntil": "2026-11-25T19:02:12.467Z"
+    },
+    {
+      "observedAt": "2026-12-02T03:46:50.501Z",
+      "price": 97.29,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "185474940953",
+          "label": "Small (2-2.5\")",
+          "price": 97.29,
+          "available": true
+        },
+        {
+          "id": "42498594188",
+          "label": "Medium (3-3.5\")",
+          "price": 140.79,
+          "available": true
+        },
+        {
+          "id": "32267654987857",
+          "label": "Large (4-5\")",
+          "price": 216.29,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:01:20.549Z",
+      "listingId": "aquarium-fish:7916774854",
+      "storeSlug": "aquarium-fish"
     }
   ]
 }

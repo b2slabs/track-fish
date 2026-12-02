@@ -8,49 +8,49 @@
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Silver Arowana(Osteoglossum bicirrhosum)",
-      "lastCheckedAt": "2026-11-30T22:00:15.136Z"
+      "lastCheckedAt": "2026-12-02T03:45:44.389Z"
     },
     {
       "listingId": "aquahuna:4388877795403",
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "Silver Arowana",
-      "lastCheckedAt": "2026-11-30T22:00:31.706Z"
+      "lastCheckedAt": "2026-12-02T03:46:00.920Z"
     },
     {
       "listingId": "aquarium-fish:6657810182",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Silver Arowana",
-      "lastCheckedAt": "2026-11-30T22:01:20.549Z"
+      "lastCheckedAt": "2026-12-02T03:46:50.501Z"
     },
     {
       "listingId": "imperial-tropicals:8398039810355",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Silver Arowana (Osteoglossum bicirrhosum)",
-      "lastCheckedAt": "2026-11-30T22:01:52.437Z"
+      "lastCheckedAt": "2026-12-02T03:47:22.735Z"
     },
     {
       "listingId": "global-exoticquatics:10249447702720",
       "storeSlug": "global-exoticquatics",
       "storeName": "Global Exoticquatics",
       "commonName": "Silver Arowana",
-      "lastCheckedAt": "2026-11-30T22:03:01.873Z"
+      "lastCheckedAt": "2026-12-02T03:48:33.551Z"
     },
     {
       "listingId": "nu-aqua-shop:10399083725116",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Silver Arowana 3-4\"",
-      "lastCheckedAt": "2026-11-30T22:03:09.635Z"
+      "lastCheckedAt": "2026-12-02T03:48:41.546Z"
     },
     {
       "listingId": "aqua-imports:37687",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Silver Arowana (Osteoglossum bicirrhosum)",
-      "lastCheckedAt": "2026-11-30T22:03:47.319Z"
+      "lastCheckedAt": "2026-12-02T03:49:20.402Z"
     }
   ],
   "events": [
@@ -473,6 +473,67 @@
       "confirmedSameUntil": "2026-11-29T17:30:26.261Z",
       "listingId": "aquarium-fish:6657810182",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-02T03:46:50.501Z",
+      "price": 32.59,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "21040471046",
+          "label": "Small (3-4\")",
+          "price": 32.59,
+          "available": true
+        },
+        {
+          "id": "21212383477841",
+          "label": "Medium (4-5\")",
+          "price": 63.79,
+          "available": true
+        },
+        {
+          "id": "32267400544337",
+          "label": "Large (7-8\")",
+          "price": 86.59,
+          "available": false
+        },
+        {
+          "id": "32267400577105",
+          "label": "X-Large (10-12\")",
+          "price": 162.29,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "listingId": "aquarium-fish:6657810182",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-02T03:48:41.546Z",
+      "price": 62.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "53106727551292",
+          "label": "Title",
+          "price": 62.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:03:09.635Z",
+      "listingId": "nu-aqua-shop:10399083725116",
+      "storeSlug": "nu-aqua-shop"
     }
   ]
 }

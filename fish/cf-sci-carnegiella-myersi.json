@@ -8,35 +8,35 @@
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Pygmy Hatchet fish (Carnegiella myersi)",
-      "lastCheckedAt": "2026-11-30T22:00:15.136Z"
+      "lastCheckedAt": "2026-12-02T03:45:44.389Z"
     },
     {
       "listingId": "nu-aqua-shop:10006359441724",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Pygmy Hatchet",
-      "lastCheckedAt": "2026-11-30T22:03:09.635Z"
+      "lastCheckedAt": "2026-12-02T03:48:41.546Z"
     },
     {
       "listingId": "aquarium-fish:7036827697233",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Pygmy Hatchetfish",
-      "lastCheckedAt": "2026-11-30T22:01:20.549Z"
+      "lastCheckedAt": "2026-12-02T03:46:50.501Z"
     },
     {
       "listingId": "nationwide-aquatics-usa:8818951323801+8818954338457+8818954928281",
       "storeSlug": "nationwide-aquatics-usa",
       "storeName": "Nationwide Aquatics USA",
       "commonName": "Pygmy Hatchet (Carnegiella myersi)",
-      "lastCheckedAt": "2026-11-30T22:00:51.999Z"
+      "lastCheckedAt": "2026-12-02T03:46:21.487Z"
     },
     {
       "listingId": "aqua-imports:45730",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Myersi Pygmy Hatchet (Carnegiella myersi)",
-      "lastCheckedAt": "2026-11-30T22:03:47.319Z"
+      "lastCheckedAt": "2026-12-02T03:49:20.402Z"
     }
   ],
   "events": [
@@ -288,6 +288,50 @@
         "variants"
       ],
       "confirmedSameUntil": "2026-11-27T04:39:04.942Z",
+      "listingId": "nu-aqua-shop:10006359441724",
+      "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-02T03:46:50.501Z",
+      "price": 5.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "40234012672081",
+          "label": "Title",
+          "price": 5.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:01:20.549Z",
+      "listingId": "aquarium-fish:7036827697233",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-02T03:48:41.546Z",
+      "price": 6.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "51627671552316",
+          "label": "Title",
+          "price": 6.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:03:09.635Z",
       "listingId": "nu-aqua-shop:10006359441724",
       "storeSlug": "nu-aqua-shop"
     }

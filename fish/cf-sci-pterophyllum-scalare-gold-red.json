@@ -8,7 +8,7 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Red Head Gold Angelfish",
-      "lastCheckedAt": "2026-11-30T22:01:20.549Z"
+      "lastCheckedAt": "2026-12-02T03:46:50.501Z"
     }
   ],
   "events": [
@@ -77,6 +77,40 @@
       "listingId": "aquarium-fish:4609821212753",
       "storeSlug": "aquarium-fish",
       "confirmedSameUntil": "2026-11-25T19:02:12.467Z"
+    },
+    {
+      "observedAt": "2026-12-02T03:46:50.501Z",
+      "price": 19.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "32287214174289",
+          "label": "Medium (1.5-2\")",
+          "price": 19.99,
+          "available": false
+        },
+        {
+          "id": "32287214207057",
+          "label": "Large (2-3\")",
+          "price": 28.99,
+          "available": false
+        },
+        {
+          "id": "32287214239825",
+          "label": "Jumbo (4\")",
+          "price": 64.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:01:20.549Z",
+      "listingId": "aquarium-fish:4609821212753",
+      "storeSlug": "aquarium-fish"
     }
   ]
 }

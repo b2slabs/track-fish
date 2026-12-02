@@ -8,70 +8,70 @@
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Harlequin Rasbora (Trigonostigma heteromorpha), Tank-Bred",
-      "lastCheckedAt": "2026-11-30T21:59:42.126Z"
+      "lastCheckedAt": "2026-12-02T03:45:11.838Z"
     },
     {
       "listingId": "monster-aquarium:6975143674065",
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Harlequin Rasbora (Trigonostigma heteromorpha)",
-      "lastCheckedAt": "2026-11-30T22:00:15.136Z"
+      "lastCheckedAt": "2026-12-02T03:45:44.389Z"
     },
     {
       "listingId": "aquahuna:1724403810347",
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "Harlequin Rasbora (Size M)",
-      "lastCheckedAt": "2026-11-30T22:00:31.706Z"
+      "lastCheckedAt": "2026-12-02T03:46:00.920Z"
     },
     {
       "listingId": "ck-fish-world:8149536374999",
       "storeSlug": "ck-fish-world",
       "storeName": "CK Fish World",
       "commonName": "Harlequin Rasbora",
-      "lastCheckedAt": "2026-11-30T22:00:45.374Z"
+      "lastCheckedAt": "2026-12-02T03:46:14.780Z"
     },
     {
       "listingId": "shrimpy-business:6703159148629",
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Harlequin Rasbora",
-      "lastCheckedAt": "2026-11-30T22:00:55.780Z"
+      "lastCheckedAt": "2026-12-02T03:46:25.332Z"
     },
     {
       "listingId": "imperial-tropicals:8397998752051",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Harlequin Rasbora",
-      "lastCheckedAt": "2026-11-30T22:01:52.437Z"
+      "lastCheckedAt": "2026-12-02T03:47:22.735Z"
     },
     {
       "listingId": "nu-aqua-shop:10006357410108",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Harlequin Rasbora",
-      "lastCheckedAt": "2026-11-30T22:03:09.635Z"
+      "lastCheckedAt": "2026-12-02T03:48:41.546Z"
     },
     {
       "listingId": "aquarium-fish:6082647750+9211139162411",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Harlequin Rasbora",
-      "lastCheckedAt": "2026-11-30T22:01:20.549Z"
+      "lastCheckedAt": "2026-12-02T03:46:50.501Z"
     },
     {
       "listingId": "dans-fish:10127098052906",
       "storeSlug": "dans-fish",
       "storeName": "Dan's Fish",
       "commonName": "Harlequin Rasbora",
-      "lastCheckedAt": "2026-11-30T22:03:26.223Z"
+      "lastCheckedAt": "2026-12-02T03:48:58.614Z"
     },
     {
       "listingId": "aqua-imports:43971",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Harlequin Rasbora (Trigonostigma heteromorpha)",
-      "lastCheckedAt": "2026-11-30T22:03:47.319Z"
+      "lastCheckedAt": "2026-12-02T03:49:20.402Z"
     }
   ],
   "events": [
@@ -1641,6 +1641,68 @@
       ],
       "listingId": "imperial-tropicals:8397998752051",
       "storeSlug": "imperial-tropicals"
+    },
+    {
+      "observedAt": "2026-12-02T03:46:50.501Z",
+      "price": 3.89,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "48489317925163",
+          "label": "Harlequin Rasbora (School of 6)",
+          "price": 19.99,
+          "available": true
+        },
+        {
+          "id": "51428409901355",
+          "label": "Harlequin Rasbora",
+          "price": 3.89,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:01:20.549Z",
+      "listingId": "aquarium-fish:6082647750+9211139162411",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-02T03:48:41.546Z",
+      "price": 3.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "51642295320892",
+          "label": "Single",
+          "price": 3.99,
+          "available": true
+        },
+        {
+          "id": "51642295353660",
+          "label": "Group of 3",
+          "price": 9.07,
+          "available": true
+        },
+        {
+          "id": "51642295386428",
+          "label": "Group of 6",
+          "price": 16.25,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:03:09.635Z",
+      "listingId": "nu-aqua-shop:10006357410108",
+      "storeSlug": "nu-aqua-shop"
     }
   ]
 }

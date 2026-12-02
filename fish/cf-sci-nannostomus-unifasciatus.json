@@ -8,51 +8,24 @@
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "One Line Pencilfish (Nannostomus unifasciatus)",
-      "lastCheckedAt": "2026-11-30T22:03:47.319Z"
+      "lastCheckedAt": "2026-12-02T03:49:20.402Z"
     },
     {
       "listingId": "aquarium-fish:6657762886+8155825635627",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Zipper Pencilfish",
-      "lastCheckedAt": "2026-11-30T22:01:20.549Z"
+      "lastCheckedAt": "2026-12-02T03:46:50.501Z"
     },
     {
       "listingId": "nu-aqua-shop:10266136707388",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "One-Lined Pencilfish",
-      "lastCheckedAt": "2026-11-30T22:03:09.635Z"
-    },
-    {
-      "listingId": "monster-aquarium:7194922647761",
-      "storeSlug": "monster-aquarium",
-      "storeName": "Monster Aquarium",
-      "commonName": "Rocket Pencil fish (Nannostomus Eques)",
-      "lastCheckedAt": "2026-11-30T22:00:15.136Z"
+      "lastCheckedAt": "2026-12-02T03:48:41.546Z"
     }
   ],
   "events": [
-    {
-      "observedAt": "2026-11-20T06:02:14.062Z",
-      "price": 3,
-      "currency": "USD",
-      "available": false,
-      "variants": [
-        {
-          "id": "41436561473745",
-          "label": "1”-1.5”",
-          "price": 3,
-          "available": false
-        }
-      ],
-      "type": "change",
-      "changedFields": [
-        "first-observed"
-      ],
-      "listingId": "monster-aquarium:7194922647761",
-      "storeSlug": "monster-aquarium"
-    },
     {
       "observedAt": "2026-11-20T06:27:42.901Z",
       "price": 6.99,
@@ -207,6 +180,56 @@
         "variants"
       ],
       "confirmedSameUntil": "2026-11-27T04:39:04.942Z",
+      "listingId": "nu-aqua-shop:10266136707388",
+      "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-02T03:46:50.501Z",
+      "price": 6.79,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "44642916565291",
+          "label": "Zipper Pencilfish",
+          "price": 6.99,
+          "available": false
+        },
+        {
+          "id": "21040378694",
+          "label": "Rocket Pencilfish",
+          "price": 6.79,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:01:20.549Z",
+      "listingId": "aquarium-fish:6657762886+8155825635627",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-02T03:48:41.546Z",
+      "price": 5.49,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "52596450132284",
+          "label": "Title",
+          "price": 5.49,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:03:09.635Z",
       "listingId": "nu-aqua-shop:10266136707388",
       "storeSlug": "nu-aqua-shop"
     }

@@ -8,14 +8,14 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Sohal Tang",
-      "lastCheckedAt": "2026-11-30T22:01:20.549Z"
+      "lastCheckedAt": "2026-12-02T03:46:50.501Z"
     },
     {
       "listingId": "aqua-imports:136126",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Sohal Tang (Acanthurus sohal)",
-      "lastCheckedAt": "2026-11-30T22:03:47.319Z"
+      "lastCheckedAt": "2026-12-02T03:49:20.402Z"
     }
   ],
   "events": [
@@ -128,6 +128,52 @@
       "listingId": "aquarium-fish:10057705259307",
       "storeSlug": "aquarium-fish",
       "confirmedSameUntil": "2026-11-25T19:02:12.467Z"
+    },
+    {
+      "observedAt": "2026-12-02T03:46:50.501Z",
+      "price": 400.29,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "51168884261163",
+          "label": "Small (1-2\")",
+          "price": 400.29,
+          "available": true
+        },
+        {
+          "id": "51168884293931",
+          "label": "Medium (2-3\")",
+          "price": 421.79,
+          "available": true
+        },
+        {
+          "id": "51168884326699",
+          "label": "Medium/Large (3-4\")",
+          "price": 432.59,
+          "available": true
+        },
+        {
+          "id": "51168884359467",
+          "label": "Large (4-5\")",
+          "price": 529.99,
+          "available": true
+        },
+        {
+          "id": "51168884392235",
+          "label": "X-Large (5\"+)",
+          "price": 648.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:01:20.549Z",
+      "listingId": "aquarium-fish:10057705259307",
+      "storeSlug": "aquarium-fish"
     }
   ]
 }

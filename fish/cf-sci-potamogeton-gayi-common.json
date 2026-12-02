@@ -8,28 +8,28 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Potamogeton Gayi",
-      "lastCheckedAt": "2026-11-30T22:02:16.364Z"
+      "lastCheckedAt": "2026-12-02T03:47:47.139Z"
     },
     {
       "listingId": "glass-aqua:1313447739478",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Potamogeton Gayi",
-      "lastCheckedAt": "2026-11-30T22:02:44.397Z"
+      "lastCheckedAt": "2026-12-02T03:48:15.433Z"
     },
     {
       "listingId": "nu-aqua-shop:10266769228092",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Potamogeton Gayi (Pondweed)",
-      "lastCheckedAt": "2026-11-30T22:03:09.635Z"
+      "lastCheckedAt": "2026-12-02T03:48:41.546Z"
     },
     {
       "listingId": "aqua-imports:60113",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Potamogeton gayi",
-      "lastCheckedAt": "2026-11-30T22:03:47.319Z"
+      "lastCheckedAt": "2026-12-02T03:49:20.402Z"
     }
   ],
   "events": [
@@ -259,6 +259,50 @@
       "confirmedSameUntil": "2026-11-27T18:45:56.915Z",
       "listingId": "glass-aqua:1313447739478",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-02T03:48:41.546Z",
+      "price": 6.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "52599405936956",
+          "label": "Title",
+          "price": 6.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:03:09.635Z",
+      "listingId": "nu-aqua-shop:10266769228092",
+      "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-02T03:49:20.402Z",
+      "price": 8.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "60113",
+          "label": "Default",
+          "price": 8.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:03:47.319Z",
+      "listingId": "aqua-imports:60113",
+      "storeSlug": "aqua-imports"
     }
   ]
 }

@@ -8,28 +8,28 @@
       "storeSlug": "ck-fish-world",
       "storeName": "CK Fish World",
       "commonName": "Platinum Halfbeak",
-      "lastCheckedAt": "2026-11-30T22:00:45.374Z"
+      "lastCheckedAt": "2026-12-02T03:46:14.780Z"
     },
     {
       "listingId": "nu-aqua-shop:10006359277884",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Platinum Halfbeak",
-      "lastCheckedAt": "2026-11-30T22:03:09.635Z"
+      "lastCheckedAt": "2026-12-02T03:48:41.546Z"
     },
     {
       "listingId": "aquarium-fish:6574367814+9211153350955",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Platinum Half Beak",
-      "lastCheckedAt": "2026-11-30T22:01:20.549Z"
+      "lastCheckedAt": "2026-12-02T03:46:50.501Z"
     },
     {
       "listingId": "dans-fish:10127085797674",
       "storeSlug": "dans-fish",
       "storeName": "Dan's Fish",
       "commonName": "Platinum Halfbeak",
-      "lastCheckedAt": "2026-11-30T22:03:26.223Z"
+      "lastCheckedAt": "2026-12-02T03:48:58.614Z"
     }
   ],
   "events": [
@@ -550,6 +550,56 @@
         "variants"
       ],
       "confirmedSameUntil": "2026-11-27T04:39:04.942Z",
+      "listingId": "nu-aqua-shop:10006359277884",
+      "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-02T03:46:50.501Z",
+      "price": 8.29,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "48489429172523",
+          "label": "Platinum Half Beak (Group of 4)",
+          "price": 25.99,
+          "available": true
+        },
+        {
+          "id": "51437516489003",
+          "label": "Platinum Half Beak",
+          "price": 8.29,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:01:20.549Z",
+      "listingId": "aquarium-fish:6574367814+9211153350955",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-02T03:48:41.546Z",
+      "price": 13.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "51627671388476",
+          "label": "Title",
+          "price": 13.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:03:09.635Z",
       "listingId": "nu-aqua-shop:10006359277884",
       "storeSlug": "nu-aqua-shop"
     }

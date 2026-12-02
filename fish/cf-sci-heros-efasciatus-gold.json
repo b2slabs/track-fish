@@ -8,35 +8,35 @@
       "storeSlug": "ck-fish-world",
       "storeName": "CK Fish World",
       "commonName": "Gold Severum",
-      "lastCheckedAt": "2026-11-30T22:00:45.374Z"
+      "lastCheckedAt": "2026-12-02T03:46:14.780Z"
     },
     {
       "listingId": "aquarium-fish:2341276516433",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Gold Severum",
-      "lastCheckedAt": "2026-11-30T22:01:20.549Z"
+      "lastCheckedAt": "2026-12-02T03:46:50.501Z"
     },
     {
       "listingId": "imperial-tropicals:8398025130291",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Gold Severum (Heros efasciatus)",
-      "lastCheckedAt": "2026-11-30T22:01:52.437Z"
+      "lastCheckedAt": "2026-12-02T03:47:22.735Z"
     },
     {
       "listingId": "global-exoticquatics:8501083275456",
       "storeSlug": "global-exoticquatics",
       "storeName": "Global Exoticquatics",
       "commonName": "Gold Severum",
-      "lastCheckedAt": "2026-11-30T22:03:01.873Z"
+      "lastCheckedAt": "2026-12-02T03:48:33.551Z"
     },
     {
       "listingId": "aqua-imports:150076",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Gold Severum (Heros cf. efasciatus)",
-      "lastCheckedAt": "2026-11-30T22:03:47.319Z"
+      "lastCheckedAt": "2026-12-02T03:49:20.402Z"
     }
   ],
   "events": [
@@ -210,6 +210,60 @@
         "variants"
       ],
       "confirmedSameUntil": "2026-11-29T17:30:55.143Z",
+      "listingId": "imperial-tropicals:8398025130291",
+      "storeSlug": "imperial-tropicals"
+    },
+    {
+      "observedAt": "2026-12-02T03:46:50.501Z",
+      "price": 20.59,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "21123579674705",
+          "label": "Title",
+          "price": 20.59,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:01:20.549Z",
+      "listingId": "aquarium-fish:2341276516433",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-02T03:47:22.735Z",
+      "price": 19.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "45611847352627",
+          "label": "1-2” Unsexed",
+          "price": 14.99,
+          "available": false
+        },
+        {
+          "id": "45611847385395",
+          "label": "2-3” Unsexed",
+          "price": 19.99,
+          "available": true
+        },
+        {
+          "id": "45611847418163",
+          "label": "3-4” Unsexed",
+          "price": 29.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
       "listingId": "imperial-tropicals:8398025130291",
       "storeSlug": "imperial-tropicals"
     }

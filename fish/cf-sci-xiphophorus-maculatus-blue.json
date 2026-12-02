@@ -8,28 +8,28 @@
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Blue Coral Platy (Xiphophorus maculatus)",
-      "lastCheckedAt": "2026-11-30T22:01:52.437Z"
+      "lastCheckedAt": "2026-12-02T03:47:22.735Z"
     },
     {
       "listingId": "aquatic-arts:14629026464111+14663410712943",
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Blue Coral Platy (Xiphophorus maculatus) – Tank Bred",
-      "lastCheckedAt": "2026-11-30T21:59:42.126Z"
+      "lastCheckedAt": "2026-12-02T03:45:11.838Z"
     },
     {
       "listingId": "aquarium-fish:10096158703915+10130816827691+4669037871185",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Blue Wag Platy",
-      "lastCheckedAt": "2026-11-30T22:01:20.549Z"
+      "lastCheckedAt": "2026-12-02T03:46:50.501Z"
     },
     {
       "listingId": "flip-aquatics:7391319261286+7737476677734",
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Coral Blue Platy | Xiphophorus maculatus",
-      "lastCheckedAt": "2026-11-30T22:01:03.606Z"
+      "lastCheckedAt": "2026-12-02T03:46:33.281Z"
     }
   ],
   "events": [
@@ -1331,6 +1331,84 @@
           "id": "51332868964651",
           "label": "Blue Butterfly Platy",
           "price": 8.49,
+          "available": false
+        },
+        {
+          "id": "51437773488427",
+          "label": "Blue Wag Platy",
+          "price": 3.9,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "listingId": "aquarium-fish:10096158703915+10130816827691+4669037871185",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-02T03:45:11.838Z",
+      "price": 5.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "51759067824495",
+          "label": "Trio ( 1 Male + 2 Females)",
+          "price": 16.99,
+          "available": false
+        },
+        {
+          "id": "51759067890031",
+          "label": "1 Female",
+          "price": 5.99,
+          "available": false
+        },
+        {
+          "id": "51663143731567",
+          "label": "Trio (1 Male + 2 Female)",
+          "price": 15.99,
+          "available": false
+        },
+        {
+          "id": "51663143764335",
+          "label": "1 Male",
+          "price": 6.99,
+          "available": false
+        },
+        {
+          "id": "51663143797103",
+          "label": "1 Female",
+          "price": 6.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T21:59:42.126Z",
+      "listingId": "aquatic-arts:14629026464111+14663410712943",
+      "storeSlug": "aquatic-arts"
+    },
+    {
+      "observedAt": "2026-12-02T03:46:50.501Z",
+      "price": 3.9,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "51441016832299",
+          "label": "Blue Wag Platy (School of 4)",
+          "price": 11.89,
+          "available": true
+        },
+        {
+          "id": "51332868964651",
+          "label": "Blue Butterfly Platy",
+          "price": 9.99,
           "available": false
         },
         {

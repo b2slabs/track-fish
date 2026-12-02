@@ -8,7 +8,7 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Warty Sea Cat",
-      "lastCheckedAt": "2026-11-30T22:01:20.549Z"
+      "lastCheckedAt": "2026-12-02T03:46:50.501Z"
     }
   ],
   "events": [
@@ -200,6 +200,34 @@
       "listingId": "aquarium-fish:10111237488939",
       "storeSlug": "aquarium-fish",
       "confirmedSameUntil": "2026-11-25T19:02:12.467Z"
+    },
+    {
+      "observedAt": "2026-12-02T03:46:50.501Z",
+      "price": 47.49,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "51381135474987",
+          "label": "Small/Medium (1.5-2\")",
+          "price": 36.79,
+          "available": false
+        },
+        {
+          "id": "51381135507755",
+          "label": "Large (2-3\")",
+          "price": 47.49,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:01:20.549Z",
+      "listingId": "aquarium-fish:10111237488939",
+      "storeSlug": "aquarium-fish"
     }
   ]
 }

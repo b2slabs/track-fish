@@ -8,21 +8,21 @@
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "Snow White Socolofi",
-      "lastCheckedAt": "2026-11-30T22:00:31.706Z"
+      "lastCheckedAt": "2026-12-02T03:46:00.920Z"
     },
     {
       "listingId": "aquarium-fish:5837199110",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Snow White Cichlid",
-      "lastCheckedAt": "2026-11-30T22:01:20.549Z"
+      "lastCheckedAt": "2026-12-02T03:46:50.501Z"
     },
     {
       "listingId": "dans-fish:10127085207850",
       "storeSlug": "dans-fish",
       "storeName": "Dan's Fish",
       "commonName": "Snow White Socolofi",
-      "lastCheckedAt": "2026-11-30T22:03:26.223Z"
+      "lastCheckedAt": "2026-12-02T03:48:58.614Z"
     }
   ],
   "events": [
@@ -107,6 +107,29 @@
       "listingId": "aquarium-fish:5837199110",
       "storeSlug": "aquarium-fish",
       "confirmedSameUntil": "2026-11-25T19:02:12.467Z"
+    },
+    {
+      "observedAt": "2026-12-02T03:46:50.501Z",
+      "price": 10.29,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "18461638086",
+          "label": "Title",
+          "price": 10.29,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:01:20.549Z",
+      "listingId": "aquarium-fish:5837199110",
+      "storeSlug": "aquarium-fish"
     }
   ]
 }

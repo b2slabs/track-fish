@@ -8,28 +8,28 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "L-007 Galaxy Vampire Pleco",
-      "lastCheckedAt": "2026-11-30T22:01:20.549Z"
+      "lastCheckedAt": "2026-12-02T03:46:50.501Z"
     },
     {
       "listingId": "nationwide-aquatics-usa:8930935373977+8930936750233",
       "storeSlug": "nationwide-aquatics-usa",
       "storeName": "Nationwide Aquatics USA",
       "commonName": "L029 Galaxy Pleco (Leporacanthicus galaxias)",
-      "lastCheckedAt": "2026-11-30T22:00:51.999Z"
+      "lastCheckedAt": "2026-12-02T03:46:21.487Z"
     },
     {
       "listingId": "imperial-tropicals:8398153744691+8398155743539",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "L007 Galaxy Pleco",
-      "lastCheckedAt": "2026-11-30T22:01:52.437Z"
+      "lastCheckedAt": "2026-12-02T03:47:22.735Z"
     },
     {
       "listingId": "aqua-imports:38396",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "L240 Galaxy / Vampire Pleco (Leporacanthicus cf. galaxias)",
-      "lastCheckedAt": "2026-11-30T22:03:47.319Z"
+      "lastCheckedAt": "2026-12-02T03:49:20.402Z"
     }
   ],
   "events": [
@@ -275,6 +275,50 @@
       "listingId": "aquarium-fish:2506633412689",
       "storeSlug": "aquarium-fish",
       "confirmedSameUntil": "2026-11-25T19:02:12.467Z"
+    },
+    {
+      "observedAt": "2026-12-02T03:46:50.501Z",
+      "price": 69.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "21559744004177",
+          "label": "Medium",
+          "price": 69.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:01:20.549Z",
+      "listingId": "aquarium-fish:2506633412689",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-02T03:49:20.402Z",
+      "price": 54.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "38396",
+          "label": "Default",
+          "price": 54.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:03:47.319Z",
+      "listingId": "aqua-imports:38396",
+      "storeSlug": "aqua-imports"
     }
   ]
 }

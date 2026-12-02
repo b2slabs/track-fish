@@ -8,14 +8,14 @@
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Leopard Danio (Tank-Bred)",
-      "lastCheckedAt": "2026-11-30T22:00:55.780Z"
+      "lastCheckedAt": "2026-12-02T03:46:25.332Z"
     },
     {
       "listingId": "aquarium-fish:4536834130001",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Leopard Danio",
-      "lastCheckedAt": "2026-11-30T22:01:20.549Z"
+      "lastCheckedAt": "2026-12-02T03:46:50.501Z"
     }
   ],
   "events": [
@@ -476,6 +476,34 @@
       "listingId": "aquarium-fish:4536834130001",
       "storeSlug": "aquarium-fish",
       "confirmedSameUntil": "2026-11-25T19:02:12.467Z"
+    },
+    {
+      "observedAt": "2026-12-02T03:46:50.501Z",
+      "price": 4.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "51428289577259",
+          "label": "Each",
+          "price": 4.99,
+          "available": true
+        },
+        {
+          "id": "51428289610027",
+          "label": "School of 5",
+          "price": 23.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:01:20.549Z",
+      "listingId": "aquarium-fish:4536834130001",
+      "storeSlug": "aquarium-fish"
     }
   ]
 }

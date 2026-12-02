@@ -8,35 +8,35 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Ruby Red Pencilfish",
-      "lastCheckedAt": "2026-11-30T22:01:20.549Z"
+      "lastCheckedAt": "2026-12-02T03:46:50.501Z"
     },
     {
       "listingId": "imperial-tropicals:8398111408435",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Coral Red Pencilfish",
-      "lastCheckedAt": "2026-11-30T22:01:52.437Z"
+      "lastCheckedAt": "2026-12-02T03:47:22.735Z"
     },
     {
       "listingId": "nu-aqua-shop:10006358982972",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Coral Red Pencilfish",
-      "lastCheckedAt": "2026-11-30T22:03:09.635Z"
+      "lastCheckedAt": "2026-12-02T03:48:41.546Z"
     },
     {
       "listingId": "shrimpy-business:9455608725794",
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Coral Red Pencilfish",
-      "lastCheckedAt": "2026-11-30T22:00:55.780Z"
+      "lastCheckedAt": "2026-12-02T03:46:25.332Z"
     },
     {
       "listingId": "aqua-imports:38828",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Coral Red Pencilfish (Nannostomus mortenthaleri)",
-      "lastCheckedAt": "2026-11-30T22:03:47.319Z"
+      "lastCheckedAt": "2026-12-02T03:49:20.402Z"
     }
   ],
   "events": [
@@ -329,6 +329,81 @@
         "variants"
       ],
       "confirmedSameUntil": "2026-11-27T04:39:04.942Z",
+      "listingId": "nu-aqua-shop:10006358982972",
+      "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-02T03:46:50.501Z",
+      "price": 25.49,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "21040222470",
+          "label": "Title",
+          "price": 25.49,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:01:20.549Z",
+      "listingId": "aquarium-fish:6657686662",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-02T03:48:41.546Z",
+      "price": 15.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "51644980986172",
+          "label": "Small / Single",
+          "price": 15.99,
+          "available": false
+        },
+        {
+          "id": "51644981018940",
+          "label": "Small / Group of 3",
+          "price": 43.17,
+          "available": false
+        },
+        {
+          "id": "51644981051708",
+          "label": "Small / Group of 6",
+          "price": 81.55,
+          "available": false
+        },
+        {
+          "id": "51644981084476",
+          "label": "Large / Single",
+          "price": 19.99,
+          "available": false
+        },
+        {
+          "id": "51644981117244",
+          "label": "Large / Group of 3",
+          "price": 53.97,
+          "available": false
+        },
+        {
+          "id": "51644981150012",
+          "label": "Large / Group of 6",
+          "price": 101.95,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:03:09.635Z",
       "listingId": "nu-aqua-shop:10006358982972",
       "storeSlug": "nu-aqua-shop"
     }

@@ -8,63 +8,63 @@
       "storeSlug": "ck-fish-world",
       "storeName": "CK Fish World",
       "commonName": "Lamp Eye Killifish",
-      "lastCheckedAt": "2026-11-30T22:00:45.374Z"
+      "lastCheckedAt": "2026-12-02T03:46:14.780Z"
     },
     {
       "listingId": "shrimpy-business:8972865175842",
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Norman's Lampeye Killifish (Tank Bred)",
-      "lastCheckedAt": "2026-11-30T22:00:55.780Z"
+      "lastCheckedAt": "2026-12-02T03:46:25.332Z"
     },
     {
       "listingId": "nu-aqua-shop:10006358688060",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Norman's Lampeye",
-      "lastCheckedAt": "2026-11-30T22:03:09.635Z"
+      "lastCheckedAt": "2026-12-02T03:48:41.546Z"
     },
     {
       "listingId": "aquahuna:6556332490827",
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "Norman's Lampeye Killi",
-      "lastCheckedAt": "2026-11-30T22:00:31.706Z"
+      "lastCheckedAt": "2026-12-02T03:46:00.920Z"
     },
     {
       "listingId": "imperial-tropicals:8398131495219",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Norman's Lampeye Killifish",
-      "lastCheckedAt": "2026-11-30T22:01:52.437Z"
+      "lastCheckedAt": "2026-12-02T03:47:22.735Z"
     },
     {
       "listingId": "aquatic-arts:11554902284",
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Norman’s Lampeye Killifish (Poropanchax normani), Tank-Bred!",
-      "lastCheckedAt": "2026-11-30T21:59:42.126Z"
+      "lastCheckedAt": "2026-12-02T03:45:11.838Z"
     },
     {
       "listingId": "aquarium-fish:6548711238+9211151909163",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Norman's Lampeye Killifish",
-      "lastCheckedAt": "2026-11-30T22:01:20.549Z"
+      "lastCheckedAt": "2026-12-02T03:46:50.501Z"
     },
     {
       "listingId": "flip-aquatics:7721975545958",
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Norman Lampeye Killifish | Poropanchax normani",
-      "lastCheckedAt": "2026-11-30T22:01:03.606Z"
+      "lastCheckedAt": "2026-12-02T03:46:33.281Z"
     },
     {
       "listingId": "dans-fish:10127135211818",
       "storeSlug": "dans-fish",
       "storeName": "Dan's Fish",
       "commonName": "Normans Lampeye Killifish",
-      "lastCheckedAt": "2026-11-30T22:03:26.223Z"
+      "lastCheckedAt": "2026-12-02T03:48:58.614Z"
     }
   ],
   "events": [
@@ -1661,6 +1661,90 @@
       "confirmedSameUntil": "2026-11-29T17:28:56.783Z",
       "listingId": "aquatic-arts:11554902284",
       "storeSlug": "aquatic-arts"
+    },
+    {
+      "observedAt": "2026-12-02T03:46:00.920Z",
+      "price": 3.5,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "39327512199243",
+          "label": "Title",
+          "price": 3.5,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:00:31.706Z",
+      "listingId": "aquahuna:6556332490827",
+      "storeSlug": "aquahuna"
+    },
+    {
+      "observedAt": "2026-12-02T03:46:50.501Z",
+      "price": 5.49,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "48489425240363",
+          "label": "Norman's Lampeye Killifish (School of 5)",
+          "price": 19.99,
+          "available": true
+        },
+        {
+          "id": "51437566034219",
+          "label": "Norman's Lampeye Killifish",
+          "price": 5.49,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:01:20.549Z",
+      "listingId": "aquarium-fish:6548711238+9211151909163",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-02T03:48:41.546Z",
+      "price": 25.45,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "51634764415292",
+          "label": "Single",
+          "price": 4.99,
+          "available": false
+        },
+        {
+          "id": "51634764349756",
+          "label": "Group of 3",
+          "price": 13.47,
+          "available": false
+        },
+        {
+          "id": "51634764382524",
+          "label": "Group of 6",
+          "price": 25.45,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:03:09.635Z",
+      "listingId": "nu-aqua-shop:10006358688060",
+      "storeSlug": "nu-aqua-shop"
     }
   ]
 }

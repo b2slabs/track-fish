@@ -8,21 +8,21 @@
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Giant Gold Chinese Algae eater (Gyrinocheilus aymonieri)",
-      "lastCheckedAt": "2026-11-30T22:00:15.136Z"
+      "lastCheckedAt": "2026-12-02T03:45:44.389Z"
     },
     {
       "listingId": "shrimpy-business:9751620583714",
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Chinese Golden Algae Eater",
-      "lastCheckedAt": "2026-11-30T22:00:55.780Z"
+      "lastCheckedAt": "2026-12-02T03:46:25.332Z"
     },
     {
       "listingId": "aquarium-fish:10130722586923+755052445815",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Gold Algae Eater",
-      "lastCheckedAt": "2026-11-30T22:01:20.549Z"
+      "lastCheckedAt": "2026-12-02T03:46:50.501Z"
     },
     {
       "listingId": "aquarium-fish:10130722586923",
@@ -2458,6 +2458,74 @@
       "confirmedSameUntil": "2026-11-27T18:44:14.352Z",
       "listingId": "shrimpy-business:9751620583714",
       "storeSlug": "shrimpy-business"
+    },
+    {
+      "observedAt": "2026-12-02T03:46:25.332Z",
+      "price": 6.95,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "50526055432482",
+          "label": "1 Fish",
+          "price": 6.95,
+          "available": true
+        },
+        {
+          "id": "50000387539234",
+          "label": "2 Fish",
+          "price": 12.95,
+          "available": true
+        },
+        {
+          "id": "50000387572002",
+          "label": "4 Fish",
+          "price": 23.95,
+          "available": true
+        },
+        {
+          "id": "51662838497570",
+          "label": "8 Fish",
+          "price": 44.95,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:00:55.780Z",
+      "listingId": "shrimpy-business:9751620583714",
+      "storeSlug": "shrimpy-business"
+    },
+    {
+      "observedAt": "2026-12-02T03:46:50.501Z",
+      "price": 5.89,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "51440704717099",
+          "label": "Gold Algae Eater (Group of 3)",
+          "price": 16.99,
+          "available": true
+        },
+        {
+          "id": "51428221059371",
+          "label": "Gold Algae Eater",
+          "price": 5.89,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:01:20.549Z",
+      "listingId": "aquarium-fish:10130722586923+755052445815",
+      "storeSlug": "aquarium-fish"
     }
   ]
 }

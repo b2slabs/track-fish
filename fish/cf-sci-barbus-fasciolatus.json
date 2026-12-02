@@ -8,21 +8,21 @@
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "African Banded Barb (Barbus fasciolatus) - Tank-Bred",
-      "lastCheckedAt": "2026-11-30T21:59:42.126Z"
+      "lastCheckedAt": "2026-12-02T03:45:11.838Z"
     },
     {
       "listingId": "nu-aqua-shop:10006353838396",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "African Banded Barb",
-      "lastCheckedAt": "2026-11-30T22:03:09.635Z"
+      "lastCheckedAt": "2026-12-02T03:48:41.546Z"
     },
     {
       "listingId": "aqua-imports:62681",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "African Banded Barb (Barbus fasciolatus)",
-      "lastCheckedAt": "2026-11-30T22:03:47.319Z"
+      "lastCheckedAt": "2026-12-02T03:49:20.402Z"
     }
   ],
   "events": [
@@ -123,6 +123,67 @@
         "variants"
       ],
       "confirmedSameUntil": "2026-11-27T04:39:04.942Z",
+      "listingId": "nu-aqua-shop:10006353838396",
+      "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-02T03:45:11.838Z",
+      "price": 22.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "12791827955798",
+          "label": "School of 3",
+          "price": 22.99,
+          "available": true
+        },
+        {
+          "id": "12791827988566",
+          "label": "School of 6",
+          "price": 44.99,
+          "available": true
+        },
+        {
+          "id": "12791828021334",
+          "label": "School of 9",
+          "price": 66.99,
+          "available": false
+        },
+        {
+          "id": "12791828054102",
+          "label": "School of 12",
+          "price": 82.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T21:59:42.126Z",
+      "listingId": "aquatic-arts:1393403560022",
+      "storeSlug": "aquatic-arts"
+    },
+    {
+      "observedAt": "2026-12-02T03:48:41.546Z",
+      "price": 8.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "51627658019132",
+          "label": "Title",
+          "price": 8.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:03:09.635Z",
       "listingId": "nu-aqua-shop:10006353838396",
       "storeSlug": "nu-aqua-shop"
     }

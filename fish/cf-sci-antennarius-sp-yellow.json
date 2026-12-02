@@ -8,14 +8,14 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Yellow Anglerfish",
-      "lastCheckedAt": "2026-11-30T22:01:20.549Z"
+      "lastCheckedAt": "2026-12-02T03:46:50.501Z"
     },
     {
       "listingId": "aqua-imports:110848",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Yellow Angelfish (Centropyge heraldi)",
-      "lastCheckedAt": "2026-11-30T22:03:47.319Z"
+      "lastCheckedAt": "2026-12-02T03:49:20.402Z"
     }
   ],
   "events": [
@@ -302,6 +302,40 @@
       "listingId": "aquarium-fish:10113931968811",
       "storeSlug": "aquarium-fish",
       "confirmedSameUntil": "2026-11-25T19:02:12.467Z"
+    },
+    {
+      "observedAt": "2026-12-02T03:46:50.501Z",
+      "price": 231.29,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "51391590433067",
+          "label": "Small (1-2\")",
+          "price": 231.29,
+          "available": false
+        },
+        {
+          "id": "51391596298539",
+          "label": "Medium (2-3.5\")",
+          "price": 243.29,
+          "available": false
+        },
+        {
+          "id": "51391596331307",
+          "label": "Large (3.5-5\")",
+          "price": 394.79,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:01:20.549Z",
+      "listingId": "aquarium-fish:10113931968811",
+      "storeSlug": "aquarium-fish"
     }
   ]
 }

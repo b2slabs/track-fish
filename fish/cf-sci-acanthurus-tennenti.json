@@ -8,7 +8,7 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Tennenti Tang",
-      "lastCheckedAt": "2026-11-30T22:01:20.549Z"
+      "lastCheckedAt": "2026-12-02T03:46:50.501Z"
     }
   ],
   "events": [
@@ -77,6 +77,40 @@
       "listingId": "aquarium-fish:785412751479",
       "storeSlug": "aquarium-fish",
       "confirmedSameUntil": "2026-11-25T19:02:12.467Z"
+    },
+    {
+      "observedAt": "2026-12-02T03:46:50.501Z",
+      "price": 97.29,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "51337361457451",
+          "label": "Small (1-2\")",
+          "price": 97.29,
+          "available": true
+        },
+        {
+          "id": "51337361490219",
+          "label": "Medium (2-3\")",
+          "price": 129.79,
+          "available": true
+        },
+        {
+          "id": "51337361522987",
+          "label": "Large (3-4\")",
+          "price": 194.79,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:01:20.549Z",
+      "listingId": "aquarium-fish:785412751479",
+      "storeSlug": "aquarium-fish"
     }
   ]
 }

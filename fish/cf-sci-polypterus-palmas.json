@@ -8,28 +8,28 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Palmas Bichir",
-      "lastCheckedAt": "2026-11-30T22:01:20.549Z"
+      "lastCheckedAt": "2026-12-02T03:46:50.501Z"
     },
     {
       "listingId": "imperial-tropicals:9649817616691",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Palmas Bichir",
-      "lastCheckedAt": "2026-11-30T22:01:52.437Z"
+      "lastCheckedAt": "2026-12-02T03:47:22.735Z"
     },
     {
       "listingId": "aqua-imports:39539",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Palmas Bichir (Polypterus palmas)",
-      "lastCheckedAt": "2026-11-30T22:03:47.319Z"
+      "lastCheckedAt": "2026-12-02T03:49:20.402Z"
     },
     {
       "listingId": "nationwide-aquatics-usa:15554293956761",
       "storeSlug": "nationwide-aquatics-usa",
       "storeName": "Nationwide Aquatics USA",
       "commonName": "Palmas bichir (Polypterus palmas)",
-      "lastCheckedAt": "2026-11-30T22:00:51.999Z"
+      "lastCheckedAt": "2026-12-02T03:46:21.487Z"
     }
   ],
   "events": [
@@ -408,6 +408,50 @@
       "confirmedSameUntil": "2026-11-28T17:25:27.915Z",
       "listingId": "nationwide-aquatics-usa:15554293956761",
       "storeSlug": "nationwide-aquatics-usa"
+    },
+    {
+      "observedAt": "2026-12-02T03:46:21.487Z",
+      "price": 75,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "68217410257049",
+          "label": "Title",
+          "price": 75,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:00:51.999Z",
+      "listingId": "nationwide-aquatics-usa:15554293956761",
+      "storeSlug": "nationwide-aquatics-usa"
+    },
+    {
+      "observedAt": "2026-12-02T03:46:50.501Z",
+      "price": 49.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "19288939846",
+          "label": "Title",
+          "price": 49.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:01:20.549Z",
+      "listingId": "aquarium-fish:6095294662",
+      "storeSlug": "aquarium-fish"
     }
   ]
 }

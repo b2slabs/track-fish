@@ -8,14 +8,14 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Red Empress Cichlid",
-      "lastCheckedAt": "2026-11-30T22:01:20.549Z"
+      "lastCheckedAt": "2026-12-02T03:46:50.501Z"
     },
     {
       "listingId": "imperial-tropicals:8397971816755+8398170161459+8398170652979",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Red Empress",
-      "lastCheckedAt": "2026-11-30T22:01:52.437Z"
+      "lastCheckedAt": "2026-12-02T03:47:22.735Z"
     },
     {
       "listingId": "imperial-tropicals:9931743199539",
@@ -29,7 +29,7 @@
       "storeSlug": "global-exoticquatics",
       "storeName": "Global Exoticquatics",
       "commonName": "Red Empress",
-      "lastCheckedAt": "2026-11-30T22:03:01.873Z"
+      "lastCheckedAt": "2026-12-02T03:48:33.551Z"
     }
   ],
   "events": [
@@ -1026,6 +1026,40 @@
       "confirmedSameUntil": "2026-11-29T17:30:55.143Z",
       "listingId": "imperial-tropicals:8397971816755+8398170161459+8398170652979",
       "storeSlug": "imperial-tropicals"
+    },
+    {
+      "observedAt": "2026-12-02T03:46:50.501Z",
+      "price": 37.79,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "40210211897425",
+          "label": "Small",
+          "price": 16.29,
+          "available": false
+        },
+        {
+          "id": "40210211930193",
+          "label": "Medium",
+          "price": 37.79,
+          "available": true
+        },
+        {
+          "id": "40210211962961",
+          "label": "Large",
+          "price": 52.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:01:20.549Z",
+      "listingId": "aquarium-fish:4713332572241",
+      "storeSlug": "aquarium-fish"
     }
   ]
 }

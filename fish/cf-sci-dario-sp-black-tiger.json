@@ -8,42 +8,42 @@
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "Black Tiger Dario / Badis",
-      "lastCheckedAt": "2026-11-30T22:00:31.706Z"
+      "lastCheckedAt": "2026-12-02T03:46:00.920Z"
     },
     {
       "listingId": "aquarium-fish:4547809935441",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Black Tiger Dario",
-      "lastCheckedAt": "2026-11-30T22:01:20.549Z"
+      "lastCheckedAt": "2026-12-02T03:46:50.501Z"
     },
     {
       "listingId": "aquatic-arts:11738387084",
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Black Tiger Badis (Dario sp. 'Myanmar')",
-      "lastCheckedAt": "2026-11-30T21:59:42.126Z"
+      "lastCheckedAt": "2026-12-02T03:45:11.838Z"
     },
     {
       "listingId": "nu-aqua-shop:10006313894204",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Black Tiger Badis",
-      "lastCheckedAt": "2026-11-30T22:03:09.635Z"
+      "lastCheckedAt": "2026-12-02T03:48:41.546Z"
     },
     {
       "listingId": "dans-fish:10127108112682",
       "storeSlug": "dans-fish",
       "storeName": "Dan's Fish",
       "commonName": "Black Tiger Dario",
-      "lastCheckedAt": "2026-11-30T22:03:26.223Z"
+      "lastCheckedAt": "2026-12-02T03:48:58.614Z"
     },
     {
       "listingId": "aqua-imports:73419",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Black Tiger Badis (Dario sp. ‘Myanmar’)",
-      "lastCheckedAt": "2026-11-30T22:03:47.319Z"
+      "lastCheckedAt": "2026-12-02T03:49:20.402Z"
     }
   ],
   "events": [
@@ -402,6 +402,95 @@
         "variants"
       ],
       "confirmedSameUntil": "2026-11-27T04:39:04.942Z",
+      "listingId": "nu-aqua-shop:10006313894204",
+      "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-02T03:45:11.838Z",
+      "price": 29.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "47143768268",
+          "label": "Group of 3",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "id": "47143563276",
+          "label": "Group of 6",
+          "price": 49.99,
+          "available": true
+        },
+        {
+          "id": "47143781900",
+          "label": "Group of 9",
+          "price": 71.99,
+          "available": false
+        },
+        {
+          "id": "47143563340",
+          "label": "Group of 12",
+          "price": 92.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T21:59:42.126Z",
+      "listingId": "aquatic-arts:11738387084",
+      "storeSlug": "aquatic-arts"
+    },
+    {
+      "observedAt": "2026-12-02T03:46:50.501Z",
+      "price": 8.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "51437508985131",
+          "label": "Each",
+          "price": 8.99,
+          "available": false
+        },
+        {
+          "id": "51437509017899",
+          "label": "School of 4",
+          "price": 29.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:01:20.549Z",
+      "listingId": "aquarium-fish:4547809935441",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-02T03:48:41.546Z",
+      "price": 10.5,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "51627485331772",
+          "label": "Title",
+          "price": 10.5,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:03:09.635Z",
       "listingId": "nu-aqua-shop:10006313894204",
       "storeSlug": "nu-aqua-shop"
     }

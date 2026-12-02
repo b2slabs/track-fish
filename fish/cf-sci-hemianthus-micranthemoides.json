@@ -8,14 +8,14 @@
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Pearlweed-Pot",
-      "lastCheckedAt": "2026-11-30T22:03:09.635Z"
+      "lastCheckedAt": "2026-12-02T03:48:41.546Z"
     },
     {
       "listingId": "buce-plant:9849073933",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Hemianthus Micranthemoides (Pearl Weed)",
-      "lastCheckedAt": "2026-11-30T22:02:16.364Z"
+      "lastCheckedAt": "2026-12-02T03:47:47.139Z"
     }
   ],
   "events": [
@@ -84,6 +84,56 @@
         "variants"
       ],
       "confirmedSameUntil": "2026-11-27T04:39:04.942Z",
+      "listingId": "nu-aqua-shop:10006359146812",
+      "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-02T03:47:47.139Z",
+      "price": 7.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "36793914381",
+          "label": "Bunch",
+          "price": 7.99,
+          "available": false
+        },
+        {
+          "id": "12396654526545",
+          "label": "3 Bunches + 1 Free",
+          "price": 23.97,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:02:16.364Z",
+      "listingId": "buce-plant:9849073933",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-02T03:48:41.546Z",
+      "price": 10.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "51627671257404",
+          "label": "Title",
+          "price": 10.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:03:09.635Z",
       "listingId": "nu-aqua-shop:10006359146812",
       "storeSlug": "nu-aqua-shop"
     }

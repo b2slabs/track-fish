@@ -8,14 +8,14 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Sailfin Tang",
-      "lastCheckedAt": "2026-11-30T22:01:20.549Z"
+      "lastCheckedAt": "2026-12-02T03:46:50.501Z"
     },
     {
       "listingId": "aqua-imports:103859",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Sailfin Tang (Zebrasoma veliferum)",
-      "lastCheckedAt": "2026-11-30T22:03:47.319Z"
+      "lastCheckedAt": "2026-12-02T03:49:20.402Z"
     }
   ],
   "events": [
@@ -126,6 +126,40 @@
       "listingId": "aqua-imports:103859",
       "storeSlug": "aqua-imports",
       "confirmedSameUntil": "2026-11-25T19:04:38.047Z"
+    },
+    {
+      "observedAt": "2026-12-02T03:46:50.501Z",
+      "price": 79.59,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "51231132877099",
+          "label": "Small (1.5-2.5\")",
+          "price": 79.59,
+          "available": true
+        },
+        {
+          "id": "51231132909867",
+          "label": "Medium (2.5-3.5\")",
+          "price": 124.79,
+          "available": true
+        },
+        {
+          "id": "51231132975403",
+          "label": "Large (3.5-5\")",
+          "price": 192.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:01:20.549Z",
+      "listingId": "aquarium-fish:10072822546731",
+      "storeSlug": "aquarium-fish"
     }
   ]
 }

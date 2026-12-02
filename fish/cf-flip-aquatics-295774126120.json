@@ -8,14 +8,14 @@
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "API 5 in 1 Test Kit",
-      "lastCheckedAt": "2026-11-30T22:01:03.606Z"
+      "lastCheckedAt": "2026-12-02T03:46:33.281Z"
     },
     {
       "listingId": "aquarium-fish:6583878942801+6583880089681",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "API KH Test Kit",
-      "lastCheckedAt": "2026-11-30T22:01:20.549Z"
+      "lastCheckedAt": "2026-12-02T03:46:50.501Z"
     }
   ],
   "events": [
@@ -133,6 +133,34 @@
       "listingId": "aquarium-fish:6583878942801+6583880089681",
       "storeSlug": "aquarium-fish",
       "confirmedSameUntil": "2026-11-25T19:02:12.467Z"
+    },
+    {
+      "observedAt": "2026-12-02T03:46:50.501Z",
+      "price": 8.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "39382974234705",
+          "label": "API KH Test Kit",
+          "price": 12.99,
+          "available": true
+        },
+        {
+          "id": "39382971613265",
+          "label": "API pH Test Kit",
+          "price": 8.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:01:20.549Z",
+      "listingId": "aquarium-fish:6583878942801+6583880089681",
+      "storeSlug": "aquarium-fish"
     }
   ]
 }

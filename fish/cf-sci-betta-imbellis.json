@@ -8,28 +8,28 @@
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Betta imbellis (Betta imbellis) – Tank Bred",
-      "lastCheckedAt": "2026-11-30T21:59:42.126Z"
+      "lastCheckedAt": "2026-12-02T03:45:11.838Z"
     },
     {
       "listingId": "nu-aqua-shop:10305017643324",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Betta Imbellis- Male",
-      "lastCheckedAt": "2026-11-30T22:03:09.635Z"
+      "lastCheckedAt": "2026-12-02T03:48:41.546Z"
     },
     {
       "listingId": "wet-spot-tropical-fish:685708+685710",
       "storeSlug": "wet-spot-tropical-fish",
       "storeName": "The Wet Spot Tropical Fish",
       "commonName": "Betta imbellis",
-      "lastCheckedAt": "2026-11-30T22:03:37.311Z"
+      "lastCheckedAt": "2026-12-02T03:49:09.943Z"
     },
     {
       "listingId": "aqua-imports:68538",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Peaceful / Imbellis Betta (Betta imbellis)",
-      "lastCheckedAt": "2026-11-30T22:03:47.319Z"
+      "lastCheckedAt": "2026-12-02T03:49:20.402Z"
     }
   ],
   "events": [
@@ -401,6 +401,55 @@
       "type": "change",
       "changedFields": [
         "available",
+        "variants"
+      ],
+      "listingId": "nu-aqua-shop:10305017643324",
+      "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-02T03:45:11.838Z",
+      "price": 59.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "53193330688367",
+          "label": "Shoal of 3 (USA Bred)",
+          "price": 59.99,
+          "available": false
+        },
+        {
+          "id": "53193330721135",
+          "label": "Shoal of 6 (USA Bred)",
+          "price": 99.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T21:59:42.126Z",
+      "listingId": "aquatic-arts:15018293559663",
+      "storeSlug": "aquatic-arts"
+    },
+    {
+      "observedAt": "2026-12-02T03:48:41.546Z",
+      "price": 26.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "52780957335868",
+          "label": "Title",
+          "price": 26.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
         "variants"
       ],
       "listingId": "nu-aqua-shop:10305017643324",

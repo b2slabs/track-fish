@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Barclaya Longifolia",
-      "lastCheckedAt": "2026-11-30T22:02:16.364Z"
+      "lastCheckedAt": "2026-12-02T03:47:47.139Z"
     },
     {
       "listingId": "glass-aqua:1341675176022",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Barclaya Longifolia",
-      "lastCheckedAt": "2026-11-30T22:02:44.397Z"
+      "lastCheckedAt": "2026-12-02T03:48:15.433Z"
     }
   ],
   "events": [
@@ -632,6 +632,62 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "glass-aqua:1341675176022",
+      "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-02T03:47:47.139Z",
+      "price": 5.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "37906055364808",
+          "label": "Bulb",
+          "price": 5.99,
+          "available": false
+        },
+        {
+          "id": "37906055397576",
+          "label": "Plant",
+          "price": 18.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:02:16.364Z",
+      "listingId": "buce-plant:10475729101",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-02T03:48:15.433Z",
+      "price": 6.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "33479150633046",
+          "label": "Sprouted Bulb",
+          "price": 11.99,
+          "available": false
+        },
+        {
+          "id": "33479150665814",
+          "label": "Bulb",
+          "price": 6.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:02:44.397Z",
       "listingId": "glass-aqua:1341675176022",
       "storeSlug": "glass-aqua"
     }

@@ -8,14 +8,14 @@
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Leopard Guppy (Poecilia reticulata) - Tank Bred",
-      "lastCheckedAt": "2026-11-30T21:59:42.126Z"
+      "lastCheckedAt": "2026-12-02T03:45:11.838Z"
     },
     {
       "listingId": "aquahuna:4163242065963",
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "Leopard Tux Guppy Males",
-      "lastCheckedAt": "2026-11-30T22:00:31.706Z"
+      "lastCheckedAt": "2026-12-02T03:46:00.920Z"
     }
   ],
   "events": [
@@ -70,6 +70,40 @@
       ],
       "listingId": "aquahuna:4163242065963",
       "storeSlug": "aquahuna"
+    },
+    {
+      "observedAt": "2026-12-02T03:45:11.838Z",
+      "price": 13.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "53494257287535",
+          "label": "1 Male (Locally Bred)",
+          "price": 14.99,
+          "available": false
+        },
+        {
+          "id": "53494257320303",
+          "label": "1 Female (Locally Bred)",
+          "price": 13.99,
+          "available": false
+        },
+        {
+          "id": "53494257353071",
+          "label": "1 Pair ( 1 Male + 1 Female ) Locally Bred",
+          "price": 24.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T21:59:42.126Z",
+      "listingId": "aquatic-arts:14650385301871",
+      "storeSlug": "aquatic-arts"
     }
   ]
 }

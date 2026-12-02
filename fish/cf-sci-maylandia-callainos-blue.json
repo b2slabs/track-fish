@@ -8,7 +8,7 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Cobalt Blue Cichlid",
-      "lastCheckedAt": "2026-11-30T22:01:20.549Z"
+      "lastCheckedAt": "2026-12-02T03:46:50.501Z"
     }
   ],
   "events": [
@@ -77,6 +77,40 @@
       "listingId": "aquarium-fish:5403885702",
       "storeSlug": "aquarium-fish",
       "confirmedSameUntil": "2026-11-25T19:02:12.467Z"
+    },
+    {
+      "observedAt": "2026-12-02T03:46:50.501Z",
+      "price": 5.29,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "16883510214",
+          "label": "Medium (2\")",
+          "price": 16.29,
+          "available": false
+        },
+        {
+          "id": "1057542209561",
+          "label": "Large (3\")",
+          "price": 26.99,
+          "available": false
+        },
+        {
+          "id": "8727566024823",
+          "label": "Small (1\")",
+          "price": 5.29,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:01:20.549Z",
+      "listingId": "aquarium-fish:5403885702",
+      "storeSlug": "aquarium-fish"
     }
   ]
 }
