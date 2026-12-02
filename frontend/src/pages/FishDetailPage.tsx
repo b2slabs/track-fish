@@ -190,6 +190,10 @@ export function FishDetailPage() {
                     // HistoryEvent's own `available`, which only ever speaks
                     // to that one past instant.
                     available: l.available,
+                    // This Listing's own Store's failed-scrape dates (also
+                    // index.json, per-Store rather than per-Listing -- a
+                    // scrape failure isn't specific to any one Listing).
+                    failedCheckDates: index?.stores[l.storeSlug]?.failedRunDates,
                   };
                 })}
               />
