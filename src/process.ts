@@ -13,7 +13,7 @@ import {
   type MatchResult,
 } from './lib/canonical-fish.js';
 import { isBundleListing } from './lib/bundle.js';
-import { diffListing } from './lib/diff.js';
+import { diffListing, classifyLastChangeType } from './lib/diff.js';
 import {
   readIndexFile,
   writeIndexFile,
@@ -296,6 +296,11 @@ export function processStoreRun(params: {
     // firstObservedAt when there's no previous Listing to carry it from,
     // matching diffListing's own "no previous -> first-observed" rule.
     listing.lastChangedAt = diffEvent ? now : previous?.lastChangedAt ?? previous?.firstObservedAt ?? now;
+    // lastChangeType (issue #140) carries the same "only advances on a
+    // real change" rule as lastChangedAt above, for the same reason --
+    // the browse page's "what changed" badge should describe the change
+    // lastChangedAt itself refers to, not get out of sync with it.
+    listing.lastChangeType = diffEvent ? classifyLastChangeType(previous, listing, diffEvent) : previous?.lastChangeType;
 
     // Move every old listingId this group absorbs out of wherever its
     // history currently lives (its own last-known canonicalFishId, which

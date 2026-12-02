@@ -34,6 +34,30 @@ export function formatShortDate(iso: string): string {
 }
 
 /**
+ * Coarse, human-scale relative time -- "today"/"yesterday"/"N days ago" --
+ * for the browse card's "what changed" badge (issue #140). Deliberately
+ * day-granular, not hour/minute-precise: the scrape pipeline only runs
+ * once daily (see `.github/workflows/daily-pipeline.yml`), so a finer unit
+ * would imply a precision the underlying data doesn't actually have.
+ *
+ * Buckets by calendar-day difference (via each date's own midnight, not a
+ * raw ms/86400000 divide) so a change timestamped 11pm yesterday and one
+ * checked at 1am today both correctly read "yesterday"/"today" rather than
+ * "0 days ago" purely by how many whole 24h periods happen to have elapsed.
+ */
+export function formatRelativeTime(iso: string, now: Date = new Date()): string {
+  const date = new Date(iso);
+  if (Number.isNaN(date.getTime())) return iso;
+
+  const startOfDay = (d: Date) => new Date(d.getFullYear(), d.getMonth(), d.getDate()).getTime();
+  const dayDiff = Math.round((startOfDay(now) - startOfDay(date)) / (24 * 60 * 60 * 1000));
+
+  if (dayDiff <= 0) return 'today';
+  if (dayDiff === 1) return 'yesterday';
+  return `${dayDiff} days ago`;
+}
+
+/**
  * Shopify gives a product with exactly one variant the literal placeholder
  * option value "Title" — a raw internal label, not a real size/grade, that
  * otherwise leaks straight through to the UI unchanged (issue #42). Every

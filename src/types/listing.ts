@@ -74,7 +74,41 @@ export interface Listing extends ParsedListing {
    * listings without every Listing tying for "most recent" on every run.
    */
   lastChangedAt: string;
+  /**
+   * What kind of change `lastChangedAt` refers to (issue #140) — the
+   * browse page's "Recently changed" sort/filter needs to say *what*
+   * changed, not just *when*, and doing that cheaply means carrying the
+   * classification on the Listing itself rather than making the browse
+   * page fetch every Canonical Fish's full history file just to describe
+   * one card's badge (see `frontend/src/hooks/useIndex.ts` — the browse
+   * page intentionally only loads `index.json`).
+   *
+   * Derived in `src/process.ts` from the same `previous`/`next` comparison
+   * `diffListing` makes, via `classifyLastChangeType` (`src/lib/diff.ts`).
+   * Precedence when more than one thing changed in the same run: a
+   * restock/out-of-stock flip outranks a same-event price change (a
+   * restock is the more newsworthy fact to a shopper), which outranks a
+   * price direction, which outranks a bare variants-changed. Carries
+   * through unchanged on a run with no real change, exactly like
+   * `lastChangedAt` itself. Absent on data written before this field
+   * existed, and on a Listing that has never changed.
+   */
+  lastChangeType?: LastChangeType;
 }
+
+/**
+ * The kind of change a Listing's `lastChangedAt` refers to (issue #140).
+ * 'first-observed' means this Listing had no prior state at all -- the
+ * same case `diffListing` tags 'first-observed' for the same reason: a
+ * brand-new Listing is itself worth flagging as "new", not "changed".
+ */
+export type LastChangeType =
+  | 'first-observed'
+  | 'price-increase'
+  | 'price-decrease'
+  | 'restocked'
+  | 'out-of-stock'
+  | 'variants-changed';
 
 export type HistoryEventType = 'change';
 

@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { diffListing } from './diff.js';
+import { diffListing, classifyLastChangeType } from './diff.js';
 import type { Listing } from '../types/listing.js';
 
 function makeListing(overrides: Partial<Listing> = {}): Listing {
@@ -99,4 +99,73 @@ test('a new variant appearing counts as a change', () => {
   const event = diffListing(previous, next);
   assert.equal(event?.type, 'change');
   assert.deepEqual(event?.changedFields, ['variants']);
+});
+
+test('classifyLastChangeType: no previous state is first-observed', () => {
+  const next = makeListing();
+  const event = diffListing(undefined, next);
+  assert.equal(classifyLastChangeType(undefined, next, event), 'first-observed');
+});
+
+test('classifyLastChangeType: no diffEvent (nothing changed) is undefined', () => {
+  const previous = makeListing();
+  const next = makeListing({ lastObservedAt: '2026-01-02T00:00:00.000Z' });
+  assert.equal(classifyLastChangeType(previous, next, undefined), undefined);
+});
+
+test('classifyLastChangeType: becoming available is restocked, even with a same-event price change', () => {
+  const previous = makeListing({ available: false, price: 10 });
+  const next = makeListing({
+    available: true,
+    price: 12,
+    variants: [{ id: 'v1', label: 'Default', price: 12, available: true }],
+  });
+  const event = diffListing(previous, next);
+  // Restock outranks the same-event price bump -- see the precedence
+  // comment on classifyLastChangeType.
+  assert.equal(classifyLastChangeType(previous, next, event), 'restocked');
+});
+
+test('classifyLastChangeType: becoming unavailable is out-of-stock', () => {
+  const previous = makeListing({ available: true });
+  const next = makeListing({
+    available: false,
+    variants: [{ id: 'v1', label: 'Default', price: 10, available: false }],
+  });
+  const event = diffListing(previous, next);
+  assert.equal(classifyLastChangeType(previous, next, event), 'out-of-stock');
+});
+
+test('classifyLastChangeType: a price increase with availability unchanged is price-increase', () => {
+  const previous = makeListing({ price: 10 });
+  const next = makeListing({
+    price: 12,
+    variants: [{ id: 'v1', label: 'Default', price: 12, available: true }],
+  });
+  const event = diffListing(previous, next);
+  assert.equal(classifyLastChangeType(previous, next, event), 'price-increase');
+});
+
+test('classifyLastChangeType: a price decrease with availability unchanged is price-decrease', () => {
+  const previous = makeListing({ price: 10 });
+  const next = makeListing({
+    price: 8,
+    variants: [{ id: 'v1', label: 'Default', price: 8, available: true }],
+  });
+  const event = diffListing(previous, next);
+  assert.equal(classifyLastChangeType(previous, next, event), 'price-decrease');
+});
+
+test('classifyLastChangeType: a variants-only change (no price/availability move) is variants-changed', () => {
+  const previous = makeListing({
+    variants: [{ id: 'v1', label: 'Small', price: 10, available: true }],
+  });
+  const next = makeListing({
+    variants: [
+      { id: 'v1', label: 'Small', price: 10, available: true },
+      { id: 'v2', label: 'Large', price: 20, available: true },
+    ],
+  });
+  const event = diffListing(previous, next);
+  assert.equal(classifyLastChangeType(previous, next, event), 'variants-changed');
 });
