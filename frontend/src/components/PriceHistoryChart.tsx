@@ -1057,6 +1057,24 @@ function StoreLinesChart({ events, listings }: { events: HistoryEvent[]; listing
     () => computeVariantLines(events, storeMeta, listingsById),
     [events, storeMeta, listingsById],
   );
+  // Issue #55: lets a viewer hide every gray out-of-stock/no-data segment
+  // (see `VariantLine.outOfStockSegments`'s doc) to focus purely on actual
+  // in-stock price history. Scoped to this chart instance only -- no need
+  // to persist across page loads per the issue's own acceptance criteria.
+  // Stripping `outOfStockSegments` here (rather than threading a flag
+  // through `useLineDomain`/`LinesOverlay`/`useNearestPointHover`) is
+  // deliberate: all three already derive purely from `outOfStockSegments`
+  // being present or not, so clearing it once upstream keeps the domain,
+  // the drawn gray connectors, and hover detection all in sync for free.
+  const [hideOutOfStock, setHideOutOfStock] = useState(false);
+  const hasOutOfStockSegments = useMemo(
+    () => lines.some((line) => line.outOfStockSegments.length > 0),
+    [lines],
+  );
+  const visibleLines = useMemo(
+    () => (hideOutOfStock ? lines.map((line) => ({ ...line, outOfStockSegments: [] })) : lines),
+    [lines, hideOutOfStock],
+  );
   const currencies = new Set(listings.map((l) => l.currency));
   // The Y axis is one shared scale across every line; when Stores price in
   // different currencies, format ticks in the first Store's currency as a
@@ -1088,7 +1106,18 @@ function StoreLinesChart({ events, listings }: { events: HistoryEvent[]; listing
 
   return (
     <div className="w-full">
-      <StepLineChart lines={lines} axisCurrency={axisCurrency} />
+      {hasOutOfStockSegments && (
+        <label className="mb-2 flex items-center gap-1.5 text-xs text-muted-foreground">
+          <input
+            type="checkbox"
+            checked={hideOutOfStock}
+            onChange={(e) => setHideOutOfStock(e.target.checked)}
+            className="h-3.5 w-3.5"
+          />
+          Hide out-of-stock history
+        </label>
+      )}
+      <StepLineChart lines={visibleLines} axisCurrency={axisCurrency} />
       {showLegend && (
         <div className="mt-2 space-y-2 text-xs text-muted-foreground">
           <div className="flex flex-wrap gap-x-5 gap-y-2">

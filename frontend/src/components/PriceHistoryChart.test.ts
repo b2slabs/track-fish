@@ -116,6 +116,36 @@ describe('PriceHistoryChart — chart-vs-text branching (issue #126)', () => {
   });
 });
 
+describe('PriceHistoryChart — "Hide out-of-stock history" toggle (issue #55)', () => {
+  const v = (price: number, available: boolean) => [{ id: 'v1', label: 'Default', price, available }];
+
+  it('shows the toggle when the chart has at least one out-of-stock gap', () => {
+    const events = [
+      makeEvent({ observedAt: '2026-11-20T10:00:00.000Z', price: 12.99, available: true, variants: v(12.99, true) }),
+      makeEvent({ observedAt: '2026-11-22T10:00:00.000Z', price: 12.99, available: false, variants: v(12.99, false) }),
+      makeEvent({ observedAt: '2026-11-24T10:00:00.000Z', price: 12.99, available: true, variants: v(12.99, true) }),
+    ];
+    const listing = makeListing({ lastCheckedAt: '2026-11-24T10:00:00.000Z' });
+    const html = renderToStaticMarkup(
+      React.createElement(PriceHistoryChart, { events, listings: [listing] }),
+    );
+    expect(html).toContain('Hide out-of-stock history');
+    expect(html).toContain('type="checkbox"');
+  });
+
+  it('hides the toggle entirely when there is nothing out-of-stock to hide', () => {
+    const events = [
+      makeEvent({ observedAt: '2026-11-20T10:00:00.000Z', price: 12.99, available: true, variants: v(12.99, true) }),
+      makeEvent({ observedAt: '2026-11-22T10:00:00.000Z', price: 13.99, available: true, variants: v(13.99, true) }),
+    ];
+    const listing = makeListing({ lastCheckedAt: '2026-11-22T10:00:00.000Z' });
+    const html = renderToStaticMarkup(
+      React.createElement(PriceHistoryChart, { events, listings: [listing] }),
+    );
+    expect(html).not.toContain('Hide out-of-stock history');
+  });
+});
+
 /**
  * Seam under test: `computeVariantLines` — the pure run-splitting function
  * behind the price-history chart's per-variant step-lines. Tested directly
