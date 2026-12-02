@@ -414,6 +414,84 @@ describe('computeVariantLines — confirmedSameUntil (issue #113)', () => {
   });
 });
 
+describe('computeVariantLines — failed-scrape-date gap', () => {
+  it('splits a run with a gray connector across a date the Store failed to scrape, between two real (price-changed) points', () => {
+    const events = [
+      variantEvent('2026-11-20T00:00:00Z', [{ id: 'v1', price: 10, available: true }]),
+      // A genuine price change, so this is a real second point in the run
+      // (issue #123 only skips an *unchanged*-price point, which this isn't).
+      variantEvent('2026-11-24T00:00:00Z', [{ id: 'v1', price: 12, available: true }]),
+    ];
+    const listings = listingsById(
+      makeListing({ listingId: 'listing-1', failedCheckDates: ['2026-11-22'] }),
+    );
+    const [line] = computeVariantLines(events, storeMeta('ck-fish-world'), listings);
+
+    expect(line.runs).toHaveLength(2);
+    expect(line.runs[0].map((p) => p.observedAt)).toEqual(['2026-11-20T00:00:00Z']);
+    expect(line.runs[1].map((p) => p.observedAt)).toEqual(['2026-11-24T00:00:00Z']);
+    expect(line.outOfStockSegments).toHaveLength(1);
+    const [start, end] = line.outOfStockSegments[0];
+    expect(start.observedAt).toBe('2026-11-20T00:00:00Z');
+    expect(end.observedAt).toBe('2026-11-24T00:00:00Z');
+  });
+
+  it('does not split a run when the failed date falls outside its two points', () => {
+    const events = [
+      variantEvent('2026-11-20T00:00:00Z', [{ id: 'v1', price: 10, available: true }]),
+      variantEvent('2026-11-24T00:00:00Z', [{ id: 'v1', price: 12, available: true }]),
+    ];
+    const listings = listingsById(
+      makeListing({ listingId: 'listing-1', failedCheckDates: ['2026-11-25'] }),
+    );
+    const [line] = computeVariantLines(events, storeMeta('ck-fish-world'), listings);
+
+    expect(line.runs).toHaveLength(1);
+    expect(line.outOfStockSegments).toHaveLength(0);
+  });
+
+  it('splits the trailing lastCheckedAt extension, gray-connecting it instead of bridging in full color, when a failed date falls between the last real event and lastCheckedAt (no price change in between)', () => {
+    const events = [variantEvent('2026-11-20T00:00:00Z', [{ id: 'v1', price: 10, available: true }])];
+    const listings = listingsById(
+      makeListing({
+        listingId: 'listing-1',
+        lastCheckedAt: '2026-11-26T00:00:00Z',
+        failedCheckDates: ['2026-11-22'],
+      }),
+    );
+    const [line] = computeVariantLines(events, storeMeta('ck-fish-world'), listings);
+
+    expect(line.runs).toHaveLength(2);
+    expect(line.runs[0].map((p) => p.observedAt)).toEqual(['2026-11-20T00:00:00Z']);
+    expect(line.outOfStockSegments).toHaveLength(1);
+    const [start, end] = line.outOfStockSegments[0];
+    expect(start.observedAt).toBe('2026-11-20T00:00:00Z');
+    expect(end.timestamp).toBe(new Date('2026-11-26T00:00:00Z').getTime());
+  });
+
+  it('adds no connector when the only failed date already falls inside a real out-of-stock gap (nothing new to split)', () => {
+    const events = [
+      variantEvent('2026-11-20T00:00:00Z', [{ id: 'v1', price: 10, available: true }]),
+      variantEvent('2026-11-24T00:00:00Z', [{ id: 'v1', price: 10, available: false }]),
+    ];
+    const listings = listingsById(
+      // lastCheckedAt pinned to the last real point itself (rather than the
+      // default override's later value) so the unrelated issue #81/#103
+      // trailing-extension codepath doesn't also fire here and confound
+      // this test's assertion -- see that describe block for its own
+      // coverage of the trailing case.
+      makeListing({ listingId: 'listing-1', lastCheckedAt: '2026-11-20T00:00:00Z', failedCheckDates: ['2026-11-22'] }),
+    );
+    const [line] = computeVariantLines(events, storeMeta('ck-fish-world'), listings);
+
+    // No second run ever started (the variant never came back in stock), so
+    // there's nothing yet for the generic between-run connector loop to
+    // connect -- same as without the failed date at all.
+    expect(line.runs).toHaveLength(1);
+    expect(line.outOfStockSegments).toHaveLength(0);
+  });
+});
+
 describe('computeVariantLines — no point for an unaffected sibling variant (issue #123)', () => {
   it('skips a new point for a variant whose own price is unchanged, even when a sibling variant in the same event genuinely changes', () => {
     const events = [

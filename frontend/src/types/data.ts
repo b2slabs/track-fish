@@ -101,6 +101,15 @@ export interface StoreIndexMeta {
   domain: string;
   lastSuccessfulRunAt: string;
   lastSuccessfulListingCount: number;
+  /**
+   * Calendar dates (`YYYY-MM-DD`) this Store's scrape step failed outright
+   * (no raw archive produced at all) -- distinct from a day that scraped
+   * successfully with nothing changed. The price history chart uses this to
+   * draw a genuine gap across a day with no data, instead of silently
+   * bridging it the same way it bridges a confirmed-unchanged day. Absent
+   * (not `[]`) on data written before this field existed.
+   */
+  failedRunDates?: string[];
 }
 
 export interface IndexFile {

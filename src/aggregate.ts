@@ -4,7 +4,7 @@ import { execSync } from 'child_process';
 import stores from './config/stores.js';
 import { readScrapedStore } from './scrape.js';
 import { buildCombinedRawArchive, combinedGzipFilenameFor } from './lib/raw-archive.js';
-import { withDataBranchWorktree, commitAndPushDataBranch } from './lib/data-branch.js';
+import { withDataBranchWorktree, commitAndPushDataBranch, readIndexFile, writeIndexFile } from './lib/data-branch.js';
 import { processStoreRun, type StoreConfig } from './process.js';
 
 /**
@@ -25,11 +25,13 @@ export async function aggregateAndPublish(outDir: string): Promise<void> {
   const releaseTag = `raw-${today}`;
 
   const scrapedByStore: { store: StoreConfig; data: unknown }[] = [];
+  const failedStores: StoreConfig[] = [];
 
   for (const store of stores) {
     const scraped = readScrapedStore(outDir, store);
     if (!scraped) {
       console.error(`No raw archive found for ${store.name} (${store.slug}) -- its scrape step likely failed; skipping.`);
+      failedStores.push(store);
       continue;
     }
     scrapedByStore.push({ store, data: scraped.data });
@@ -75,6 +77,29 @@ export async function aggregateAndPublish(outDir: string): Promise<void> {
       console.log(
         `Processed ${store.name}: ${result.listingCount} Listings (${result.changeCount} Change Events, ${result.unchangedCount} unchanged, ${result.ambiguousCount} ambiguous matches pending review)`
       );
+    }
+
+    // Record today's failure against every Store whose scrape step produced
+    // no archive, so the price history chart can draw a genuine gap across
+    // this date instead of silently bridging it (see `StoreIndexMeta.failedRunDates`'s
+    // doc). Done once, after every successful Store's own index.json
+    // read/write above, to avoid clobbering those writes.
+    if (failedStores.length > 0) {
+      const index = readIndexFile(dataDir);
+      for (const store of failedStores) {
+        const meta = index.stores[store.slug];
+        const failedRunDates = meta?.failedRunDates ?? [];
+        if (!failedRunDates.includes(today)) {
+          index.stores[store.slug] = {
+            name: meta?.name ?? store.name,
+            domain: meta?.domain ?? store.domain,
+            lastSuccessfulRunAt: meta?.lastSuccessfulRunAt ?? '',
+            lastSuccessfulListingCount: meta?.lastSuccessfulListingCount ?? 0,
+            failedRunDates: [...failedRunDates, today],
+          };
+        }
+      }
+      writeIndexFile(dataDir, index);
     }
 
     const committed = commitAndPushDataBranch(dataDir, `Process Scrape Run ${today}`);

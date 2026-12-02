@@ -372,19 +372,6 @@ export function computeVariantLines(
       }
     }
 
-    // Issue #111: every gap between two adjacent runs is, by construction,
-    // a confirmed out-of-stock stretch (that's exactly why the run split
-    // there) -- give each one a gray connector regardless of whether the
-    // price matches on either side. See `VariantLine.outOfStockSegments`'s
-    // doc for why this replaced issue #87's silent same-price merge.
-    for (const acc of accums.values()) {
-      for (let i = 1; i < acc.runs.length; i++) {
-        const previousRun = acc.runs[i - 1];
-        const nextRun = acc.runs[i];
-        acc.outOfStockSegments.push([previousRun[previousRun.length - 1], nextRun[0]]);
-      }
-    }
-
     // Issue #81/#103: extend each variant's final state flat out to this
     // Listing's own lastCheckedAt -- as a continuation of the real colored
     // line when currently in stock (issue #81), or as one more (trailing,
@@ -422,6 +409,59 @@ export function computeVariantLines(
         } else {
           lastRun.push(endPoint);
         }
+      }
+    }
+
+    // A failed scrape (the Store's whole run errored out that day -- no
+    // raw archive produced, `StoreIndexMeta.failedRunDates`) is hard
+    // evidence too, same footing as a confirmed out-of-stock observation:
+    // there is no data for that date, so a run that silently spans it would
+    // misrepresent an unknown stretch as "confirmed in stock the whole
+    // time." Splits any run wherever one of this Listing's Store's failed
+    // dates falls strictly between two of its consecutive points -- the
+    // generic between-run connector loop right after this one then gray-
+    // connects every one of these new splits exactly like a real gap.
+    // Deliberately done AFTER the lastCheckedAt extension above, so a
+    // failed date between the last real event and lastCheckedAt is caught
+    // too (that extension's own synthetic point is just another point in
+    // the run by this stage, subject to the same splitting as any pair).
+    const failedTimestamps = (listingsById.get(listingId)?.failedCheckDates ?? []).map((d) =>
+      new Date(d).getTime(),
+    );
+    if (failedTimestamps.length > 0) {
+      for (const acc of accums.values()) {
+        const nextRuns: VariantPoint[][] = [];
+        for (const run of acc.runs) {
+          let current: VariantPoint[] = [run[0]];
+          for (let i = 1; i < run.length; i++) {
+            const prev = run[i - 1];
+            const next = run[i];
+            const spansFailure = failedTimestamps.some((t) => t > prev.timestamp && t < next.timestamp);
+            if (spansFailure) {
+              nextRuns.push(current);
+              current = [next];
+            } else {
+              current.push(next);
+            }
+          }
+          nextRuns.push(current);
+        }
+        acc.runs = nextRuns;
+      }
+    }
+
+    // Issue #111: every gap between two adjacent runs is, by construction,
+    // a confirmed out-of-stock-or-no-data stretch (that's exactly why the
+    // run split there -- either real gap evidence above, or a failed-scrape
+    // date just above) -- give each one a gray connector regardless of
+    // whether the price matches on either side. See
+    // `VariantLine.outOfStockSegments`'s doc for why this replaced issue
+    // #87's silent same-price merge.
+    for (const acc of accums.values()) {
+      for (let i = 1; i < acc.runs.length; i++) {
+        const previousRun = acc.runs[i - 1];
+        const nextRun = acc.runs[i];
+        acc.outOfStockSegments.push([previousRun[previousRun.length - 1], nextRun[0]]);
       }
     }
 
@@ -973,6 +1013,16 @@ export interface ChartListing {
    * Listing whose only re-scrape signal is this flag, not a second event).
    */
   available: boolean;
+  /**
+   * Calendar dates (`YYYY-MM-DD`) this Listing's own Store failed to scrape
+   * outright (`StoreIndexMeta.failedRunDates` on index.json) — a day with
+   * no data at all, distinct from a day that scraped successfully and
+   * simply had nothing change. `computeVariantLines` splits a run wherever
+   * one of these dates falls between two of its points, so a failed-scrape
+   * day gets the same gray gap treatment as a confirmed out-of-stock
+   * stretch instead of being silently bridged.
+   */
+  failedCheckDates?: string[];
 }
 
 /**
