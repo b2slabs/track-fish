@@ -7,7 +7,6 @@ import { Skeleton } from '@/components/ui/skeleton';
 import { useIndex } from '@/hooks/useIndex';
 import { useInfiniteScroll } from '@/hooks/useInfiniteScroll';
 import { categorizeListing, categoryRank } from '@/lib/categorize';
-import { isRecentChange } from '@/lib/change-badge';
 import { groupListingsByCanonicalFish } from '@/lib/group-listings';
 import { displayListingStatus } from '@/lib/listing-freshness';
 import { selectPrimaryListing } from '@/lib/select-primary-image';
@@ -19,7 +18,6 @@ const DEFAULT_FILTERS: FilterState = {
   search: '',
   storeSlug: 'all',
   availability: 'all',
-  changeFilter: 'all',
   sort: 'price-asc',
 };
 
@@ -84,28 +82,8 @@ export function BrowsePage() {
       );
     }
 
-    // issue #140 (problem 3): same per-Listing-before-grouping approach as
-    // store/availability above, applied to `lastChangeType`/`lastChangedAt`
-    // (see `change-badge.ts`'s `isRecentChange` -- the exact same recency
-    // rule the browse card's own badge uses, so a card showing up under
-    // e.g. "Recently restocked" always also carries that badge). Unlike
-    // search, this doesn't need the group-level "match any Listing sharing
-    // this canonicalFishId" treatment -- a group's `representative` is
-    // chosen by group-listings.ts from the Listings that already survived
-    // this filter, so filtering individual Listings here naturally keeps
-    // whichever Stores' Listings actually changed.
-    if (filters.changeFilter !== 'all') {
-      const now = new Date();
-      listings = listings.filter((l) => {
-        if (!isRecentChange(l, now)) return false;
-        if (filters.changeFilter === 'new') return l.lastChangeType === 'first-observed';
-        if (filters.changeFilter === 'restocked') return l.lastChangeType === 'restocked';
-        return l.lastChangeType === 'price-increase' || l.lastChangeType === 'price-decrease';
-      });
-    }
-
     return listings;
-  }, [index, filters.search, filters.storeSlug, filters.availability, filters.changeFilter]);
+  }, [index, filters.search, filters.storeSlug, filters.availability]);
 
   // One card per Canonical Fish (issue #20): group the filtered Listings by
   // canonicalFishId, then sort groups by:
