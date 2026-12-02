@@ -22,8 +22,10 @@ name: Daily pipeline
 on:
   schedule:
     # Cadence lives here and only here -- edit this line to reschedule.
-    # Currently: once daily at 09:00 UTC.
-    - cron: '0 9 * * *'
+    # Currently: once daily at 00:15 UTC. Off the hour mark to avoid
+    # GitHub Actions' top-of-the-hour scheduler congestion, which has
+    # caused delayed/dropped runs at 09:00 UTC (issue seen 2026-12-01).
+    - cron: '15 0 * * *'
   workflow_dispatch: {}
 
 permissions:
