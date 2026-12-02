@@ -1,0 +1,45 @@
+name: Daily pipeline watchdog
+
+# Backstop for the Daily pipeline's own schedule trigger (see
+# daily-pipeline.yml): GitHub Actions can delay or silently drop a
+# scheduled trigger under load (this happened on 2026-12-01). This
+# workflow checks a few hours after the expected 00:15 UTC run whether
+# today's Daily pipeline run exists and either succeeded or is still in
+# flight; if not, it re-triggers it via workflow_dispatch. Runs up to
+# three times, an hour apart, so a single missed check doesn't cost a
+# whole day.
+on:
+  schedule:
+    - cron: '30 2 * * *'
+    - cron: '30 3 * * *'
+    - cron: '30 4 * * *'
+  workflow_dispatch: {}
+
+permissions:
+  actions: write
+
+jobs:
+  check:
+    name: Check today's Daily pipeline run
+    runs-on: ubuntu-latest
+    steps:
+      - name: Re-trigger Daily pipeline if today's run is missing or failed
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          today=$(date -u +%Y-%m-%d)
+
+          runs=$(gh api "repos/${{ github.repository }}/actions/workflows/daily-pipeline.yml/runs?per_page=20" \
+            --jq "[.workflow_runs[] | select(.created_at | startswith(\"$today\"))]")
+
+          ok=$(echo "$runs" | jq '[.[] | select(.status == "completed" and .conclusion == "success")] | length')
+          inflight=$(echo "$runs" | jq '[.[] | select(.status != "completed")] | length')
+
+          if [ "$ok" -gt 0 ]; then
+            echo "Today's Daily pipeline already succeeded. Nothing to do."
+          elif [ "$inflight" -gt 0 ]; then
+            echo "Today's Daily pipeline is still in flight. Nothing to do."
+          else
+            echo "No successful or in-flight run found for today -- re-triggering."
+            gh workflow run daily-pipeline.yml --repo ${{ github.repository }}
+          fi
