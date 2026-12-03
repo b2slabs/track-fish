@@ -8,7 +8,7 @@
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Hygrophila sp. Chai",
-      "lastCheckedAt": "2026-12-02T03:48:15.433Z"
+      "lastCheckedAt": "2026-12-03T04:13:28.354Z"
     }
   ],
   "events": [
@@ -106,6 +106,39 @@
       "type": "change",
       "changedFields": [
         "price",
+        "available",
+        "variants"
+      ],
+      "listingId": "glass-aqua:4935538966614",
+      "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-03T04:13:28.354Z",
+      "price": 21.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "43735804313686",
+          "label": "Potted",
+          "price": 34.99,
+          "available": false
+        },
+        {
+          "id": "43735804346454",
+          "label": "UNS Tissue Culture - Regular",
+          "price": 21.99,
+          "available": true
+        },
+        {
+          "id": "43735804379222",
+          "label": "Aquatic Farmer Tissue Culture",
+          "price": 49.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
         "available",
         "variants"
       ],

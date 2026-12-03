@@ -8,14 +8,14 @@
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Xanthic Golden Fire Eel (Mastacembelus erythrotaenia)",
-      "lastCheckedAt": "2026-12-02T03:45:44.389Z"
+      "lastCheckedAt": "2026-12-03T04:11:30.293Z"
     },
     {
       "listingId": "global-exoticquatics:10310588858560",
       "storeSlug": "global-exoticquatics",
       "storeName": "Global Exoticquatics",
       "commonName": "Xanthic Golden Fire Eel",
-      "lastCheckedAt": "2026-12-02T03:48:33.551Z"
+      "lastCheckedAt": "2026-12-03T04:13:42.258Z"
     }
   ],
   "events": [
@@ -74,6 +74,40 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "monster-aquarium:7009605386449",
+      "storeSlug": "monster-aquarium"
+    },
+    {
+      "observedAt": "2026-12-03T04:11:30.293Z",
+      "price": 849.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "41599661342929",
+          "label": "3.5-4”",
+          "price": 419,
+          "available": false
+        },
+        {
+          "id": "40988569403601",
+          "label": "10-11”",
+          "price": 500,
+          "available": false
+        },
+        {
+          "id": "41305511854289",
+          "label": "12-13”",
+          "price": 849.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-02T03:45:44.389Z",
       "listingId": "monster-aquarium:7009605386449",
       "storeSlug": "monster-aquarium"
     }

@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Labisia Sp Pinnatifidum Green",
-      "lastCheckedAt": "2026-12-02T03:47:47.139Z"
+      "lastCheckedAt": "2026-12-03T04:13:06.434Z"
     },
     {
       "listingId": "glass-aqua:4928762708054",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Labisia Sp Pinnatifidum Green",
-      "lastCheckedAt": "2026-12-02T03:48:15.433Z"
+      "lastCheckedAt": "2026-12-03T04:13:28.354Z"
     }
   ],
   "events": [
@@ -56,6 +56,50 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "glass-aqua:4928762708054",
+      "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-03T04:13:06.434Z",
+      "price": 52.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "32698792280145",
+          "label": "Title",
+          "price": 52.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-02T03:47:47.139Z",
+      "listingId": "buce-plant:4711760330833",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-03T04:13:28.354Z",
+      "price": 25.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "33297860329558",
+          "label": "Title",
+          "price": 25.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-02T03:48:15.433Z",
       "listingId": "glass-aqua:4928762708054",
       "storeSlug": "glass-aqua"
     }

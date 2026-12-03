@@ -8,7 +8,7 @@
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Proserpinaca Palustris",
-      "lastCheckedAt": "2026-12-02T03:48:15.433Z"
+      "lastCheckedAt": "2026-12-03T04:13:28.354Z"
     }
   ],
   "events": [
@@ -41,6 +41,41 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "glass-aqua:11277475399",
+      "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-03T04:13:28.354Z",
+      "price": 6.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "6038920560672",
+          "label": "Bunch",
+          "price": 6.99,
+          "available": false
+        },
+        {
+          "id": "52738892551",
+          "label": "UNS Tissue Culture",
+          "price": 9.99,
+          "available": false
+        },
+        {
+          "id": "44889434783830",
+          "label": "Aquatic Farmer Tissue Culture",
+          "price": 9.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-02T03:48:15.433Z",
       "listingId": "glass-aqua:11277475399",
       "storeSlug": "glass-aqua"
     }

@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Ardisia Sp Pink Lips",
-      "lastCheckedAt": "2026-12-02T03:47:47.139Z"
+      "lastCheckedAt": "2026-12-03T04:13:06.434Z"
     },
     {
       "listingId": "glass-aqua:4928722075734+4928747274326",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Ardisia Pink Lips",
-      "lastCheckedAt": "2026-12-02T03:48:15.433Z"
+      "lastCheckedAt": "2026-12-03T04:13:28.354Z"
     }
   ],
   "events": [
@@ -245,6 +245,73 @@
       "changedFields": [
         "variants"
       ],
+      "listingId": "glass-aqua:4928722075734+4928747274326",
+      "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-03T04:13:06.434Z",
+      "price": 52.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "32698737131601",
+          "label": "Ardisia Sp Pink Lips",
+          "price": 52.99,
+          "available": true
+        },
+        {
+          "id": "32698710425681",
+          "label": "Ardisia Sp Pink Line Type 2",
+          "price": 52.99,
+          "available": true
+        },
+        {
+          "id": "32698703544401",
+          "label": "Ardisia Sp Pink Line Type 1",
+          "price": 52.99,
+          "available": true
+        },
+        {
+          "id": "32698696007761",
+          "label": "Ardisia Sp Pink Line",
+          "price": 52.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-02T03:47:47.139Z",
+      "listingId": "buce-plant:4711741653073+4711743520849+4711745257553+4711750205521",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-03T04:13:28.354Z",
+      "price": 25.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "33297831886934",
+          "label": "Ardisia Pink Lips",
+          "price": 25.99,
+          "available": true
+        },
+        {
+          "id": "33297785323606",
+          "label": "Ardisia Sp Pink Line",
+          "price": 29.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-02T03:48:15.433Z",
       "listingId": "glass-aqua:4928722075734+4928747274326",
       "storeSlug": "glass-aqua"
     }
