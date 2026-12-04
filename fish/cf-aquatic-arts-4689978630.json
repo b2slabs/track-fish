@@ -8,14 +8,14 @@
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Crystal Shrimp Combo Pack, Tank-Bred",
-      "lastCheckedAt": "2026-12-03T04:11:05.199Z"
+      "lastCheckedAt": "2026-12-04T01:17:25.576Z"
     },
     {
       "listingId": "shrimpy-business:4735740149845",
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Crystal Shrimp Combo Pack (10 Shrimp)",
-      "lastCheckedAt": "2026-12-03T04:12:02.900Z"
+      "lastCheckedAt": "2026-12-04T01:18:24.354Z"
     }
   ],
   "events": [
@@ -70,6 +70,40 @@
       ],
       "listingId": "shrimpy-business:4735740149845",
       "storeSlug": "shrimpy-business"
+    },
+    {
+      "observedAt": "2026-12-04T01:17:25.576Z",
+      "price": 42.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "39504081813590",
+          "label": "3 of Each",
+          "price": 42.99,
+          "available": true
+        },
+        {
+          "id": "39504081846358",
+          "label": "5 of Each",
+          "price": 62.99,
+          "available": true
+        },
+        {
+          "id": "39595394728022",
+          "label": "10 of Each",
+          "price": 116.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-03T04:11:05.199Z",
+      "listingId": "aquatic-arts:4689978630",
+      "storeSlug": "aquatic-arts"
     }
   ]
 }

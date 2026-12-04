@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Dipteracanthus Elastica",
-      "lastCheckedAt": "2026-12-03T04:13:06.434Z"
+      "lastCheckedAt": "2026-12-04T01:19:29.425Z"
     },
     {
       "listingId": "glass-aqua:7569647009878",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Dipteracanthus Elastica",
-      "lastCheckedAt": "2026-12-03T04:13:28.354Z"
+      "lastCheckedAt": "2026-12-04T01:19:51.469Z"
     }
   ],
   "events": [
@@ -308,6 +308,62 @@
         "available",
         "variants"
       ],
+      "listingId": "glass-aqua:7569647009878",
+      "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-04T01:19:29.425Z",
+      "price": 9.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "44688878403784",
+          "label": "Pot",
+          "price": 9.99,
+          "available": true
+        },
+        {
+          "id": "44688878436552",
+          "label": "Bunch",
+          "price": 8.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-03T04:13:06.434Z",
+      "listingId": "buce-plant:8222599446728",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-04T01:19:51.469Z",
+      "price": 7.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "42395603402838",
+          "label": "Potted",
+          "price": 7.99,
+          "available": true
+        },
+        {
+          "id": "42395603435606",
+          "label": "Bunch",
+          "price": 6.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-03T04:13:28.354Z",
       "listingId": "glass-aqua:7569647009878",
       "storeSlug": "glass-aqua"
     }

@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "UNS Bio Block - 3 Pack",
-      "lastCheckedAt": "2026-12-03T04:13:06.434Z"
+      "lastCheckedAt": "2026-12-04T01:19:29.425Z"
     },
     {
       "listingId": "glass-aqua:6886483492950",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "UNS Bio Block",
-      "lastCheckedAt": "2026-12-03T04:13:28.354Z"
+      "lastCheckedAt": "2026-12-04T01:19:51.469Z"
     }
   ],
   "events": [
@@ -56,6 +56,50 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "glass-aqua:6886483492950",
+      "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-04T01:19:29.425Z",
+      "price": 5.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "42885158142152",
+          "label": "Title",
+          "price": 5.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-03T04:13:06.434Z",
+      "listingId": "buce-plant:7600787161288",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-04T01:19:51.469Z",
+      "price": 6.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "40314768818262",
+          "label": "Title",
+          "price": 6.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-03T04:13:28.354Z",
       "listingId": "glass-aqua:6886483492950",
       "storeSlug": "glass-aqua"
     }

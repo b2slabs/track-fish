@@ -8,7 +8,7 @@
       "storeSlug": "dans-fish",
       "storeName": "Dan's Fish",
       "commonName": "Pacific Blue Eye Rainbow",
-      "lastCheckedAt": "2026-12-03T04:14:02.128Z"
+      "lastCheckedAt": "2026-12-04T01:20:25.200Z"
     }
   ],
   "events": [
@@ -41,6 +41,41 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "dans-fish:10127103197482",
+      "storeSlug": "dans-fish"
+    },
+    {
+      "observedAt": "2026-12-04T01:20:25.200Z",
+      "price": 9.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "51533890093354",
+          "label": "Unsexed",
+          "price": 9.99,
+          "available": false
+        },
+        {
+          "id": "52735700762922",
+          "label": "Male",
+          "price": 11.99,
+          "available": false
+        },
+        {
+          "id": "52735702827306",
+          "label": "Female",
+          "price": 11.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-03T04:14:02.128Z",
       "listingId": "dans-fish:10127103197482",
       "storeSlug": "dans-fish"
     }

@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Echinodorus Big Bear",
-      "lastCheckedAt": "2026-12-03T04:13:06.434Z"
+      "lastCheckedAt": "2026-12-04T01:19:29.425Z"
     },
     {
       "listingId": "glass-aqua:7648016924758",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Echinodorus Big Bear",
-      "lastCheckedAt": "2026-12-03T04:13:28.354Z"
+      "lastCheckedAt": "2026-12-04T01:19:51.469Z"
     }
   ],
   "events": [
@@ -600,6 +600,54 @@
         "variants"
       ],
       "confirmedSameUntil": "2026-12-02T03:48:15.433Z",
+      "listingId": "glass-aqua:7648016924758",
+      "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-04T01:19:29.425Z",
+      "price": 8.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "35886328845",
+          "label": "Title",
+          "price": 8.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "listingId": "buce-plant:9625776973",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-04T01:19:51.469Z",
+      "price": 13.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "45791247040598",
+          "label": "Potted",
+          "price": 8.99,
+          "available": false
+        },
+        {
+          "id": "45791247073366",
+          "label": "UNS Tissue Culture",
+          "price": 13.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
       "listingId": "glass-aqua:7648016924758",
       "storeSlug": "glass-aqua"
     }

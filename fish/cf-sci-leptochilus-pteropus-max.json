@@ -8,14 +8,14 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Java Fern on Driftwood",
-      "lastCheckedAt": "2026-12-03T04:12:22.728Z"
+      "lastCheckedAt": "2026-12-04T01:18:44.331Z"
     },
     {
       "listingId": "shrimpy-business:10431957336354",
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Java Fern on Driftwood",
-      "lastCheckedAt": "2026-12-03T04:12:02.900Z"
+      "lastCheckedAt": "2026-12-04T01:18:24.354Z"
     }
   ],
   "events": [
@@ -650,6 +650,28 @@
       ],
       "listingId": "aquarium-fish:10143189106987",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-04T01:18:24.354Z",
+      "price": 22.8,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "52202625696034",
+          "label": "Title",
+          "price": 22.8,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-03T04:12:02.900Z",
+      "listingId": "shrimpy-business:10431957336354",
+      "storeSlug": "shrimpy-business"
     }
   ]
 }
