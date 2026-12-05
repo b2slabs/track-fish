@@ -8,14 +8,14 @@
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Reni Sword",
-      "lastCheckedAt": "2026-12-04T01:20:12.133Z"
+      "lastCheckedAt": "2026-12-05T07:54:51.196Z"
     },
     {
       "listingId": "aqua-imports:142716",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Reni Sword (Echinodorus sp. Reni)",
-      "lastCheckedAt": "2026-12-04T01:20:41.913Z"
+      "lastCheckedAt": "2026-12-05T07:55:12.848Z"
     }
   ],
   "events": [
@@ -124,6 +124,29 @@
       "confirmedSameUntil": "2026-11-30T22:03:09.635Z",
       "listingId": "nu-aqua-shop:10006360031548",
       "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-05T07:55:12.848Z",
+      "price": 14.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "142716",
+          "label": "Default",
+          "price": 14.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-04T01:20:41.913Z",
+      "listingId": "aqua-imports:142716",
+      "storeSlug": "aqua-imports"
     }
   ]
 }

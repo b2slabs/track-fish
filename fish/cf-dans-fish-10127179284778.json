@@ -8,7 +8,7 @@
       "storeSlug": "dans-fish",
       "storeName": "Dan's Fish",
       "commonName": "Millennium Rainbow 'Lake Yaniruk'",
-      "lastCheckedAt": "2026-12-04T01:20:25.200Z"
+      "lastCheckedAt": "2026-12-05T07:55:00.566Z"
     }
   ],
   "events": [
@@ -29,6 +29,35 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "dans-fish:10127179284778",
+      "storeSlug": "dans-fish"
+    },
+    {
+      "observedAt": "2026-12-05T07:55:00.566Z",
+      "price": 19.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "51534098628906",
+          "label": "Male",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "id": "53927632142634",
+          "label": "Female",
+          "price": 19.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-04T01:20:25.200Z",
       "listingId": "dans-fish:10127179284778",
       "storeSlug": "dans-fish"
     }

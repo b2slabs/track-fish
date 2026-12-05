@@ -8,14 +8,14 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Clown Tang",
-      "lastCheckedAt": "2026-12-04T01:18:44.331Z"
+      "lastCheckedAt": "2026-12-05T07:53:49.557Z"
     },
     {
       "listingId": "aqua-imports:103852",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Clown Tang (Acanthurus lineatus)",
-      "lastCheckedAt": "2026-12-04T01:20:41.913Z"
+      "lastCheckedAt": "2026-12-05T07:55:12.848Z"
     }
   ],
   "events": [
@@ -103,6 +103,40 @@
       ],
       "listingId": "aqua-imports:103852",
       "storeSlug": "aqua-imports"
+    },
+    {
+      "observedAt": "2026-12-05T07:53:49.557Z",
+      "price": 64.79,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "42167638284",
+          "label": "Small (1.5-2.5\")",
+          "price": 64.79,
+          "available": true
+        },
+        {
+          "id": "12825448218694",
+          "label": "Medium (2.5-3.5\")",
+          "price": 97.29,
+          "available": true
+        },
+        {
+          "id": "12502965354566",
+          "label": "Large (3.5-5\")",
+          "price": 108.29,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-04T01:18:44.331Z",
+      "listingId": "aquarium-fish:11163815308",
+      "storeSlug": "aquarium-fish"
     }
   ]
 }

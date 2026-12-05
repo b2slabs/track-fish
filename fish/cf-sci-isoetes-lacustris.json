@@ -8,21 +8,21 @@
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Quillwort (Isoetes lacustris)",
-      "lastCheckedAt": "2026-12-04T01:20:41.913Z"
+      "lastCheckedAt": "2026-12-05T07:55:12.848Z"
     },
     {
       "listingId": "buce-plant:8351844466888",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Isoetes Lacustris",
-      "lastCheckedAt": "2026-12-04T01:19:29.425Z"
+      "lastCheckedAt": "2026-12-05T07:54:20.765Z"
     },
     {
       "listingId": "glass-aqua:10387402621014",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Isoetes Lacustris",
-      "lastCheckedAt": "2026-12-04T01:19:51.469Z"
+      "lastCheckedAt": "2026-12-05T07:54:36.516Z"
     }
   ],
   "events": [
@@ -148,6 +148,50 @@
       ],
       "listingId": "aqua-imports:59967",
       "storeSlug": "aqua-imports"
+    },
+    {
+      "observedAt": "2026-12-05T07:54:20.765Z",
+      "price": 10.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "45247965462728",
+          "label": "Title",
+          "price": 10.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-04T01:19:29.425Z",
+      "listingId": "buce-plant:8351844466888",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-05T07:54:36.516Z",
+      "price": 10.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "50973619945558",
+          "label": "Title",
+          "price": 10.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-04T01:19:51.469Z",
+      "listingId": "glass-aqua:10387402621014",
+      "storeSlug": "glass-aqua"
     }
   ]
 }

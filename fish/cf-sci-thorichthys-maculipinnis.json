@@ -8,21 +8,21 @@
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Ellioti Cichlid (Thorichthys maculipinnis)",
-      "lastCheckedAt": "2026-12-04T01:19:09.897Z"
+      "lastCheckedAt": "2026-12-05T07:54:07.096Z"
     },
     {
       "listingId": "aqua-imports:41410",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Spot Cheek Cichlid (Thorichthys maculipinnis)",
-      "lastCheckedAt": "2026-12-04T01:20:41.913Z"
+      "lastCheckedAt": "2026-12-05T07:55:12.848Z"
     },
     {
       "listingId": "monster-aquarium:7106364899537",
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Ellioti's Cichlid (Thorichthys ellioti)",
-      "lastCheckedAt": "2026-12-04T01:17:51.434Z"
+      "lastCheckedAt": "2026-12-05T07:53:12.627Z"
     }
   ],
   "events": [
@@ -137,6 +137,41 @@
       "changedFields": [
         "variants"
       ],
+      "listingId": "imperial-tropicals:8398116323635",
+      "storeSlug": "imperial-tropicals"
+    },
+    {
+      "observedAt": "2026-12-05T07:54:07.096Z",
+      "price": 29.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "45612140790067",
+          "label": "1-2\" Unsexed",
+          "price": 14.99,
+          "available": false
+        },
+        {
+          "id": "68147440517427",
+          "label": "2-3\" Unsexed",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "id": "68147440550195",
+          "label": "3-4\" Unsexed",
+          "price": 44.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-04T01:19:09.897Z",
       "listingId": "imperial-tropicals:8398116323635",
       "storeSlug": "imperial-tropicals"
     }

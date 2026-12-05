@@ -8,7 +8,7 @@
       "storeSlug": "dans-fish",
       "storeName": "Dan's Fish",
       "commonName": "Dwarf Red Hummingbird Tetra 'Pevas'",
-      "lastCheckedAt": "2026-12-04T01:20:25.200Z"
+      "lastCheckedAt": "2026-12-05T07:55:00.566Z"
     }
   ],
   "events": [
@@ -48,6 +48,27 @@
       "type": "change",
       "changedFields": [
         "price",
+        "available",
+        "variants"
+      ],
+      "listingId": "dans-fish:10127192654122",
+      "storeSlug": "dans-fish"
+    },
+    {
+      "observedAt": "2026-12-05T07:55:00.566Z",
+      "price": 14.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "51534144831786",
+          "label": "Unsexed",
+          "price": 14.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
         "available",
         "variants"
       ],

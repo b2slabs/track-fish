@@ -8,35 +8,35 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Juncus repens - Tissue Culture",
-      "lastCheckedAt": "2026-12-04T01:18:44.331Z"
+      "lastCheckedAt": "2026-12-05T07:53:49.557Z"
     },
     {
       "listingId": "glass-aqua:1346961080406",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Juncus Repens",
-      "lastCheckedAt": "2026-12-04T01:19:51.469Z"
+      "lastCheckedAt": "2026-12-05T07:54:36.516Z"
     },
     {
       "listingId": "ck-fish-world:8771007152343",
       "storeSlug": "ck-fish-world",
       "storeName": "CK Fish World",
       "commonName": "Juncus Repens",
-      "lastCheckedAt": "2026-12-04T01:18:15.767Z"
+      "lastCheckedAt": "2026-12-05T07:53:29.420Z"
     },
     {
       "listingId": "aquatic-arts:4529468145750+4998682443862",
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Lesser Creeping Rush (Juncus repens), clump",
-      "lastCheckedAt": "2026-12-04T01:17:25.576Z"
+      "lastCheckedAt": "2026-12-05T07:52:54.174Z"
     },
     {
       "listingId": "buce-plant:1317159600209+1317161533521+2870706438225",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Juncus Repens",
-      "lastCheckedAt": "2026-12-04T01:19:29.425Z"
+      "lastCheckedAt": "2026-12-05T07:54:20.765Z"
     }
   ],
   "events": [
@@ -584,6 +584,46 @@
       "confirmedSameUntil": "2026-12-03T04:13:28.354Z",
       "listingId": "glass-aqua:1346961080406",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-05T07:52:54.174Z",
+      "price": 9.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "31841504198742",
+          "label": "1 Tissue Culture Cup",
+          "price": 7.99,
+          "available": false
+        },
+        {
+          "id": "33451081236566",
+          "label": "1 Plant",
+          "price": 4.99,
+          "available": false
+        },
+        {
+          "id": "33451081269334",
+          "label": "2 Plants",
+          "price": 9.99,
+          "available": true
+        },
+        {
+          "id": "33451081302102",
+          "label": "3 Plants",
+          "price": 12.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-04T01:17:25.576Z",
+      "listingId": "aquatic-arts:4529468145750+4998682443862",
+      "storeSlug": "aquatic-arts"
     }
   ]
 }

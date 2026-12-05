@@ -8,28 +8,28 @@
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Japanese Koi Fish (Cyprinus carpio)",
-      "lastCheckedAt": "2026-12-04T01:17:51.434Z"
+      "lastCheckedAt": "2026-12-05T07:53:12.627Z"
     },
     {
       "listingId": "nu-aqua-shop:10006357868860",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Koi",
-      "lastCheckedAt": "2026-12-04T01:20:12.133Z"
+      "lastCheckedAt": "2026-12-05T07:54:51.196Z"
     },
     {
       "listingId": "aquahuna:6570016964683+6570019553355+6835281526859+7046211534923",
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "Imported Koi (3 inch)",
-      "lastCheckedAt": "2026-12-04T01:18:04.641Z"
+      "lastCheckedAt": "2026-12-05T07:53:21.737Z"
     },
     {
       "listingId": "aquarium-fish:6551355334+6551362182+6551384838+8154754220331+9601672806699+9923503052",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Koi  6-7\"",
-      "lastCheckedAt": "2026-12-04T01:18:44.331Z"
+      "lastCheckedAt": "2026-12-05T07:53:49.557Z"
     }
   ],
   "events": [
@@ -847,6 +847,63 @@
       "confirmedSameUntil": "2026-11-30T22:03:09.635Z",
       "listingId": "nu-aqua-shop:10006357868860",
       "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-05T07:53:49.557Z",
+      "price": 20.59,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "49376792903979",
+          "label": "Mayan Butterfly Koi",
+          "price": 39.29,
+          "available": true
+        },
+        {
+          "id": "51437937262891",
+          "label": "(3-4\")",
+          "price": 26.99,
+          "available": true
+        },
+        {
+          "id": "51437937295659",
+          "label": "(5-6\")",
+          "price": 52.99,
+          "available": false
+        },
+        {
+          "id": "35701416012",
+          "label": "Assorted Butterfly Koi - 3-4\" (Lot of 4)",
+          "price": 89.99,
+          "available": true
+        },
+        {
+          "id": "20743390854",
+          "label": "Assorted Butterfly Koi - 5-6\" (Lot of 4)",
+          "price": 189.99,
+          "available": true
+        },
+        {
+          "id": "20743297670",
+          "label": "Koi  6-7\"",
+          "price": 44.99,
+          "available": true
+        },
+        {
+          "id": "20743264966",
+          "label": "Koi  3-4\"",
+          "price": 20.59,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-04T01:18:44.331Z",
+      "listingId": "aquarium-fish:6551355334+6551362182+6551384838+8154754220331+9601672806699+9923503052",
+      "storeSlug": "aquarium-fish"
     }
   ]
 }

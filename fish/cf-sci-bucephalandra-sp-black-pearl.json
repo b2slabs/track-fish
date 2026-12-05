@@ -8,14 +8,14 @@
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Bucephalandra Black Pearl",
-      "lastCheckedAt": "2026-12-04T01:19:51.469Z"
+      "lastCheckedAt": "2026-12-05T07:54:36.516Z"
     },
     {
       "listingId": "buce-plant:4280576129+441250054184",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Bucephalandra Black Pearl",
-      "lastCheckedAt": "2026-12-04T01:19:29.425Z"
+      "lastCheckedAt": "2026-12-05T07:54:20.765Z"
     }
   ],
   "events": [
@@ -260,6 +260,40 @@
       "confirmedSameUntil": "2026-12-02T03:48:15.433Z",
       "listingId": "glass-aqua:6569546711126",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-05T07:54:20.765Z",
+      "price": 6.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "12255237013585",
+          "label": "Pot",
+          "price": 19.99,
+          "available": true
+        },
+        {
+          "id": "12262735873",
+          "label": "Plant (10+ Leaves)",
+          "price": 6.99,
+          "available": true
+        },
+        {
+          "id": "17367343361",
+          "label": "Mini Clump (3-5 Plant)",
+          "price": 20.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-04T01:19:29.425Z",
+      "listingId": "buce-plant:4280576129+441250054184",
+      "storeSlug": "buce-plant"
     }
   ]
 }

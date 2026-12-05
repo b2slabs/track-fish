@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Echinodorus Red Wild Grass",
-      "lastCheckedAt": "2026-12-04T01:19:29.425Z"
+      "lastCheckedAt": "2026-12-05T07:54:20.765Z"
     },
     {
       "listingId": "glass-aqua:4885051441238",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Echinodorus Red Wild Grass",
-      "lastCheckedAt": "2026-12-04T01:19:51.469Z"
+      "lastCheckedAt": "2026-12-05T07:54:36.516Z"
     }
   ],
   "events": [
@@ -56,6 +56,50 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "glass-aqua:4885051441238",
+      "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-05T07:54:20.765Z",
+      "price": 12.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "23072332087377",
+          "label": "Title",
+          "price": 12.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-04T01:19:29.425Z",
+      "listingId": "buce-plant:2991291072593",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-05T07:54:36.516Z",
+      "price": 12.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "33234645549142",
+          "label": "Title",
+          "price": 12.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-04T01:19:51.469Z",
       "listingId": "glass-aqua:4885051441238",
       "storeSlug": "glass-aqua"
     }

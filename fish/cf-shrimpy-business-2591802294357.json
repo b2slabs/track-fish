@@ -8,14 +8,14 @@
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Red King Kong / Panda Shrimp",
-      "lastCheckedAt": "2026-12-04T01:18:24.354Z"
+      "lastCheckedAt": "2026-12-05T07:53:35.615Z"
     },
     {
       "listingId": "flip-aquatics:11055981700",
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Red King Kong / Panda Shrimp Mix",
-      "lastCheckedAt": "2026-12-04T01:18:30.733Z"
+      "lastCheckedAt": "2026-12-05T07:53:40.045Z"
     }
   ],
   "events": [
@@ -76,6 +76,45 @@
       ],
       "listingId": "flip-aquatics:11055981700",
       "storeSlug": "flip-aquatics"
+    },
+    {
+      "observedAt": "2026-12-05T07:53:35.615Z",
+      "price": 37.5,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "31053921976405",
+          "label": "5 Shrimp",
+          "price": 37.5,
+          "available": true
+        },
+        {
+          "id": "31053922009173",
+          "label": "10 Shrimp",
+          "price": 67.95,
+          "available": true
+        },
+        {
+          "id": "51662856126754",
+          "label": "20 Shrimp",
+          "price": 127.95,
+          "available": true
+        },
+        {
+          "id": "51662856159522",
+          "label": "40 Shrimp",
+          "price": 239.95,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-04T01:18:24.354Z",
+      "listingId": "shrimpy-business:2591802294357",
+      "storeSlug": "shrimpy-business"
     }
   ]
 }
