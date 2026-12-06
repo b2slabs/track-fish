@@ -8,21 +8,21 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Nesaea Crassicaulis",
-      "lastCheckedAt": "2026-12-05T07:54:20.765Z"
+      "lastCheckedAt": "2026-12-06T07:42:15.322Z"
     },
     {
       "listingId": "glass-aqua:3991112253526",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Nesaea Crassicaulis",
-      "lastCheckedAt": "2026-12-05T07:54:36.516Z"
+      "lastCheckedAt": "2026-12-06T07:42:38.352Z"
     },
     {
       "listingId": "aqua-imports:60108",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Nesaea crassicaulis",
-      "lastCheckedAt": "2026-12-05T07:55:12.848Z"
+      "lastCheckedAt": "2026-12-06T07:43:30.664Z"
     }
   ],
   "events": [
@@ -85,6 +85,50 @@
       ],
       "listingId": "aqua-imports:60108",
       "storeSlug": "aqua-imports"
+    },
+    {
+      "observedAt": "2026-12-06T07:42:15.322Z",
+      "price": 7.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "23978152722513",
+          "label": "Title",
+          "price": 7.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-05T07:54:20.765Z",
+      "listingId": "buce-plant:3216740352081",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-06T07:42:38.352Z",
+      "price": 7.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "29666903752790",
+          "label": "Title",
+          "price": 7.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-05T07:54:36.516Z",
+      "listingId": "glass-aqua:3991112253526",
+      "storeSlug": "glass-aqua"
     }
   ]
 }

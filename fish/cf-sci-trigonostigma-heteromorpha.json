@@ -8,70 +8,70 @@
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Harlequin Rasbora (Trigonostigma heteromorpha), Tank-Bred",
-      "lastCheckedAt": "2026-12-05T07:52:54.174Z"
+      "lastCheckedAt": "2026-12-06T07:40:12.574Z"
     },
     {
       "listingId": "monster-aquarium:6975143674065",
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Harlequin Rasbora (Trigonostigma heteromorpha)",
-      "lastCheckedAt": "2026-12-05T07:53:12.627Z"
+      "lastCheckedAt": "2026-12-06T07:40:38.773Z"
     },
     {
       "listingId": "aquahuna:1724403810347",
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "Harlequin Rasbora (Size M)",
-      "lastCheckedAt": "2026-12-05T07:53:21.737Z"
+      "lastCheckedAt": "2026-12-06T07:40:51.446Z"
     },
     {
       "listingId": "ck-fish-world:8149536374999",
       "storeSlug": "ck-fish-world",
       "storeName": "CK Fish World",
       "commonName": "Harlequin Rasbora",
-      "lastCheckedAt": "2026-12-05T07:53:29.420Z"
+      "lastCheckedAt": "2026-12-06T07:41:02.316Z"
     },
     {
       "listingId": "shrimpy-business:6703159148629",
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Harlequin Rasbora",
-      "lastCheckedAt": "2026-12-05T07:53:35.615Z"
+      "lastCheckedAt": "2026-12-06T07:41:11.027Z"
     },
     {
       "listingId": "imperial-tropicals:8397998752051",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Harlequin Rasbora",
-      "lastCheckedAt": "2026-12-05T07:54:07.096Z"
+      "lastCheckedAt": "2026-12-06T07:41:56.121Z"
     },
     {
       "listingId": "nu-aqua-shop:10006357410108",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Harlequin Rasbora",
-      "lastCheckedAt": "2026-12-05T07:54:51.196Z"
+      "lastCheckedAt": "2026-12-06T07:42:59.474Z"
     },
     {
       "listingId": "aquarium-fish:6082647750+9211139162411",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Harlequin Rasbora",
-      "lastCheckedAt": "2026-12-05T07:53:49.557Z"
+      "lastCheckedAt": "2026-12-06T07:41:30.657Z"
     },
     {
       "listingId": "dans-fish:10127098052906",
       "storeSlug": "dans-fish",
       "storeName": "Dan's Fish",
       "commonName": "Harlequin Rasbora",
-      "lastCheckedAt": "2026-12-05T07:55:00.566Z"
+      "lastCheckedAt": "2026-12-06T07:43:12.927Z"
     },
     {
       "listingId": "aqua-imports:43971",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Harlequin Rasbora (Trigonostigma heteromorpha)",
-      "lastCheckedAt": "2026-12-05T07:55:12.848Z"
+      "lastCheckedAt": "2026-12-06T07:43:30.664Z"
     }
   ],
   "events": [
@@ -1731,6 +1731,55 @@
       "confirmedSameUntil": "2026-12-04T01:18:44.331Z",
       "listingId": "aquarium-fish:6082647750+9211139162411",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-06T07:41:56.121Z",
+      "price": 9.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "45611782439219",
+          "label": "(3 Pack) 0.75-1\" Unsexed",
+          "price": 9.99,
+          "available": true
+        },
+        {
+          "id": "45611782471987",
+          "label": "(10 Pack) 0.75-1\" Unsexed",
+          "price": 29.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-05T07:54:07.096Z",
+      "listingId": "imperial-tropicals:8397998752051",
+      "storeSlug": "imperial-tropicals"
+    },
+    {
+      "observedAt": "2026-12-06T07:43:30.664Z",
+      "price": 3.49,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "43971",
+          "label": "Default",
+          "price": 3.49,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-05T07:55:12.848Z",
+      "listingId": "aqua-imports:43971",
+      "storeSlug": "aqua-imports"
     }
   ]
 }
