@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:sci:danio-dangila",
-  "commonName": "Moustached Danio (Danio dangila)",
+  "commonName": "Moustache Danio (Danio dangila)",
   "scientificName": "Danio dangila",
   "listings": [
     {
@@ -8,14 +8,14 @@
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Moustached Danio (Danio dangila)",
-      "lastCheckedAt": "2026-12-07T08:19:29.038Z"
+      "lastCheckedAt": "2026-12-07T11:55:37.612Z"
     },
     {
       "listingId": "aqua-imports:144112",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Moustache Danio (Danio dangila)",
-      "lastCheckedAt": "2026-12-06T07:43:30.664Z"
+      "lastCheckedAt": "2026-12-07T11:58:54.182Z"
     }
   ],
   "events": [
@@ -143,6 +143,28 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "aqua-imports:144112",
+      "storeSlug": "aqua-imports"
+    },
+    {
+      "observedAt": "2026-12-07T11:58:54.182Z",
+      "price": 14.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "144112",
+          "label": "Default",
+          "price": 14.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-06T07:43:30.664Z",
       "listingId": "aqua-imports:144112",
       "storeSlug": "aqua-imports"
     }

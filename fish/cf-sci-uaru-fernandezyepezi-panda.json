@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:sci:uaru-fernandezyepezi:panda",
-  "commonName": "Panda Uaru",
+  "commonName": "Panda Uaru (Uaru fernandezyepezi)",
   "scientificName": "Uaru fernandezyepezi",
   "listings": [
     {
@@ -8,28 +8,28 @@
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Panda Uaru (Uaru fernandezyepezi)",
-      "lastCheckedAt": "2026-12-07T08:19:52.552Z"
+      "lastCheckedAt": "2026-12-07T11:56:03.164Z"
     },
     {
       "listingId": "imperial-tropicals:8895541575987",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Panda Uaru (Uaru fernandezyepezi)",
-      "lastCheckedAt": "2026-12-07T08:21:01.705Z"
+      "lastCheckedAt": "2026-12-07T11:57:20.729Z"
     },
     {
       "listingId": "global-exoticquatics:8442975879360",
       "storeSlug": "global-exoticquatics",
       "storeName": "Global Exoticquatics",
       "commonName": "Panda Uaru",
-      "lastCheckedAt": "2026-12-07T08:21:51.868Z"
+      "lastCheckedAt": "2026-12-07T11:58:16.458Z"
     },
     {
       "listingId": "aqua-imports:38351",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Panda Uaru (Uaru fernandezyepezi)",
-      "lastCheckedAt": "2026-12-06T07:43:30.664Z"
+      "lastCheckedAt": "2026-12-07T11:58:54.182Z"
     }
   ],
   "events": [
@@ -234,6 +234,28 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "aqua-imports:38351",
+      "storeSlug": "aqua-imports"
+    },
+    {
+      "observedAt": "2026-12-07T11:58:54.182Z",
+      "price": 49.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "38351",
+          "label": "Default",
+          "price": 49.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-06T07:43:30.664Z",
       "listingId": "aqua-imports:38351",
       "storeSlug": "aqua-imports"
     }

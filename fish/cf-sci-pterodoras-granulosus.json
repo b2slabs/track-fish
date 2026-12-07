@@ -8,14 +8,14 @@
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Granulated Catfish (Pterodoras granulosus)",
-      "lastCheckedAt": "2026-12-07T08:19:52.552Z"
+      "lastCheckedAt": "2026-12-07T11:56:03.164Z"
     },
     {
       "listingId": "aqua-imports:38822",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Granulated Catfish (Pterodoras granulosus)",
-      "lastCheckedAt": "2026-12-06T07:43:30.664Z"
+      "lastCheckedAt": "2026-12-07T11:58:54.182Z"
     }
   ],
   "events": [
@@ -157,6 +157,28 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "aqua-imports:38822",
+      "storeSlug": "aqua-imports"
+    },
+    {
+      "observedAt": "2026-12-07T11:58:54.182Z",
+      "price": 29.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "38822",
+          "label": "Default",
+          "price": 29.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-06T07:43:30.664Z",
       "listingId": "aqua-imports:38822",
       "storeSlug": "aqua-imports"
     }

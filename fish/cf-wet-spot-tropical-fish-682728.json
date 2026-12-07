@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:wet-spot-tropical-fish:682728",
-  "commonName": "Corydoras tukano",
+  "commonName": "Tukano Cory (Hoplisoma tukano)",
   "scientificName": "Hoplisoma tukano",
   "listings": [
     {
@@ -8,14 +8,14 @@
       "storeSlug": "wet-spot-tropical-fish",
       "storeName": "The Wet Spot Tropical Fish",
       "commonName": "Corydoras tukano",
-      "lastCheckedAt": "2026-12-07T08:22:17.393Z"
+      "lastCheckedAt": "2026-12-07T11:58:45.837Z"
     },
     {
       "listingId": "aqua-imports:82385",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Tukano Cory (Hoplisoma tukano)",
-      "lastCheckedAt": "2026-12-06T07:43:30.664Z"
+      "lastCheckedAt": "2026-12-07T11:58:54.182Z"
     }
   ],
   "events": [
@@ -56,6 +56,28 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "aqua-imports:82385",
+      "storeSlug": "aqua-imports"
+    },
+    {
+      "observedAt": "2026-12-07T11:58:54.182Z",
+      "price": 34.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "82385",
+          "label": "Default",
+          "price": 34.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-06T07:43:30.664Z",
       "listingId": "aqua-imports:82385",
       "storeSlug": "aqua-imports"
     }

@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:sci:trachelyichthys-exilis",
-  "commonName": "Pygmy Driftwood Cat",
+  "commonName": "Pygmy Driftwood Catfish (Trachelyichthys exilis)",
   "scientificName": "Trachelyichthys exilis",
   "listings": [
     {
@@ -8,14 +8,14 @@
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Pygmy Driftwood Cat",
-      "lastCheckedAt": "2026-12-07T08:21:01.705Z"
+      "lastCheckedAt": "2026-12-07T11:57:20.729Z"
     },
     {
       "listingId": "aqua-imports:55423",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Pygmy Driftwood Catfish (Trachelyichthys exilis)",
-      "lastCheckedAt": "2026-12-06T07:43:30.664Z"
+      "lastCheckedAt": "2026-12-07T11:58:54.182Z"
     }
   ],
   "events": [
@@ -56,6 +56,28 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "aqua-imports:55423",
+      "storeSlug": "aqua-imports"
+    },
+    {
+      "observedAt": "2026-12-07T11:58:54.182Z",
+      "price": 14.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "55423",
+          "label": "Default",
+          "price": 14.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-06T07:43:30.664Z",
       "listingId": "aqua-imports:55423",
       "storeSlug": "aqua-imports"
     }

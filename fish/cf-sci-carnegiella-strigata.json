@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:sci:carnegiella-strigata",
-  "commonName": "Marbled HatchetFish (carnegiella strigata)",
+  "commonName": "Marbled Hatchet (Carnegiella strigata)",
   "scientificName": "Carnegiella strigata",
   "listings": [
     {
@@ -8,21 +8,21 @@
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Marbled Hatchet fish (Carnegiella strigata)",
-      "lastCheckedAt": "2026-12-07T08:19:52.552Z"
+      "lastCheckedAt": "2026-12-07T11:56:03.164Z"
     },
     {
       "listingId": "nationwide-aquatics-usa:8818949324953",
       "storeSlug": "nationwide-aquatics-usa",
       "storeName": "Nationwide Aquatics USA",
       "commonName": "Marbled HatchetFish (carnegiella strigata)",
-      "lastCheckedAt": "2026-12-07T08:20:18.505Z"
+      "lastCheckedAt": "2026-12-07T11:56:32.477Z"
     },
     {
       "listingId": "aqua-imports:43486",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Marbled Hatchet (Carnegiella strigata)",
-      "lastCheckedAt": "2026-12-06T07:43:30.664Z"
+      "lastCheckedAt": "2026-12-07T11:58:54.182Z"
     }
   ],
   "events": [
@@ -83,6 +83,28 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "aqua-imports:43486",
+      "storeSlug": "aqua-imports"
+    },
+    {
+      "observedAt": "2026-12-07T11:58:54.182Z",
+      "price": 5.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "43486",
+          "label": "Default",
+          "price": 5.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-06T07:43:30.664Z",
       "listingId": "aqua-imports:43486",
       "storeSlug": "aqua-imports"
     }
