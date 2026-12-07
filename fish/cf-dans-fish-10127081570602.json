@@ -8,7 +8,7 @@
       "storeSlug": "dans-fish",
       "storeName": "Dan's Fish",
       "commonName": "Melanotaenia sp. \"Kali Tawa\"",
-      "lastCheckedAt": "2026-12-06T07:43:12.927Z"
+      "lastCheckedAt": "2026-12-07T08:22:09.506Z"
     }
   ],
   "events": [
@@ -129,6 +129,39 @@
         "available",
         "variants"
       ],
+      "listingId": "dans-fish:10127081570602",
+      "storeSlug": "dans-fish"
+    },
+    {
+      "observedAt": "2026-12-07T08:22:09.506Z",
+      "price": 19.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "51533824098602",
+          "label": "Unsexed",
+          "price": 24.99,
+          "available": false
+        },
+        {
+          "id": "53753279447338",
+          "label": "Male",
+          "price": 29.99,
+          "available": false
+        },
+        {
+          "id": "53753290162474",
+          "label": "Female",
+          "price": 19.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-06T07:43:12.927Z",
       "listingId": "dans-fish:10127081570602",
       "storeSlug": "dans-fish"
     }

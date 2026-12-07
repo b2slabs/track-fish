@@ -8,14 +8,14 @@
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Bucephalandra Brownie Phoenix",
-      "lastCheckedAt": "2026-12-06T07:42:38.352Z"
+      "lastCheckedAt": "2026-12-07T08:21:39.134Z"
     },
     {
       "listingId": "buce-plant:1346606235729",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Bucephalandra Brownie Phoenix (Farmed)",
-      "lastCheckedAt": "2026-12-06T07:42:15.322Z"
+      "lastCheckedAt": "2026-12-07T08:21:18.786Z"
     }
   ],
   "events": [
@@ -339,6 +339,33 @@
       ],
       "listingId": "glass-aqua:6801838768214",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-07T08:21:18.786Z",
+      "price": 11.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "12332487147601",
+          "label": "Pot",
+          "price": 11.99,
+          "available": true
+        },
+        {
+          "id": "12425793732689",
+          "label": "3 Pack",
+          "price": 29.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-06T07:42:15.322Z",
+      "listingId": "buce-plant:1346606235729",
+      "storeSlug": "buce-plant"
     }
   ]
 }

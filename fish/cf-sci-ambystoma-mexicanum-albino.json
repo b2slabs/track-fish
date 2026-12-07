@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:sci:ambystoma-mexicanum:albino",
-  "commonName": "Albino Axolotl (Ambystoma mexicanum)",
+  "commonName": "GFP Albino Axolotl",
   "scientificName": "Ambystoma mexicanum",
   "listings": [
     {
@@ -8,14 +8,14 @@
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Albino Axolotl (Ambystoma mexicanum)",
-      "lastCheckedAt": "2026-12-06T07:40:38.773Z"
+      "lastCheckedAt": "2026-12-07T08:19:52.552Z"
     },
     {
       "listingId": "shrimpy-business:10508672991522",
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "GFP Albino Axolotl",
-      "lastCheckedAt": "2026-12-06T07:41:11.027Z"
+      "lastCheckedAt": "2026-12-07T08:20:21.231Z"
     },
     {
       "listingId": "aqua-imports:120560",
@@ -325,6 +325,46 @@
         "variants"
       ],
       "confirmedSameUntil": "2026-11-29T17:30:03.673Z",
+      "listingId": "shrimpy-business:10508672991522",
+      "storeSlug": "shrimpy-business"
+    },
+    {
+      "observedAt": "2026-12-07T08:20:21.231Z",
+      "price": 69.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "52548796809506",
+          "label": "Juvenile (3–5 in.)",
+          "price": 69.99,
+          "available": true
+        },
+        {
+          "id": "52548796842274",
+          "label": "Sub-Adult (5–8 in.)",
+          "price": 94.99,
+          "available": false
+        },
+        {
+          "id": "52548796875042",
+          "label": "Adult Male (8+ in.)",
+          "price": 119.99,
+          "available": false
+        },
+        {
+          "id": "52548796907810",
+          "label": "Adult Female (8+ in.)",
+          "price": 119.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-06T07:41:11.027Z",
       "listingId": "shrimpy-business:10508672991522",
       "storeSlug": "shrimpy-business"
     }

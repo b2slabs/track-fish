@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:sci:corydoras-aeneus:bronze",
-  "commonName": "Bronze Cory (Osteogaster aeneus)",
+  "commonName": "Bronze Cory",
   "scientificName": "Corydoras aeneus",
   "listings": [
     {
@@ -8,21 +8,21 @@
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Bronze Corydoras (Tank-Bred)",
-      "lastCheckedAt": "2026-12-06T07:41:11.027Z"
+      "lastCheckedAt": "2026-12-07T08:20:21.231Z"
     },
     {
       "listingId": "aquarium-fish:10130818007339+4564530495569",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Bronze Cory",
-      "lastCheckedAt": "2026-12-06T07:41:30.657Z"
+      "lastCheckedAt": "2026-12-07T08:20:38.990Z"
     },
     {
       "listingId": "dans-fish:10127076426026",
       "storeSlug": "dans-fish",
       "storeName": "Dan's Fish",
       "commonName": "Bronze Cory",
-      "lastCheckedAt": "2026-12-06T07:43:12.927Z"
+      "lastCheckedAt": "2026-12-07T08:22:09.506Z"
     },
     {
       "listingId": "aqua-imports:52337",
@@ -2152,6 +2152,45 @@
       "confirmedSameUntil": "2026-12-04T01:18:44.331Z",
       "listingId": "aquarium-fish:10130818007339+4564530495569",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-07T08:20:21.231Z",
+      "price": 10.5,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "49231959589154",
+          "label": "2 Fish",
+          "price": 10.5,
+          "available": true
+        },
+        {
+          "id": "49231959621922",
+          "label": "4 Fish",
+          "price": 18.95,
+          "available": false
+        },
+        {
+          "id": "51662840430882",
+          "label": "8 Fish",
+          "price": 35.95,
+          "available": false
+        },
+        {
+          "id": "51662840463650",
+          "label": "16 Fish",
+          "price": 66.95,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-06T07:41:11.027Z",
+      "listingId": "shrimpy-business:9512733409570",
+      "storeSlug": "shrimpy-business"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:sci:vallisneria-asiatica",
-  "commonName": "Vallisneria Contortion (Vallisneria asiatica)",
+  "commonName": "Vallisneria Corkscrew",
   "scientificName": "Vallisneria asiatica",
   "listings": [
     {
@@ -8,28 +8,28 @@
       "storeSlug": "daku-aquatics",
       "storeName": "Daku Aquatics",
       "commonName": "Corkscrew Vallisneria",
-      "lastCheckedAt": "2026-12-06T07:42:12.994Z"
+      "lastCheckedAt": "2026-12-07T08:21:16.884Z"
     },
     {
       "listingId": "buce-plant:9541099917",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Vallisneria Contortionist (Corkscrew Vallisneria)",
-      "lastCheckedAt": "2026-12-06T07:42:15.322Z"
+      "lastCheckedAt": "2026-12-07T08:21:18.786Z"
     },
     {
       "listingId": "glass-aqua:7481385975894",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Vallisneria Contortionist",
-      "lastCheckedAt": "2026-12-06T07:42:38.352Z"
+      "lastCheckedAt": "2026-12-07T08:21:39.134Z"
     },
     {
       "listingId": "nu-aqua-shop:10006320808252+10481411555644",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Vallisneria Corkscrew",
-      "lastCheckedAt": "2026-12-06T07:42:59.474Z"
+      "lastCheckedAt": "2026-12-07T08:21:57.498Z"
     },
     {
       "listingId": "aqua-imports:59932",
@@ -43,7 +43,7 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Corkscrew vallisneria",
-      "lastCheckedAt": "2026-12-06T07:41:30.657Z"
+      "lastCheckedAt": "2026-12-07T08:20:38.990Z"
     }
   ],
   "events": [
@@ -1192,6 +1192,56 @@
       "confirmedSameUntil": "2026-12-04T01:20:41.913Z",
       "listingId": "aqua-imports:59932",
       "storeSlug": "aqua-imports"
+    },
+    {
+      "observedAt": "2026-12-07T08:21:18.786Z",
+      "price": 6.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "35342410381",
+          "label": "Lead Bundle",
+          "price": 6.99,
+          "available": false
+        },
+        {
+          "id": "12396898025553",
+          "label": "3 Bunches + 1 Free",
+          "price": 20.97,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-06T07:42:15.322Z",
+      "listingId": "buce-plant:9541099917",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-07T08:21:39.134Z",
+      "price": 6.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "42019620683862",
+          "label": "Title",
+          "price": 6.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-06T07:42:38.352Z",
+      "listingId": "glass-aqua:7481385975894",
+      "storeSlug": "glass-aqua"
     }
   ]
 }

@@ -8,14 +8,14 @@
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Bacopa Monnieri Platinum",
-      "lastCheckedAt": "2026-12-06T07:42:38.352Z"
+      "lastCheckedAt": "2026-12-07T08:21:39.134Z"
     },
     {
       "listingId": "buce-plant:8202367664328+8238821212360",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Bacopa Monnieri Platinum",
-      "lastCheckedAt": "2026-12-06T07:42:15.322Z"
+      "lastCheckedAt": "2026-12-07T08:21:18.786Z"
     }
   ],
   "events": [
@@ -254,6 +254,64 @@
         "variants"
       ],
       "confirmedSameUntil": "2026-12-02T03:48:15.433Z",
+      "listingId": "glass-aqua:7544386846806",
+      "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-07T08:21:18.786Z",
+      "price": 10.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "44760073437384",
+          "label": "Bacopa Monnieri Platinum",
+          "price": 10.99,
+          "available": false
+        },
+        {
+          "id": "44605508944072",
+          "label": "Bacopa Monnieri Platinum UNS Tissue Culture",
+          "price": 12.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-06T07:42:15.322Z",
+      "listingId": "buce-plant:8202367664328+8238821212360",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-07T08:21:39.134Z",
+      "price": 10.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "42267366522966",
+          "label": "Potted",
+          "price": 10.99,
+          "available": false
+        },
+        {
+          "id": "42267366555734",
+          "label": "UNS Tissue Culture",
+          "price": 13.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-06T07:42:38.352Z",
       "listingId": "glass-aqua:7544386846806",
       "storeSlug": "glass-aqua"
     }
