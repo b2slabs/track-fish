@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Echinodorus Red Diamond UNS Tissue Culture",
-      "lastCheckedAt": "2026-12-07T11:57:39.979Z"
+      "lastCheckedAt": "2026-12-08T11:01:44.611Z"
     },
     {
       "listingId": "glass-aqua:6682936344662",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Echinodorus Red Diamond Tissue Culture",
-      "lastCheckedAt": "2026-12-07T11:58:02.352Z"
+      "lastCheckedAt": "2026-12-08T11:02:06.949Z"
     }
   ],
   "events": [
@@ -117,6 +117,57 @@
         "variants"
       ],
       "confirmedSameUntil": "2026-12-04T01:19:51.469Z",
+      "listingId": "glass-aqua:6682936344662",
+      "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-08T11:01:44.611Z",
+      "price": 13.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "41329324359880",
+          "label": "Title",
+          "price": 13.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-07T11:57:39.979Z",
+      "listingId": "buce-plant:7175442235592",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-08T11:02:06.949Z",
+      "price": 10.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "39733970731094",
+          "label": "Tissue Culture",
+          "price": 13.99,
+          "available": false
+        },
+        {
+          "id": "39733970763862",
+          "label": "Potted",
+          "price": 10.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-07T11:58:02.352Z",
       "listingId": "glass-aqua:6682936344662",
       "storeSlug": "glass-aqua"
     }

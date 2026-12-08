@@ -8,14 +8,14 @@
       "storeSlug": "dans-fish",
       "storeName": "Dan's Fish",
       "commonName": "Black Stripe Dwarf Cichlid",
-      "lastCheckedAt": "2026-12-07T11:58:36.764Z"
+      "lastCheckedAt": "2026-12-08T11:02:41.027Z"
     },
     {
       "listingId": "aqua-imports:133144",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Black Stripe Dwarf Cichlid (Taeniacara candidi)",
-      "lastCheckedAt": "2026-12-07T11:58:54.182Z"
+      "lastCheckedAt": "2026-12-08T11:02:58.165Z"
     }
   ],
   "events": [
@@ -70,6 +70,40 @@
       ],
       "listingId": "aqua-imports:133144",
       "storeSlug": "aqua-imports"
+    },
+    {
+      "observedAt": "2026-12-08T11:02:41.027Z",
+      "price": 19.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "51533876953386",
+          "label": "Unsexed",
+          "price": 99.99,
+          "available": false
+        },
+        {
+          "id": "51533876986154",
+          "label": "Male",
+          "price": 49.99,
+          "available": false
+        },
+        {
+          "id": "51533877018922",
+          "label": "Female",
+          "price": 19.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-07T11:58:36.764Z",
+      "listingId": "dans-fish:10127098937642",
+      "storeSlug": "dans-fish"
     }
   ]
 }

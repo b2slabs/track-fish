@@ -8,42 +8,42 @@
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Yo-Yo Loach (Botia almorhae)",
-      "lastCheckedAt": "2026-12-07T11:55:37.612Z"
+      "lastCheckedAt": "2026-12-08T10:59:42.663Z"
     },
     {
       "listingId": "ck-fish-world:8150015541463",
       "storeSlug": "ck-fish-world",
       "storeName": "CK Fish World",
       "commonName": "Yo-Yo Loach",
-      "lastCheckedAt": "2026-12-07T11:56:27.024Z"
+      "lastCheckedAt": "2026-12-08T11:00:31.917Z"
     },
     {
       "listingId": "imperial-tropicals:8398105116979",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Yo Yo Loach",
-      "lastCheckedAt": "2026-12-07T11:57:20.729Z"
+      "lastCheckedAt": "2026-12-08T11:01:25.255Z"
     },
     {
       "listingId": "nu-aqua-shop:10006321103164",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Yoyo Loach",
-      "lastCheckedAt": "2026-12-07T11:58:23.256Z"
+      "lastCheckedAt": "2026-12-08T11:02:27.733Z"
     },
     {
       "listingId": "monster-aquarium:7192214503633",
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "YoYo Loach (Botia almorhae)",
-      "lastCheckedAt": "2026-12-07T11:56:03.164Z"
+      "lastCheckedAt": "2026-12-08T11:00:08.074Z"
     },
     {
       "listingId": "aquahuna:4163259105323",
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "Yoyo Loach (1 to 1.75\")",
-      "lastCheckedAt": "2026-12-07T11:56:16.192Z"
+      "lastCheckedAt": "2026-12-08T11:00:20.902Z"
     },
     {
       "listingId": "nationwide-aquatics-usa:8590424768665",
@@ -57,35 +57,35 @@
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Yoyo Loach",
-      "lastCheckedAt": "2026-12-07T11:56:35.675Z"
+      "lastCheckedAt": "2026-12-08T11:00:40.397Z"
     },
     {
       "listingId": "global-exoticquatics:8309339128000",
       "storeSlug": "global-exoticquatics",
       "storeName": "Global Exoticquatics",
       "commonName": "YoYo Loach",
-      "lastCheckedAt": "2026-12-07T11:58:16.458Z"
+      "lastCheckedAt": "2026-12-08T11:02:21.309Z"
     },
     {
       "listingId": "aquarium-fish:6203114374+9179066433835",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Yo Yo Loach",
-      "lastCheckedAt": "2026-12-07T11:56:55.397Z"
+      "lastCheckedAt": "2026-12-08T11:01:00.153Z"
     },
     {
       "listingId": "dans-fish:10127100805418",
       "storeSlug": "dans-fish",
       "storeName": "Dan's Fish",
       "commonName": "YoYo Loach",
-      "lastCheckedAt": "2026-12-07T11:58:36.764Z"
+      "lastCheckedAt": "2026-12-08T11:02:41.027Z"
     },
     {
       "listingId": "aqua-imports:40242",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Yo Yo Loach (Botia almorhae/lohachata)",
-      "lastCheckedAt": "2026-12-07T11:58:54.182Z"
+      "lastCheckedAt": "2026-12-08T11:02:58.165Z"
     }
   ],
   "events": [
@@ -1343,6 +1343,68 @@
       "confirmedSameUntil": "2026-12-06T07:41:56.121Z",
       "listingId": "imperial-tropicals:8398105116979",
       "storeSlug": "imperial-tropicals"
+    },
+    {
+      "observedAt": "2026-12-08T10:59:42.663Z",
+      "price": 16.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "29792137707606",
+          "label": "Group of 3",
+          "price": 16.99,
+          "available": true
+        },
+        {
+          "id": "29792137740374",
+          "label": "Group of 6",
+          "price": 32.99,
+          "available": true
+        },
+        {
+          "id": "29792137773142",
+          "label": "Group of 9",
+          "price": 48.99,
+          "available": true
+        },
+        {
+          "id": "29792137805910",
+          "label": "Group of 12",
+          "price": 61.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-07T11:55:37.612Z",
+      "listingId": "aquatic-arts:4019158548566",
+      "storeSlug": "aquatic-arts"
+    },
+    {
+      "observedAt": "2026-12-08T11:02:58.165Z",
+      "price": 4.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "40242",
+          "label": "Default",
+          "price": 4.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-07T11:58:54.182Z",
+      "listingId": "aqua-imports:40242",
+      "storeSlug": "aqua-imports"
     }
   ]
 }

@@ -8,21 +8,21 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Cryptocoryne Walkeri",
-      "lastCheckedAt": "2026-12-07T11:57:39.979Z"
+      "lastCheckedAt": "2026-12-08T11:01:44.611Z"
     },
     {
       "listingId": "glass-aqua:11277468615",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Cryptocoryne Walkeri",
-      "lastCheckedAt": "2026-12-07T11:58:02.352Z"
+      "lastCheckedAt": "2026-12-08T11:02:06.949Z"
     },
     {
       "listingId": "aqua-imports:59961",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Cryptocoryne walkeri",
-      "lastCheckedAt": "2026-12-07T11:58:54.182Z"
+      "lastCheckedAt": "2026-12-08T11:02:58.165Z"
     }
   ],
   "events": [
@@ -103,6 +103,35 @@
       ],
       "listingId": "aqua-imports:59961",
       "storeSlug": "aqua-imports"
+    },
+    {
+      "observedAt": "2026-12-08T11:02:06.949Z",
+      "price": 6.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "52738854919",
+          "label": "UNS Tissue Culture",
+          "price": 9.99,
+          "available": false
+        },
+        {
+          "id": "12711382777942",
+          "label": "Potted",
+          "price": 6.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-07T11:58:02.352Z",
+      "listingId": "glass-aqua:11277468615",
+      "storeSlug": "glass-aqua"
     }
   ]
 }

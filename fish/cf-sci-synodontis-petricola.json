@@ -8,21 +8,28 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Dwarf Petricola Catfish",
-      "lastCheckedAt": "2026-12-07T11:56:55.397Z"
+      "lastCheckedAt": "2026-12-08T11:01:00.153Z"
     },
     {
       "listingId": "flip-aquatics:7741804839014",
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Cuckoo Catfish | Synodontis Petricola",
-      "lastCheckedAt": "2026-12-07T11:56:41.960Z"
+      "lastCheckedAt": "2026-12-08T11:00:46.701Z"
     },
     {
-      "listingId": "aqua-imports:60385",
+      "listingId": "nationwide-aquatics-usa:15576192843929",
+      "storeSlug": "nationwide-aquatics-usa",
+      "storeName": "Nationwide Aquatics USA",
+      "commonName": "Dwarf Synodontis Catfish (Synodontis petricola). 2 pack",
+      "lastCheckedAt": "2026-12-08T11:00:37.217Z"
+    },
+    {
+      "listingId": "aqua-imports:112350+60385",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Dwarf Synodontis Catfish (Synodontis petricola)",
-      "lastCheckedAt": "2026-12-07T11:58:54.182Z"
+      "lastCheckedAt": "2026-12-08T11:02:58.165Z"
     }
   ],
   "events": [
@@ -404,6 +411,26 @@
     },
     {
       "observedAt": "2026-11-22T16:00:03.419Z",
+      "price": 13.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "112350",
+          "label": "Default",
+          "price": 13.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "first-observed"
+      ],
+      "listingId": "aqua-imports:112350+60385",
+      "storeSlug": "aqua-imports"
+    },
+    {
+      "observedAt": "2026-11-22T16:00:03.419Z",
       "price": 14.99,
       "currency": "USD",
       "available": true,
@@ -419,7 +446,7 @@
       "changedFields": [
         "first-observed"
       ],
-      "listingId": "aqua-imports:60385",
+      "listingId": "aqua-imports:112350+60385",
       "storeSlug": "aqua-imports"
     },
     {
@@ -465,6 +492,54 @@
       "confirmedSameUntil": "2026-11-30T22:01:20.549Z",
       "listingId": "aquarium-fish:6120855878",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-08T11:00:37.217Z",
+      "price": 40,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "68326595920025",
+          "label": "Title",
+          "price": 40,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "first-observed"
+      ],
+      "listingId": "nationwide-aquatics-usa:15576192843929",
+      "storeSlug": "nationwide-aquatics-usa"
+    },
+    {
+      "observedAt": "2026-12-08T11:02:58.165Z",
+      "price": 14.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "112350",
+          "label": "Default",
+          "price": 13.99,
+          "available": false
+        },
+        {
+          "id": "60385",
+          "label": "Default",
+          "price": 14.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "listingId": "aqua-imports:112350+60385",
+      "storeSlug": "aqua-imports"
     }
   ]
 }

@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Echinodorus Aflame",
-      "lastCheckedAt": "2026-12-07T11:57:39.979Z"
+      "lastCheckedAt": "2026-12-08T11:01:44.611Z"
     },
     {
       "listingId": "glass-aqua:214145368096",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Echinodorus Aflame",
-      "lastCheckedAt": "2026-12-07T11:58:02.352Z"
+      "lastCheckedAt": "2026-12-08T11:02:06.949Z"
     }
   ],
   "events": [
@@ -287,6 +287,56 @@
         "variants"
       ],
       "confirmedSameUntil": "2026-12-02T03:48:15.433Z",
+      "listingId": "glass-aqua:214145368096",
+      "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-08T11:01:44.611Z",
+      "price": 12.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "12415429836881",
+          "label": "Title",
+          "price": 12.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-07T11:57:39.979Z",
+      "listingId": "buce-plant:1354421108817",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-08T11:02:06.949Z",
+      "price": 12.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "2516139114528",
+          "label": "Tissue Culture",
+          "price": 12.99,
+          "available": true
+        },
+        {
+          "id": "12711312523350",
+          "label": "Potted",
+          "price": 9.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-07T11:58:02.352Z",
       "listingId": "glass-aqua:214145368096",
       "storeSlug": "glass-aqua"
     }
