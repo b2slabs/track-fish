@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:sci:poecilia-reticulata:koi",
-  "commonName": "Koi Snakeskin Guppy (Poecilia reticulata), Tank-Bred!",
+  "commonName": "Super Koi Guppy (Poecilia reticulata)",
   "scientificName": "Poecilia reticulata",
   "listings": [
     {
@@ -8,14 +8,14 @@
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Koi Snakeskin Guppy (Poecilia reticulata), Tank-Bred!",
-      "lastCheckedAt": "2026-12-09T11:30:15.973Z"
+      "lastCheckedAt": "2026-12-09T15:15:00.622Z"
     },
     {
       "listingId": "aqua-imports:63435",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Super Koi Guppy (Poecilia reticulata)",
-      "lastCheckedAt": "2026-12-08T11:02:58.165Z"
+      "lastCheckedAt": "2026-12-09T15:17:19.675Z"
     }
   ],
   "events": [
@@ -110,6 +110,28 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "aqua-imports:63435",
+      "storeSlug": "aqua-imports"
+    },
+    {
+      "observedAt": "2026-12-09T15:17:19.675Z",
+      "price": 6.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "63435",
+          "label": "Default",
+          "price": 6.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-08T11:02:58.165Z",
       "listingId": "aqua-imports:63435",
       "storeSlug": "aqua-imports"
     }
