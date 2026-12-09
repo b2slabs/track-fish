@@ -8,21 +8,21 @@
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Amazon Sword | Echinodorus amazonicus",
-      "lastCheckedAt": "2026-12-08T11:00:46.701Z"
+      "lastCheckedAt": "2026-12-09T11:31:22.039Z"
     },
     {
       "listingId": "aquatic-arts:4738926918",
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Amazon Sword Plant",
-      "lastCheckedAt": "2026-12-08T10:59:42.663Z"
+      "lastCheckedAt": "2026-12-09T11:30:15.973Z"
     },
     {
       "listingId": "aquarium-fish:6260565190",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Amazon Sword Plant",
-      "lastCheckedAt": "2026-12-08T11:01:00.153Z"
+      "lastCheckedAt": "2026-12-09T11:31:35.726Z"
     }
   ],
   "events": [
@@ -357,6 +357,46 @@
       "confirmedSameUntil": "2026-12-04T01:18:44.331Z",
       "listingId": "aquarium-fish:6260565190",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-09T11:30:15.973Z",
+      "price": 8.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "15500303686",
+          "label": "1 Bareroot Plant",
+          "price": 6.99,
+          "available": false
+        },
+        {
+          "id": "52122557645167",
+          "label": "2 Bareroot Plants",
+          "price": 14.99,
+          "available": true
+        },
+        {
+          "id": "52118697509231",
+          "label": "3 Bareroot Plants",
+          "price": 18.99,
+          "available": true
+        },
+        {
+          "id": "48639096750359",
+          "label": "1 Potted Plant",
+          "price": 8.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-08T10:59:42.663Z",
+      "listingId": "aquatic-arts:4738926918",
+      "storeSlug": "aquatic-arts"
     }
   ]
 }

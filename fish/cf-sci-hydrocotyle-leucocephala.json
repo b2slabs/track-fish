@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:sci:hydrocotyle-leucocephala",
-  "commonName": "Brazilian Pennywort (Hydrocotyle leucocephala)",
+  "commonName": "Brazilian Pennywort",
   "scientificName": "Hydrocotyle leucocephala",
   "listings": [
     {
@@ -8,42 +8,42 @@
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Brazilian Pennywort",
-      "lastCheckedAt": "2026-12-08T11:01:25.255Z"
+      "lastCheckedAt": "2026-12-09T11:32:01.682Z"
     },
     {
       "listingId": "daku-aquatics:8741033443546",
       "storeSlug": "daku-aquatics",
       "storeName": "Daku Aquatics",
       "commonName": "Brazilian Pennywort",
-      "lastCheckedAt": "2026-12-08T11:01:42.323Z"
+      "lastCheckedAt": "2026-12-09T11:32:19.187Z"
     },
     {
       "listingId": "nu-aqua-shop:10127075737916",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Brazilian Pennywort",
-      "lastCheckedAt": "2026-12-08T11:02:27.733Z"
+      "lastCheckedAt": "2026-12-09T11:33:05.480Z"
     },
     {
       "listingId": "flip-aquatics:5002072490086",
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Brazilian Pennywort",
-      "lastCheckedAt": "2026-12-08T11:00:46.701Z"
+      "lastCheckedAt": "2026-12-09T11:31:22.039Z"
     },
     {
       "listingId": "glass-aqua:4581901467734",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Hydrocotyle Leucocephala",
-      "lastCheckedAt": "2026-12-08T11:02:06.949Z"
+      "lastCheckedAt": "2026-12-09T11:32:44.260Z"
     },
     {
       "listingId": "aquatic-arts:14650247676271+4740998854",
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Brazilian Pennywort (Hydrocotyle leucocephala), Bunched",
-      "lastCheckedAt": "2026-12-08T10:59:42.663Z"
+      "lastCheckedAt": "2026-12-09T11:30:15.973Z"
     },
     {
       "listingId": "aqua-imports:60110",
@@ -57,7 +57,7 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Hydrocotyle Leucocephala",
-      "lastCheckedAt": "2026-12-08T11:01:44.611Z"
+      "lastCheckedAt": "2026-12-09T11:32:21.629Z"
     }
   ],
   "events": [
@@ -1124,6 +1124,69 @@
       "confirmedSameUntil": "2026-12-04T01:19:51.469Z",
       "listingId": "glass-aqua:4581901467734",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-09T11:30:15.973Z",
+      "price": 9.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "51718184337775",
+          "label": "Bunch",
+          "price": 8.99,
+          "available": false
+        },
+        {
+          "id": "51718184370543",
+          "label": "Potted",
+          "price": 9.99,
+          "available": true
+        },
+        {
+          "id": "15503289414",
+          "label": "Brazilian Pennywort (Hydrocotyle leucocephala), Bunched",
+          "price": 8.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-08T10:59:42.663Z",
+      "listingId": "aquatic-arts:14650247676271+4740998854",
+      "storeSlug": "aquatic-arts"
+    },
+    {
+      "observedAt": "2026-12-09T11:32:21.629Z",
+      "price": 7.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "32449584627793",
+          "label": "Potted",
+          "price": 8.99,
+          "available": false
+        },
+        {
+          "id": "35886208141",
+          "label": "Hydrocotyle Leucocephala",
+          "price": 7.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-08T11:01:44.611Z",
+      "listingId": "buce-plant:4649369796689+9625754253",
+      "storeSlug": "buce-plant"
     }
   ]
 }

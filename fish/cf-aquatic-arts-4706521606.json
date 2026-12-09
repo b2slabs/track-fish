@@ -8,21 +8,21 @@
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Seachem Flourish Trace",
-      "lastCheckedAt": "2026-12-08T10:59:42.663Z"
+      "lastCheckedAt": "2026-12-09T11:30:15.973Z"
     },
     {
       "listingId": "ck-fish-world:8149578252503+8168891384023",
       "storeSlug": "ck-fish-world",
       "storeName": "CK Fish World",
       "commonName": "Seachem Flourish Tabs",
-      "lastCheckedAt": "2026-12-08T11:00:31.917Z"
+      "lastCheckedAt": "2026-12-09T11:31:06.985Z"
     },
     {
       "listingId": "wet-spot-tropical-fish:607923+607926",
       "storeSlug": "wet-spot-tropical-fish",
       "storeName": "The Wet Spot Tropical Fish",
       "commonName": "Seachem Flourish Tabs",
-      "lastCheckedAt": "2026-12-08T11:02:49.985Z"
+      "lastCheckedAt": "2026-12-09T11:33:28.497Z"
     }
   ],
   "events": [
@@ -173,6 +173,34 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "wet-spot-tropical-fish:607923+607926",
+      "storeSlug": "wet-spot-tropical-fish"
+    },
+    {
+      "observedAt": "2026-12-09T11:33:28.497Z",
+      "price": 13.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "607923",
+          "label": "Default",
+          "price": 13.99,
+          "available": true
+        },
+        {
+          "id": "607926",
+          "label": "Default",
+          "price": 0,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-08T11:02:49.985Z",
       "listingId": "wet-spot-tropical-fish:607923+607926",
       "storeSlug": "wet-spot-tropical-fish"
     }

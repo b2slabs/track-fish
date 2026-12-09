@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:sci:vallisneria-spiralis:leopard",
-  "commonName": "Vallisneria Spiralis Leopard (Vallisneria spiralis ‘leopard’)",
+  "commonName": "Vallisneria Spiralis ‘Leopard’",
   "scientificName": "Vallisneria spiralis",
   "listings": [
     {
@@ -8,21 +8,21 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Vallisneria Spiralis Leopard",
-      "lastCheckedAt": "2026-12-08T11:01:44.611Z"
+      "lastCheckedAt": "2026-12-09T11:32:21.629Z"
     },
     {
       "listingId": "glass-aqua:4581903532118",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Vallisneria Spiralis Leopard",
-      "lastCheckedAt": "2026-12-08T11:02:06.949Z"
+      "lastCheckedAt": "2026-12-09T11:32:44.260Z"
     },
     {
       "listingId": "nu-aqua-shop:10006320775484",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Vallisneria Spiralis ‘Leopard’",
-      "lastCheckedAt": "2026-12-08T11:02:27.733Z"
+      "lastCheckedAt": "2026-12-09T11:33:05.480Z"
     },
     {
       "listingId": "aqua-imports:223293",
@@ -232,6 +232,56 @@
       "confirmedSameUntil": "2026-11-30T22:03:09.635Z",
       "listingId": "nu-aqua-shop:10006320775484",
       "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-09T11:32:21.629Z",
+      "price": 7.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "3736276238376",
+          "label": "Lead Bunch",
+          "price": 7.99,
+          "available": true
+        },
+        {
+          "id": "12398859616337",
+          "label": "3 Bunches + 1 Free",
+          "price": 23.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-08T11:01:44.611Z",
+      "listingId": "buce-plant:436008845352",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-09T11:32:44.260Z",
+      "price": 7.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "32032251248726",
+          "label": "Title",
+          "price": 7.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-08T11:02:06.949Z",
+      "listingId": "glass-aqua:4581903532118",
+      "storeSlug": "glass-aqua"
     }
   ]
 }

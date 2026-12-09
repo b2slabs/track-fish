@@ -8,14 +8,14 @@
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Süsswassertang",
-      "lastCheckedAt": "2026-12-08T11:01:25.255Z"
+      "lastCheckedAt": "2026-12-09T11:32:01.682Z"
     },
     {
       "listingId": "glass-aqua:5014736011350",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Süsswassertang (Subwassertang)",
-      "lastCheckedAt": "2026-12-08T11:02:06.949Z"
+      "lastCheckedAt": "2026-12-09T11:32:44.260Z"
     }
   ],
   "events": [
@@ -111,6 +111,35 @@
         "available",
         "variants"
       ],
+      "listingId": "glass-aqua:5014736011350",
+      "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-09T11:32:44.260Z",
+      "price": 15.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "43844908318806",
+          "label": "Loose",
+          "price": 7.99,
+          "available": false
+        },
+        {
+          "id": "43844908351574",
+          "label": "Dome",
+          "price": 15.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-08T11:02:06.949Z",
       "listingId": "glass-aqua:5014736011350",
       "storeSlug": "glass-aqua"
     }

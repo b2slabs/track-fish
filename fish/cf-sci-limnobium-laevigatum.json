@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:sci:limnobium-laevigatum",
-  "commonName": "Amazon Frogbit (Limnobium laevigatum)",
+  "commonName": "Amazon Frogbit",
   "scientificName": "Limnobium laevigatum",
   "listings": [
     {
@@ -8,28 +8,28 @@
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Amazon Frogbit",
-      "lastCheckedAt": "2026-12-08T11:00:46.701Z"
+      "lastCheckedAt": "2026-12-09T11:31:22.039Z"
     },
     {
       "listingId": "daku-aquatics:8741026463962",
       "storeSlug": "daku-aquatics",
       "storeName": "Daku Aquatics",
       "commonName": "Frogbit",
-      "lastCheckedAt": "2026-12-08T11:01:42.323Z"
+      "lastCheckedAt": "2026-12-09T11:32:19.187Z"
     },
     {
       "listingId": "nu-aqua-shop:10063998714172",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Amazon Frogbit",
-      "lastCheckedAt": "2026-12-08T11:02:27.733Z"
+      "lastCheckedAt": "2026-12-09T11:33:05.480Z"
     },
     {
       "listingId": "aquatic-arts:4758284501078+6799257731158",
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Amazon Frogbit AKA Spongeplant (Limnobium laevigatum)",
-      "lastCheckedAt": "2026-12-08T10:59:42.663Z"
+      "lastCheckedAt": "2026-12-09T11:30:15.973Z"
     },
     {
       "listingId": "aqua-imports:160337",
@@ -2489,6 +2489,95 @@
       "confirmedSameUntil": "2026-12-07T11:56:41.960Z",
       "listingId": "flip-aquatics:7421983588454",
       "storeSlug": "flip-aquatics"
+    },
+    {
+      "observedAt": "2026-12-09T11:30:15.973Z",
+      "price": 15.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "40029946478678",
+          "label": "3 Pods",
+          "price": 13.99,
+          "available": false
+        },
+        {
+          "id": "40029946511446",
+          "label": "6 Pods",
+          "price": 24.99,
+          "available": true
+        },
+        {
+          "id": "40029946544214",
+          "label": "9 Pods",
+          "price": 33.99,
+          "available": true
+        },
+        {
+          "id": "32777004810326",
+          "label": "3 Pods",
+          "price": 15.99,
+          "available": true
+        },
+        {
+          "id": "32777004843094",
+          "label": "6 Pods",
+          "price": 27.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-08T10:59:42.663Z",
+      "listingId": "aquatic-arts:4758284501078+6799257731158",
+      "storeSlug": "aquatic-arts"
+    },
+    {
+      "observedAt": "2026-12-09T11:31:22.039Z",
+      "price": 7.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "42055501938790",
+          "label": "Title",
+          "price": 7.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "listingId": "flip-aquatics:7421983588454",
+      "storeSlug": "flip-aquatics"
+    },
+    {
+      "observedAt": "2026-12-09T11:32:19.187Z",
+      "price": 9.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "46043823571162",
+          "label": "Title",
+          "price": 9.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-08T11:01:42.323Z",
+      "listingId": "daku-aquatics:8741026463962",
+      "storeSlug": "daku-aquatics"
     }
   ]
 }

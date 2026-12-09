@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:sci:pterophyllum-scalare:panda",
-  "commonName": "Panda Angelfish (Pterophyllum scalare)",
+  "commonName": "Panda Angelfish",
   "scientificName": "Pterophyllum scalare",
   "listings": [
     {
@@ -8,7 +8,7 @@
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Panda Angelfish (Pterophyllum scalare - variant), USA Bred",
-      "lastCheckedAt": "2026-12-08T10:59:42.663Z"
+      "lastCheckedAt": "2026-12-09T11:30:15.973Z"
     },
     {
       "listingId": "aqua-imports:43159",
@@ -22,21 +22,21 @@
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Panda Angelfish",
-      "lastCheckedAt": "2026-12-08T11:01:25.255Z"
+      "lastCheckedAt": "2026-12-09T11:32:01.682Z"
     },
     {
       "listingId": "global-exoticquatics:8498823561408",
       "storeSlug": "global-exoticquatics",
       "storeName": "Global Exoticquatics",
       "commonName": "Panda Angelfish",
-      "lastCheckedAt": "2026-12-08T11:02:21.309Z"
+      "lastCheckedAt": "2026-12-09T11:32:58.802Z"
     },
     {
       "listingId": "dans-fish:10127098249514",
       "storeSlug": "dans-fish",
       "storeName": "Dan's Fish",
       "commonName": "Panda Angelfish",
-      "lastCheckedAt": "2026-12-08T11:02:41.027Z"
+      "lastCheckedAt": "2026-12-09T11:33:19.402Z"
     }
   ],
   "events": [
@@ -217,6 +217,41 @@
         "variants"
       ],
       "confirmedSameUntil": "2026-11-29T17:30:55.143Z",
+      "listingId": "imperial-tropicals:8398040596787",
+      "storeSlug": "imperial-tropicals"
+    },
+    {
+      "observedAt": "2026-12-09T11:32:01.682Z",
+      "price": 14.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "45611929305395",
+          "label": "1-2\" Unsexed",
+          "price": 14.99,
+          "available": false
+        },
+        {
+          "id": "49700039196979",
+          "label": "2-3\" Unsexed",
+          "price": 19.99,
+          "available": false
+        },
+        {
+          "id": "49700046668083",
+          "label": "3-4\" Unsexed",
+          "price": 24.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-08T11:01:25.255Z",
       "listingId": "imperial-tropicals:8398040596787",
       "storeSlug": "imperial-tropicals"
     }

@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Bucephalandra Goliath",
-      "lastCheckedAt": "2026-12-08T11:01:44.611Z"
+      "lastCheckedAt": "2026-12-09T11:32:21.629Z"
     },
     {
       "listingId": "glass-aqua:6569964175446",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Bucephalandra Goliath",
-      "lastCheckedAt": "2026-12-08T11:02:06.949Z"
+      "lastCheckedAt": "2026-12-09T11:32:44.260Z"
     }
   ],
   "events": [
@@ -124,6 +124,62 @@
         "variants"
       ],
       "confirmedSameUntil": "2026-12-02T03:48:15.433Z",
+      "listingId": "glass-aqua:6569964175446",
+      "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-09T11:32:21.629Z",
+      "price": 15.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "42990407516360",
+          "label": "Small",
+          "price": 15.99,
+          "available": false
+        },
+        {
+          "id": "34396542797",
+          "label": "Large",
+          "price": 34.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-08T11:01:44.611Z",
+      "listingId": "buce-plant:9390389773",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-09T11:32:44.260Z",
+      "price": 15.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "40608041205846",
+          "label": "Small",
+          "price": 15.99,
+          "available": false
+        },
+        {
+          "id": "40608041238614",
+          "label": "Large",
+          "price": 34.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-08T11:02:06.949Z",
       "listingId": "glass-aqua:6569964175446",
       "storeSlug": "glass-aqua"
     }

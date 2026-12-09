@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:sci:lagenandra-meeboldii:red",
-  "commonName": "Lagenandra meeboldii ‘Red’",
+  "commonName": "Lagenandra Meeboldii Red",
   "scientificName": "Lagenandra meeboldii",
   "listings": [
     {
@@ -8,14 +8,14 @@
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Lagenandra Meeboldii Red",
-      "lastCheckedAt": "2026-12-08T11:02:06.949Z"
+      "lastCheckedAt": "2026-12-09T11:32:44.260Z"
     },
     {
       "listingId": "buce-plant:8607958221+9625741645",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Lagenandra Meeboldii 'Red'",
-      "lastCheckedAt": "2026-12-08T11:01:44.611Z"
+      "lastCheckedAt": "2026-12-09T11:32:21.629Z"
     },
     {
       "listingId": "aqua-imports:59971",
@@ -251,6 +251,45 @@
       "confirmedSameUntil": "2026-12-07T11:58:54.182Z",
       "listingId": "aqua-imports:59971",
       "storeSlug": "aqua-imports"
+    },
+    {
+      "observedAt": "2026-12-09T11:32:21.629Z",
+      "price": 8.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "35886166925",
+          "label": "Pot",
+          "price": 8.99,
+          "available": true
+        },
+        {
+          "id": "12425328066641",
+          "label": "3 Pot Package",
+          "price": 24.99,
+          "available": true
+        },
+        {
+          "id": "12425328099409",
+          "label": "5 Pot Package",
+          "price": 34.99,
+          "available": false
+        },
+        {
+          "id": "29469393677",
+          "label": "Lagenandra Meeboldii 'Red' UNS Tissue Culture",
+          "price": 9.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-08T11:01:44.611Z",
+      "listingId": "buce-plant:8607958221+9625741645",
+      "storeSlug": "buce-plant"
     }
   ]
 }

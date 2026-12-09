@@ -8,7 +8,7 @@
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Kissing Gourami (Helostoma temminckii)",
-      "lastCheckedAt": "2026-12-08T11:00:08.074Z"
+      "lastCheckedAt": "2026-12-09T11:30:42.256Z"
     }
   ],
   "events": [
@@ -35,6 +35,34 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "monster-aquarium:7008097009873",
+      "storeSlug": "monster-aquarium"
+    },
+    {
+      "observedAt": "2026-12-09T11:30:42.256Z",
+      "price": 8,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "40979982483665",
+          "label": "2\"",
+          "price": 8,
+          "available": true
+        },
+        {
+          "id": "41518527807697",
+          "label": "3\"-4\"",
+          "price": 12,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-08T11:00:08.074Z",
       "listingId": "monster-aquarium:7008097009873",
       "storeSlug": "monster-aquarium"
     }

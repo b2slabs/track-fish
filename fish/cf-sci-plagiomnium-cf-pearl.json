@@ -8,14 +8,14 @@
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Pearl Moss",
-      "lastCheckedAt": "2026-12-08T11:02:06.949Z"
+      "lastCheckedAt": "2026-12-09T11:32:44.260Z"
     },
     {
       "listingId": "buce-plant:477088055336+8076935037128+8323236331720",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Pearl Moss",
-      "lastCheckedAt": "2026-12-08T11:01:44.611Z"
+      "lastCheckedAt": "2026-12-09T11:32:21.629Z"
     }
   ],
   "events": [
@@ -516,6 +516,74 @@
       ],
       "listingId": "buce-plant:477088055336+8076935037128+8323236331720",
       "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-09T11:32:21.629Z",
+      "price": 9.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "44161565982920",
+          "label": "Pearl Moss on Stainless Steel",
+          "price": 20.99,
+          "available": true
+        },
+        {
+          "id": "45118898766024",
+          "label": "Pearl Moss",
+          "price": 20.99,
+          "available": false
+        },
+        {
+          "id": "3879361511464",
+          "label": "Pearl Moss Aquatic Farmer Tissue Culture",
+          "price": 9.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-08T11:01:44.611Z",
+      "listingId": "buce-plant:477088055336+8076935037128+8323236331720",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-09T11:32:44.260Z",
+      "price": 9.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "44971180556374",
+          "label": "Moss Mat",
+          "price": 20.99,
+          "available": false
+        },
+        {
+          "id": "44971180589142",
+          "label": "Stainless Steel Mesh",
+          "price": 20.99,
+          "available": true
+        },
+        {
+          "id": "44971180523606",
+          "label": "Aquatic Farmer Tissue Culture",
+          "price": 9.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-08T11:02:06.949Z",
+      "listingId": "glass-aqua:1359040118870",
+      "storeSlug": "glass-aqua"
     }
   ]
 }

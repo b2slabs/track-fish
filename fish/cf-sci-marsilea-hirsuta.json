@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:sci:marsilea-hirsuta",
-  "commonName": "Dwarf Four Leaf Clover (Marsilea hirsuta)",
+  "commonName": "Marsilea Hirsuta",
   "scientificName": "Marsilea hirsuta",
   "listings": [
     {
@@ -8,35 +8,35 @@
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Dwarf Four Leaf Clover (Marsilea hirsuta) Tissue Culture",
-      "lastCheckedAt": "2026-12-08T10:59:42.663Z"
+      "lastCheckedAt": "2026-12-09T11:30:15.973Z"
     },
     {
       "listingId": "aquarium-fish:10106338869547",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Marsilea hirsuta - Tissue Culture",
-      "lastCheckedAt": "2026-12-08T11:01:00.153Z"
+      "lastCheckedAt": "2026-12-09T11:31:35.726Z"
     },
     {
       "listingId": "glass-aqua:1356954239062",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Marsilea Hirsuta",
-      "lastCheckedAt": "2026-12-08T11:02:06.949Z"
+      "lastCheckedAt": "2026-12-09T11:32:44.260Z"
     },
     {
       "listingId": "flip-aquatics:6696188444774",
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Marsilea Hirsuta | Tissue Culture",
-      "lastCheckedAt": "2026-12-08T11:00:46.701Z"
+      "lastCheckedAt": "2026-12-09T11:31:22.039Z"
     },
     {
       "listingId": "buce-plant:303733702696+463949463592",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Marsilea Hirsuta",
-      "lastCheckedAt": "2026-12-08T11:01:44.611Z"
+      "lastCheckedAt": "2026-12-09T11:32:21.629Z"
     },
     {
       "listingId": "aqua-imports:160334",
@@ -306,6 +306,57 @@
       "confirmedSameUntil": "2026-11-30T22:01:20.549Z",
       "listingId": "aquarium-fish:10106338869547",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-09T11:32:21.629Z",
+      "price": 9.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "3825138139176",
+          "label": "Pot",
+          "price": 8.99,
+          "available": false
+        },
+        {
+          "id": "3030183149608",
+          "label": "Marsilea Hirsuta Aquatic Farmer Tissue Culture",
+          "price": 9.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-08T11:01:44.611Z",
+      "listingId": "buce-plant:303733702696+463949463592",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-09T11:32:44.260Z",
+      "price": 9.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "12431813705814",
+          "label": "Title",
+          "price": 9.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-08T11:02:06.949Z",
+      "listingId": "glass-aqua:1356954239062",
+      "storeSlug": "glass-aqua"
     }
   ]
 }
