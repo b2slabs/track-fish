@@ -8,7 +8,7 @@
       "storeSlug": "dans-fish",
       "storeName": "Dan's Fish",
       "commonName": "Red Cauliflower Highfin Swordtail",
-      "lastCheckedAt": "2026-12-09T15:17:07.831Z"
+      "lastCheckedAt": "2026-12-10T14:36:31.455Z"
     }
   ],
   "events": [
@@ -41,6 +41,40 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "dans-fish:10127110439210",
+      "storeSlug": "dans-fish"
+    },
+    {
+      "observedAt": "2026-12-10T14:36:31.455Z",
+      "price": 59.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "51533911097642",
+          "label": "Unsexed",
+          "price": 74.99,
+          "available": false
+        },
+        {
+          "id": "51533911130410",
+          "label": "Male",
+          "price": 59.99,
+          "available": true
+        },
+        {
+          "id": "51533911163178",
+          "label": "Female",
+          "price": 59.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-09T15:17:07.831Z",
       "listingId": "dans-fish:10127110439210",
       "storeSlug": "dans-fish"
     }

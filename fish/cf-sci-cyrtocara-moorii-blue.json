@@ -8,14 +8,14 @@
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Blue Dolphin Cichlid (Cyrtocara Moorii)",
-      "lastCheckedAt": "2026-12-09T15:15:19.297Z"
+      "lastCheckedAt": "2026-12-10T14:34:01.503Z"
     },
     {
       "listingId": "imperial-tropicals:8397970309427",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Blue Dolphin (Cyrtocara moorii)",
-      "lastCheckedAt": "2026-12-09T15:16:13.414Z"
+      "lastCheckedAt": "2026-12-10T14:35:16.898Z"
     }
   ],
   "events": [
@@ -612,6 +612,35 @@
       "confirmedSameUntil": "2026-12-04T01:19:09.897Z",
       "listingId": "imperial-tropicals:8397970309427",
       "storeSlug": "imperial-tropicals"
+    },
+    {
+      "observedAt": "2026-12-10T14:34:01.503Z",
+      "price": 29.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "42555854946513",
+          "label": "3\"",
+          "price": 29.99,
+          "available": false
+        },
+        {
+          "id": "42910333567185",
+          "label": "4”",
+          "price": 35,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-09T15:15:19.297Z",
+      "listingId": "monster-aquarium:7592440889553",
+      "storeSlug": "monster-aquarium"
     }
   ]
 }

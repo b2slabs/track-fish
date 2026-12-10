@@ -8,14 +8,14 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Dogface Puffer",
-      "lastCheckedAt": "2026-12-09T15:15:55.749Z"
+      "lastCheckedAt": "2026-12-10T14:34:52.301Z"
     },
     {
       "listingId": "aqua-imports:108683",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Dogface Puffer (Arothron nigropunctatus)",
-      "lastCheckedAt": "2026-12-09T15:17:19.675Z"
+      "lastCheckedAt": "2026-12-10T14:36:47.339Z"
     }
   ],
   "events": [
@@ -172,6 +172,28 @@
       "confirmedSameUntil": "2026-12-04T01:18:44.331Z",
       "listingId": "aquarium-fish:9978093961515",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-10T14:36:47.339Z",
+      "price": 99.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "108683",
+          "label": "Default",
+          "price": 99.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-09T15:17:19.675Z",
+      "listingId": "aqua-imports:108683",
+      "storeSlug": "aqua-imports"
     }
   ]
 }

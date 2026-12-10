@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:sci:pseudotropheus-crabro-origin",
-  "commonName": "Bumblebee Cichlid",
+  "commonName": "Bumblebee Cichlid (Pseudotropheus crabro)",
   "scientificName": "Pseudotropheus crabro origin",
   "listings": [
     {
@@ -8,21 +8,21 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Bumblebee Cichlid",
-      "lastCheckedAt": "2026-12-09T15:15:55.749Z"
+      "lastCheckedAt": "2026-12-10T14:34:52.301Z"
     },
     {
       "listingId": "aquahuna:1716779253803",
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "Bumblebee Cichlid",
-      "lastCheckedAt": "2026-12-09T15:15:28.356Z"
+      "lastCheckedAt": "2026-12-10T14:34:14.062Z"
     },
     {
       "listingId": "imperial-tropicals:8398078345523",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
-      "commonName": "Bumblebee Cichlid",
-      "lastCheckedAt": "2026-12-09T15:16:13.414Z"
+      "commonName": "Bumblebee Cichlid (Pseudotropheus crabro)",
+      "lastCheckedAt": "2026-12-10T14:35:16.898Z"
     }
   ],
   "events": [
@@ -237,6 +237,40 @@
       "confirmedSameUntil": "2026-11-30T22:01:20.549Z",
       "listingId": "aquarium-fish:5403843974",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-10T14:35:16.898Z",
+      "price": 14.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "45612051169587",
+          "label": "1-2\" Unsexed",
+          "price": 8.99,
+          "available": false
+        },
+        {
+          "id": "48460920226099",
+          "label": "2-3\" Unsexed",
+          "price": 14.99,
+          "available": true
+        },
+        {
+          "id": "68071422460211",
+          "label": "(5 Pack) 2-3\" Unsexed",
+          "price": 67.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-09T15:16:13.414Z",
+      "listingId": "imperial-tropicals:8398078345523",
+      "storeSlug": "imperial-tropicals"
     }
   ]
 }

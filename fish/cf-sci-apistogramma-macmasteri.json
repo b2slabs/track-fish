@@ -8,35 +8,35 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Apistogramma Macmasteri Dwarf Cichlid",
-      "lastCheckedAt": "2026-12-09T15:15:55.749Z"
+      "lastCheckedAt": "2026-12-10T14:34:52.301Z"
     },
     {
       "listingId": "aquahuna:2180213506091",
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "Apistogramma Macmasteri",
-      "lastCheckedAt": "2026-12-09T15:15:28.356Z"
+      "lastCheckedAt": "2026-12-10T14:34:14.062Z"
     },
     {
       "listingId": "nu-aqua-shop:10006354198844",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Apistogramma Macmasteri",
-      "lastCheckedAt": "2026-12-09T15:16:58.232Z"
+      "lastCheckedAt": "2026-12-10T14:36:18.414Z"
     },
     {
       "listingId": "wet-spot-tropical-fish:681695+681697+681701",
       "storeSlug": "wet-spot-tropical-fish",
       "storeName": "The Wet Spot Tropical Fish",
       "commonName": "Apistogramma macmasteri",
-      "lastCheckedAt": "2026-12-09T15:17:14.605Z"
+      "lastCheckedAt": "2026-12-10T14:36:40.219Z"
     },
     {
       "listingId": "aqua-imports:168034",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Apistogramma macmasteri",
-      "lastCheckedAt": "2026-12-09T15:17:19.675Z"
+      "lastCheckedAt": "2026-12-10T14:36:47.339Z"
     }
   ],
   "events": [
@@ -376,6 +376,41 @@
       "confirmedSameUntil": "2026-12-08T11:02:27.733Z",
       "listingId": "nu-aqua-shop:10006354198844",
       "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-10T14:36:40.219Z",
+      "price": 44.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "681695",
+          "label": "Default",
+          "price": 54.99,
+          "available": false
+        },
+        {
+          "id": "681697",
+          "label": "Default",
+          "price": 56.99,
+          "available": false
+        },
+        {
+          "id": "681701",
+          "label": "Default",
+          "price": 44.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-09T15:17:14.605Z",
+      "listingId": "wet-spot-tropical-fish:681695+681697+681701",
+      "storeSlug": "wet-spot-tropical-fish"
     }
   ]
 }

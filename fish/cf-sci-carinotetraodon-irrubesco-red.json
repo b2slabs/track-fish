@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:sci:carinotetraodon-irrubesco:red",
-  "commonName": "Red Eye Red Tailed Puffer (Carinotetraodon irrubesco)",
+  "commonName": "Red Eye Puffer (Carinotetraodon lorteti)",
   "scientificName": "Carinotetraodon irrubesco",
   "listings": [
     {
@@ -8,21 +8,28 @@
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Red-tailed red eye puffer (Carinotetraodon irrubesco)",
-      "lastCheckedAt": "2026-12-09T15:15:19.297Z"
+      "lastCheckedAt": "2026-12-10T14:34:01.503Z"
     },
     {
       "listingId": "nu-aqua-shop:10377547481404",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Red Eye Red Tailed Puffer",
-      "lastCheckedAt": "2026-12-09T15:16:58.232Z"
+      "lastCheckedAt": "2026-12-10T14:36:18.414Z"
     },
     {
-      "listingId": "aqua-imports:92392",
+      "listingId": "imperial-tropicals:8398138147123",
+      "storeSlug": "imperial-tropicals",
+      "storeName": "Imperial Tropicals",
+      "commonName": "Red Eye Puffer (Carinotetraodon irrubesco)",
+      "lastCheckedAt": "2026-12-10T14:35:16.898Z"
+    },
+    {
+      "listingId": "aqua-imports:38627+92392",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
-      "commonName": "Red Eye Red Tailed Puffer (Carinotetraodon irrubesco)",
-      "lastCheckedAt": "2026-12-09T15:17:19.675Z"
+      "commonName": "Red Eye Puffer (Carinotetraodon lorteti)",
+      "lastCheckedAt": "2026-12-10T14:36:47.339Z"
     }
   ],
   "events": [
@@ -102,6 +109,26 @@
       "storeSlug": "monster-aquarium"
     },
     {
+      "observedAt": "2026-11-20T06:27:43.785Z",
+      "price": 29.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "45612190957875",
+          "label": "1-2” Unsexed",
+          "price": 29.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "first-observed"
+      ],
+      "listingId": "imperial-tropicals:8398138147123",
+      "storeSlug": "imperial-tropicals"
+    },
+    {
       "observedAt": "2026-11-21T01:29:44.090Z",
       "price": 24.99,
       "currency": "USD",
@@ -138,7 +165,27 @@
       "changedFields": [
         "first-observed"
       ],
-      "listingId": "aqua-imports:92392",
+      "listingId": "aqua-imports:38627+92392",
+      "storeSlug": "aqua-imports"
+    },
+    {
+      "observedAt": "2026-11-22T16:00:03.419Z",
+      "price": 17.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "38627",
+          "label": "Default",
+          "price": 17.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "first-observed"
+      ],
+      "listingId": "aqua-imports:38627+92392",
       "storeSlug": "aqua-imports"
     },
     {
@@ -164,6 +211,55 @@
       "storeSlug": "nu-aqua-shop"
     },
     {
+      "observedAt": "2026-11-28T17:26:10.509Z",
+      "price": 29.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "45612190957875",
+          "label": "1-2” Unsexed",
+          "price": 29.99,
+          "available": false
+        },
+        {
+          "id": "68077298680115",
+          "label": "BOGO · 1-2” Unsexed · 2 fish",
+          "price": 29.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-27T18:45:07.523Z",
+      "listingId": "imperial-tropicals:8398138147123",
+      "storeSlug": "imperial-tropicals"
+    },
+    {
+      "observedAt": "2026-12-02T03:47:22.735Z",
+      "price": 29.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "45612190957875",
+          "label": "1-2” Unsexed",
+          "price": 29.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-30T22:01:52.437Z",
+      "listingId": "imperial-tropicals:8398138147123",
+      "storeSlug": "imperial-tropicals"
+    },
+    {
       "observedAt": "2026-12-02T03:48:41.546Z",
       "price": 24.99,
       "currency": "USD",
@@ -184,6 +280,53 @@
       "confirmedSameUntil": "2026-11-30T22:03:09.635Z",
       "listingId": "nu-aqua-shop:10377547481404",
       "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-10T14:35:16.898Z",
+      "price": 29.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "45612190957875",
+          "label": "1-2” Unsexed",
+          "price": 29.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "listingId": "imperial-tropicals:8398138147123",
+      "storeSlug": "imperial-tropicals"
+    },
+    {
+      "observedAt": "2026-12-10T14:36:47.339Z",
+      "price": 24.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "92392",
+          "label": "Default",
+          "price": 24.99,
+          "available": true
+        },
+        {
+          "id": "38627",
+          "label": "Default",
+          "price": 17.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "listingId": "aqua-imports:38627+92392",
+      "storeSlug": "aqua-imports"
     }
   ]
 }

@@ -8,14 +8,14 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Snowflake Moray Eel",
-      "lastCheckedAt": "2026-12-09T15:15:55.749Z"
+      "lastCheckedAt": "2026-12-10T14:34:52.301Z"
     },
     {
       "listingId": "aqua-imports:89354",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Snowflake Moray Eel (Echidna nebulosa)",
-      "lastCheckedAt": "2026-12-09T15:17:19.675Z"
+      "lastCheckedAt": "2026-12-10T14:36:47.339Z"
     }
   ],
   "events": [
@@ -172,6 +172,28 @@
       "confirmedSameUntil": "2026-12-04T01:18:44.331Z",
       "listingId": "aquarium-fish:9974120644907",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-10T14:36:47.339Z",
+      "price": 29.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "89354",
+          "label": "Default",
+          "price": 29.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-09T15:17:19.675Z",
+      "listingId": "aqua-imports:89354",
+      "storeSlug": "aqua-imports"
     }
   ]
 }

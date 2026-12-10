@@ -8,14 +8,14 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Parrot's Feather",
-      "lastCheckedAt": "2026-12-09T15:15:55.749Z"
+      "lastCheckedAt": "2026-12-10T14:34:52.301Z"
     },
     {
       "listingId": "buce-plant:10011996173+8219851784392",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Myriophyllum Aquaticum (Parrot's Feather)",
-      "lastCheckedAt": "2026-12-09T15:16:27.325Z"
+      "lastCheckedAt": "2026-12-10T14:35:36.294Z"
     }
   ],
   "events": [
@@ -336,6 +336,40 @@
       "confirmedSameUntil": "2026-11-30T22:01:20.549Z",
       "listingId": "aquarium-fish:7014971244625",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-10T14:35:36.294Z",
+      "price": 6.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "44679013761224",
+          "label": "Myriophyllum Aquaticum 'Roraima' UNS Tissue Culture",
+          "price": 12.99,
+          "available": true
+        },
+        {
+          "id": "37563655117",
+          "label": "Lead Bunch",
+          "price": 6.99,
+          "available": true
+        },
+        {
+          "id": "12396666060881",
+          "label": "4 Bunches",
+          "price": 20.97,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-09T15:16:27.325Z",
+      "listingId": "buce-plant:10011996173+8219851784392",
+      "storeSlug": "buce-plant"
     }
   ]
 }

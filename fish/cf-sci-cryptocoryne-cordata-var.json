@@ -8,21 +8,21 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Cryptocoryne Blassii",
-      "lastCheckedAt": "2026-12-09T15:16:27.325Z"
+      "lastCheckedAt": "2026-12-10T14:35:36.294Z"
     },
     {
       "listingId": "glass-aqua:4993500643414",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Cryptocoryne Blassii",
-      "lastCheckedAt": "2026-12-09T15:16:43.300Z"
+      "lastCheckedAt": "2026-12-10T14:35:58.140Z"
     },
     {
       "listingId": "aqua-imports:59937",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Cryptocoryne blassii",
-      "lastCheckedAt": "2026-12-09T15:17:19.675Z"
+      "lastCheckedAt": "2026-12-10T14:36:47.339Z"
     }
   ],
   "events": [
@@ -371,6 +371,62 @@
         "variants"
       ],
       "confirmedSameUntil": "2026-12-05T07:54:36.516Z",
+      "listingId": "glass-aqua:4993500643414",
+      "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-10T14:35:36.294Z",
+      "price": 6.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "35337257549",
+          "label": "Pot",
+          "price": 6.99,
+          "available": true
+        },
+        {
+          "id": "12423002161233",
+          "label": "3 Pot Package",
+          "price": 17.99,
+          "available": false
+        },
+        {
+          "id": "12423002194001",
+          "label": "5 Pot Package",
+          "price": 24.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-09T15:16:27.325Z",
+      "listingId": "buce-plant:9540407757",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-10T14:35:58.140Z",
+      "price": 6.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "33431589191766",
+          "label": "Title",
+          "price": 6.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-09T15:16:43.300Z",
       "listingId": "glass-aqua:4993500643414",
       "storeSlug": "glass-aqua"
     }

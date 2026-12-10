@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:sci:vallisneria-torta",
-  "commonName": "Corkscrew Vallisneria (Vallisneria torta), Bunch w/Lead",
+  "commonName": "Corkscrew Val (Vallisneria “corkscrew”)",
   "scientificName": "Vallisneria torta",
   "listings": [
     {
@@ -8,7 +8,21 @@
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Corkscrew Vallisneria (Vallisneria torta), Bunch w/Lead",
-      "lastCheckedAt": "2026-12-09T15:15:00.622Z"
+      "lastCheckedAt": "2026-12-10T14:33:36.793Z"
+    },
+    {
+      "listingId": "imperial-tropicals:8398083916083",
+      "storeSlug": "imperial-tropicals",
+      "storeName": "Imperial Tropicals",
+      "commonName": "Corkscrew Val (Vallisneria torta)",
+      "lastCheckedAt": "2026-12-10T14:35:16.898Z"
+    },
+    {
+      "listingId": "aqua-imports:59933",
+      "storeSlug": "aqua-imports",
+      "storeName": "Aqua Imports",
+      "commonName": "Corkscrew Val (Vallisneria “corkscrew”)",
+      "lastCheckedAt": "2026-12-10T14:36:47.339Z"
     }
   ],
   "events": [
@@ -43,6 +57,68 @@
       ],
       "listingId": "aquatic-arts:1380680761430",
       "storeSlug": "aquatic-arts"
+    },
+    {
+      "observedAt": "2026-11-20T06:27:43.785Z",
+      "price": 8.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "45612065390899",
+          "label": "1 Plant",
+          "price": 8.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "first-observed"
+      ],
+      "listingId": "imperial-tropicals:8398083916083",
+      "storeSlug": "imperial-tropicals"
+    },
+    {
+      "observedAt": "2026-11-22T16:00:03.419Z",
+      "price": 4.49,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "59933",
+          "label": "Default",
+          "price": 4.49,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "first-observed"
+      ],
+      "listingId": "aqua-imports:59933",
+      "storeSlug": "aqua-imports"
+    },
+    {
+      "observedAt": "2026-11-29T17:30:55.143Z",
+      "price": 8.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "45612065390899",
+          "label": "1 Plant",
+          "price": 8.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-11-28T17:26:10.509Z",
+      "listingId": "imperial-tropicals:8398083916083",
+      "storeSlug": "imperial-tropicals"
     }
   ]
 }

@@ -8,14 +8,14 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Porcupine Puffer",
-      "lastCheckedAt": "2026-12-09T15:15:55.749Z"
+      "lastCheckedAt": "2026-12-10T14:34:52.301Z"
     },
     {
       "listingId": "aqua-imports:108731",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Porcupine Puffer (Diodon holocanthus)",
-      "lastCheckedAt": "2026-12-09T15:17:19.675Z"
+      "lastCheckedAt": "2026-12-10T14:36:47.339Z"
     }
   ],
   "events": [
@@ -138,6 +138,28 @@
       "confirmedSameUntil": "2026-11-30T22:01:20.549Z",
       "listingId": "aquarium-fish:11233188108",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-10T14:36:47.339Z",
+      "price": 89.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "108731",
+          "label": "Default",
+          "price": 89.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-09T15:17:19.675Z",
+      "listingId": "aqua-imports:108731",
+      "storeSlug": "aqua-imports"
     }
   ]
 }

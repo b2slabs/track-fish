@@ -4,18 +4,18 @@
   "scientificName": "Altolamprologus compressiceps",
   "listings": [
     {
-      "listingId": "imperial-tropicals:8398024966451",
-      "storeSlug": "imperial-tropicals",
-      "storeName": "Imperial Tropicals",
-      "commonName": "Chaitika Gold Compressiceps",
-      "lastCheckedAt": "2026-12-09T15:16:13.414Z"
-    },
-    {
       "listingId": "aqua-imports:165905",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Gold Head Compressiceps Cichlid (Altolamprologus compressiceps)",
-      "lastCheckedAt": "2026-12-09T15:17:19.675Z"
+      "lastCheckedAt": "2026-12-10T14:36:47.339Z"
+    },
+    {
+      "listingId": "imperial-tropicals:8398024966451+8398122615091",
+      "storeSlug": "imperial-tropicals",
+      "storeName": "Imperial Tropicals",
+      "commonName": "Gold Head Compressiceps (Altolamprologus compressiceps)",
+      "lastCheckedAt": "2026-12-10T14:35:16.898Z"
     }
   ],
   "events": [
@@ -42,7 +42,27 @@
       "changedFields": [
         "first-observed"
       ],
-      "listingId": "imperial-tropicals:8398024966451",
+      "listingId": "imperial-tropicals:8398024966451+8398122615091",
+      "storeSlug": "imperial-tropicals"
+    },
+    {
+      "observedAt": "2026-11-20T06:27:43.785Z",
+      "price": 29.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "45612158976307",
+          "label": "1-2\" Unsexed",
+          "price": 29.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "first-observed"
+      ],
+      "listingId": "imperial-tropicals:8398024966451+8398122615091",
       "storeSlug": "imperial-tropicals"
     },
     {
@@ -64,6 +84,38 @@
       ],
       "listingId": "aqua-imports:165905",
       "storeSlug": "aqua-imports"
+    },
+    {
+      "observedAt": "2026-12-10T14:35:16.898Z",
+      "price": 24.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "45611847057715",
+          "label": "1-2\" Unsexed",
+          "price": 24.99,
+          "available": false
+        },
+        {
+          "id": "53079243915571",
+          "label": "2-3\" Unsexed",
+          "price": 39.99,
+          "available": false
+        },
+        {
+          "id": "45612158976307",
+          "label": "1-2\" Unsexed",
+          "price": 29.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "listingId": "imperial-tropicals:8398024966451+8398122615091",
+      "storeSlug": "imperial-tropicals"
     }
   ]
 }

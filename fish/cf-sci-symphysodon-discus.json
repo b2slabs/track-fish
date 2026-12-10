@@ -4,14 +4,47 @@
   "scientificName": "Symphysodon discus",
   "listings": [
     {
-      "listingId": "aqua-imports:121266+132399+134611+41877+57680",
+      "listingId": "imperial-tropicals:9223271874867",
+      "storeSlug": "imperial-tropicals",
+      "storeName": "Imperial Tropicals",
+      "commonName": "Heckel Discus (Symphysodon discus)",
+      "lastCheckedAt": "2026-12-10T14:35:16.898Z"
+    },
+    {
+      "listingId": "aqua-imports:104318+121266+132399+134611+41877+57680",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Assorted Discus (Symphysodon discus)",
-      "lastCheckedAt": "2026-12-09T15:17:19.675Z"
+      "lastCheckedAt": "2026-12-10T14:36:47.339Z"
     }
   ],
   "events": [
+    {
+      "observedAt": "2026-01-08T21:00:00.000Z",
+      "price": 269.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "49068609044787",
+          "label": "5-6\" Unsexed",
+          "price": 269.99,
+          "available": false
+        },
+        {
+          "id": "50366820450611",
+          "label": "6-7\" Unsexed",
+          "price": 289.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "first-observed"
+      ],
+      "listingId": "imperial-tropicals:9223271874867",
+      "storeSlug": "imperial-tropicals"
+    },
     {
       "observedAt": "2026-11-22T16:00:03.419Z",
       "price": 69.99,
@@ -53,7 +86,77 @@
       "changedFields": [
         "first-observed"
       ],
-      "listingId": "aqua-imports:121266+132399+134611+41877+57680",
+      "listingId": "aqua-imports:104318+121266+132399+134611+41877+57680",
+      "storeSlug": "aqua-imports"
+    },
+    {
+      "observedAt": "2026-11-22T16:00:03.419Z",
+      "price": 79.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "104318",
+          "label": "Default",
+          "price": 79.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "first-observed"
+      ],
+      "listingId": "aqua-imports:104318+121266+132399+134611+41877+57680",
+      "storeSlug": "aqua-imports"
+    },
+    {
+      "observedAt": "2026-12-10T14:36:47.339Z",
+      "price": 69.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "134611",
+          "label": "Default",
+          "price": 69.99,
+          "available": true
+        },
+        {
+          "id": "132399",
+          "label": "Default",
+          "price": 79.99,
+          "available": false
+        },
+        {
+          "id": "121266",
+          "label": "Default",
+          "price": 0,
+          "available": false
+        },
+        {
+          "id": "104318",
+          "label": "Default",
+          "price": 79.99,
+          "available": false
+        },
+        {
+          "id": "57680",
+          "label": "Default",
+          "price": 64.99,
+          "available": false
+        },
+        {
+          "id": "41877",
+          "label": "Default",
+          "price": 159.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "listingId": "aqua-imports:104318+121266+132399+134611+41877+57680",
       "storeSlug": "aqua-imports"
     }
   ]

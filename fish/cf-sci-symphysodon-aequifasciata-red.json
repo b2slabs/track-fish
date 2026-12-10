@@ -1,17 +1,43 @@
 {
   "canonicalFishId": "cf:sci:symphysodon-aequifasciata:red",
-  "commonName": "Red Pigeon Discus",
+  "commonName": "Red Pigeon Discus (Symphysodon aequifasciata)",
   "scientificName": "Symphysodon aequifasciata",
   "listings": [
     {
-      "listingId": "imperial-tropicals:8398035321139",
+      "listingId": "imperial-tropicals:8398035321139+9181131473203",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
-      "commonName": "Red Pigeon Discus",
-      "lastCheckedAt": "2026-12-09T15:16:13.414Z"
+      "commonName": "Red Pigeon Discus (Symphysodon aequifasciata)",
+      "lastCheckedAt": "2026-12-10T14:35:16.898Z"
     }
   ],
   "events": [
+    {
+      "observedAt": "2026-01-08T21:00:00.000Z",
+      "price": 79.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "49401056100659",
+          "label": "1-2” (Quarter Size) Unsexed",
+          "price": 79.99,
+          "available": false
+        },
+        {
+          "id": "48906327654707",
+          "label": "2-3\" (Silver Dollar Size) Unsexed",
+          "price": 99.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "first-observed"
+      ],
+      "listingId": "imperial-tropicals:8398035321139+9181131473203",
+      "storeSlug": "imperial-tropicals"
+    },
     {
       "observedAt": "2026-11-20T06:27:43.785Z",
       "price": 59.99,
@@ -29,7 +55,40 @@
       "changedFields": [
         "first-observed"
       ],
-      "listingId": "imperial-tropicals:8398035321139",
+      "listingId": "imperial-tropicals:8398035321139+9181131473203",
+      "storeSlug": "imperial-tropicals"
+    },
+    {
+      "observedAt": "2026-12-10T14:35:16.898Z",
+      "price": 59.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "49401056100659",
+          "label": "1-2” (Quarter Size) Unsexed",
+          "price": 79.99,
+          "available": false
+        },
+        {
+          "id": "48906327654707",
+          "label": "2-3\" (Silver Dollar Size) Unsexed",
+          "price": 99.99,
+          "available": false
+        },
+        {
+          "id": "45611899289907",
+          "label": "3.5\" Unsexed",
+          "price": 59.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "listingId": "imperial-tropicals:8398035321139+9181131473203",
       "storeSlug": "imperial-tropicals"
     }
   ]

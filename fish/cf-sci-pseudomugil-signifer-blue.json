@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:sci:pseudomugil-signifer:blue",
-  "commonName": "Pacific Signifier Blue Eye Rainbowfish (Tank-Bred)",
+  "commonName": "Signifer Blue-Eye (Pseudomugil signifer)",
   "scientificName": "Pseudomugil signifer",
   "listings": [
     {
@@ -8,14 +8,21 @@
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Pacific Signifier Blue Eye Rainbowfish (Pseudomugil signifer) - Tank-Bred!",
-      "lastCheckedAt": "2026-12-09T15:15:00.622Z"
+      "lastCheckedAt": "2026-12-10T14:33:36.793Z"
     },
     {
       "listingId": "shrimpy-business:9841023844642",
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Pacific Signifier Blue Eye Rainbowfish (Tank-Bred)",
-      "lastCheckedAt": "2026-12-09T15:15:41.997Z"
+      "lastCheckedAt": "2026-12-10T14:34:33.082Z"
+    },
+    {
+      "listingId": "imperial-tropicals:8398030176563",
+      "storeSlug": "imperial-tropicals",
+      "storeName": "Imperial Tropicals",
+      "commonName": "Signifer Blue-Eye (Pseudomugil signifer)",
+      "lastCheckedAt": "2026-12-10T14:35:16.898Z"
     }
   ],
   "events": [
@@ -158,6 +165,71 @@
       ],
       "listingId": "aquatic-arts:4752151814",
       "storeSlug": "aquatic-arts"
+    },
+    {
+      "observedAt": "2026-11-20T06:27:43.785Z",
+      "price": 9.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "45611867373875",
+          "label": "1-2\" Unsexed",
+          "price": 9.99,
+          "available": true
+        },
+        {
+          "id": "48906967384371",
+          "label": "1-2\" Pair (1 Male, 1 Female)",
+          "price": 24.99,
+          "available": false
+        },
+        {
+          "id": "48394857972019",
+          "label": "1-2\" Trio (1 Male, 2 Female)",
+          "price": 34.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "first-observed"
+      ],
+      "listingId": "imperial-tropicals:8398030176563",
+      "storeSlug": "imperial-tropicals"
+    },
+    {
+      "observedAt": "2026-11-23T20:56:21.598Z",
+      "price": 7.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "45611867373875",
+          "label": "1-2\" Unsexed",
+          "price": 7.99,
+          "available": true
+        },
+        {
+          "id": "48906967384371",
+          "label": "1-2\" Pair (1 Male, 1 Female)",
+          "price": 19.99,
+          "available": false
+        },
+        {
+          "id": "48394857972019",
+          "label": "1-2\" Trio (1 Male, 2 Female)",
+          "price": 29.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "listingId": "imperial-tropicals:8398030176563",
+      "storeSlug": "imperial-tropicals"
     }
   ]
 }
