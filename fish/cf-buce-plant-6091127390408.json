@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "SL-Aqua Z3 BBA Remover",
-      "lastCheckedAt": "2026-12-10T14:35:36.294Z"
+      "lastCheckedAt": "2026-12-11T15:15:11.951Z"
     },
     {
       "listingId": "glass-aqua:4964023992406",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "SL Aqua Z3 BBA Remover",
-      "lastCheckedAt": "2026-12-10T14:35:58.140Z"
+      "lastCheckedAt": "2026-12-11T15:15:33.099Z"
     }
   ],
   "events": [
@@ -56,6 +56,50 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "glass-aqua:4964023992406",
+      "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-11T15:15:11.951Z",
+      "price": 15.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "37558670917832",
+          "label": "Title",
+          "price": 15.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-10T14:35:36.294Z",
+      "listingId": "buce-plant:6091127390408",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-11T15:15:33.099Z",
+      "price": 15.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "33365011333206",
+          "label": "Title",
+          "price": 15.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-10T14:35:58.140Z",
       "listingId": "glass-aqua:4964023992406",
       "storeSlug": "glass-aqua"
     }

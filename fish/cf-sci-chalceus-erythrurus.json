@@ -8,21 +8,21 @@
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Pinktail Chalceus ( Chalceus erythrurus)",
-      "lastCheckedAt": "2026-12-10T14:34:01.503Z"
+      "lastCheckedAt": "2026-12-11T15:13:43.096Z"
     },
     {
       "listingId": "aquarium-fish:6656332038",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Pinktail Chalceus",
-      "lastCheckedAt": "2026-12-10T14:34:52.301Z"
+      "lastCheckedAt": "2026-12-11T15:14:30.692Z"
     },
     {
       "listingId": "aqua-imports:120962+38469+61722",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Yellowfin Chalceus (Chalceus erythrurus)",
-      "lastCheckedAt": "2026-12-10T14:36:47.339Z"
+      "lastCheckedAt": "2026-12-11T15:16:19.158Z"
     }
   ],
   "events": [
@@ -185,6 +185,35 @@
         "available",
         "variants"
       ],
+      "listingId": "aquarium-fish:6656332038",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-11T15:14:30.692Z",
+      "price": 35.29,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "40205311705169",
+          "label": "Small (2-3\")",
+          "price": 21.49,
+          "available": false
+        },
+        {
+          "id": "40205311737937",
+          "label": "Large (4-6\")",
+          "price": 35.29,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-10T14:34:52.301Z",
       "listingId": "aquarium-fish:6656332038",
       "storeSlug": "aquarium-fish"
     }

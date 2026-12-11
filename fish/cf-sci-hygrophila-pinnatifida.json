@@ -8,14 +8,14 @@
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Miramar Weed (Hygrophila pinnatifida), bunch",
-      "lastCheckedAt": "2026-12-10T14:33:36.793Z"
+      "lastCheckedAt": "2026-12-11T15:13:19.057Z"
     },
     {
       "listingId": "buce-plant:8478594381",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Hygrophila Pinnatifida",
-      "lastCheckedAt": "2026-12-10T14:35:36.294Z"
+      "lastCheckedAt": "2026-12-11T15:15:11.951Z"
     }
   ],
   "events": [
@@ -159,6 +159,40 @@
       "confirmedSameUntil": "2026-11-27T18:45:29.953Z",
       "listingId": "buce-plant:8478594381",
       "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-11T15:13:19.057Z",
+      "price": 5.94,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "19638756212822",
+          "label": "1 Bunch",
+          "price": 5.94,
+          "available": true
+        },
+        {
+          "id": "19638756245590",
+          "label": "2 Bunches",
+          "price": 9.34,
+          "available": true
+        },
+        {
+          "id": "19638756278358",
+          "label": "3 Bunches",
+          "price": 11.89,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-10T14:33:36.793Z",
+      "listingId": "aquatic-arts:1983787696214",
+      "storeSlug": "aquatic-arts"
     }
   ]
 }

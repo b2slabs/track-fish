@@ -8,7 +8,7 @@
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Tigerwood",
-      "lastCheckedAt": "2026-12-10T14:34:39.223Z"
+      "lastCheckedAt": "2026-12-11T15:14:18.290Z"
     }
   ],
   "events": [
@@ -35,6 +35,34 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "flip-aquatics:4574641061990",
+      "storeSlug": "flip-aquatics"
+    },
+    {
+      "observedAt": "2026-12-11T15:14:18.290Z",
+      "price": 14.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "31395904979046",
+          "label": "Small (6-8 inches)",
+          "price": 14.99,
+          "available": true
+        },
+        {
+          "id": "40234068115558",
+          "label": "Large (8-11 inches)",
+          "price": 19.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-10T14:34:39.223Z",
       "listingId": "flip-aquatics:4574641061990",
       "storeSlug": "flip-aquatics"
     }

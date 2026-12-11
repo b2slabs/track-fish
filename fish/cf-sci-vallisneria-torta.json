@@ -8,21 +8,21 @@
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Corkscrew Vallisneria (Vallisneria torta), Bunch w/Lead",
-      "lastCheckedAt": "2026-12-10T14:33:36.793Z"
+      "lastCheckedAt": "2026-12-11T15:13:19.057Z"
     },
     {
       "listingId": "imperial-tropicals:8398083916083",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Corkscrew Val (Vallisneria torta)",
-      "lastCheckedAt": "2026-12-10T14:35:16.898Z"
+      "lastCheckedAt": "2026-12-11T15:14:53.724Z"
     },
     {
       "listingId": "aqua-imports:59933",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Corkscrew Val (Vallisneria “corkscrew”)",
-      "lastCheckedAt": "2026-12-10T14:36:47.339Z"
+      "lastCheckedAt": "2026-12-11T15:16:19.158Z"
     }
   ],
   "events": [
@@ -119,6 +119,39 @@
       "confirmedSameUntil": "2026-11-28T17:26:10.509Z",
       "listingId": "imperial-tropicals:8398083916083",
       "storeSlug": "imperial-tropicals"
+    },
+    {
+      "observedAt": "2026-12-11T15:13:19.057Z",
+      "price": 5.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "12748693373014",
+          "label": "1 Bunch",
+          "price": 5.99,
+          "available": true
+        },
+        {
+          "id": "12748693405782",
+          "label": "2 Bunches",
+          "price": 8.99,
+          "available": true
+        },
+        {
+          "id": "12748693438550",
+          "label": "3 Bunches",
+          "price": 11.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-10T14:33:36.793Z",
+      "listingId": "aquatic-arts:1380680761430",
+      "storeSlug": "aquatic-arts"
     }
   ]
 }

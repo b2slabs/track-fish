@@ -8,35 +8,35 @@
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Celestial Pearl Danio AKA Galaxy Rasbora (Celestichthys margaritatus)",
-      "lastCheckedAt": "2026-12-10T14:33:36.793Z"
+      "lastCheckedAt": "2026-12-11T15:13:19.057Z"
     },
     {
       "listingId": "shrimpy-business:6715915599957",
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Celestial Pearl Danio / Galaxy Rasbora (Tank-Bred)",
-      "lastCheckedAt": "2026-12-10T14:34:33.082Z"
+      "lastCheckedAt": "2026-12-11T15:14:12.528Z"
     },
     {
       "listingId": "flip-aquatics:754845941862",
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Celestial Pearl Danio | Galaxy Rasbora",
-      "lastCheckedAt": "2026-12-10T14:34:39.223Z"
+      "lastCheckedAt": "2026-12-11T15:14:18.290Z"
     },
     {
       "listingId": "aquahuna:1709539557419+4686183170123",
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "Galaxy Rasbora / Celestial Pearl Danio (Size Large)",
-      "lastCheckedAt": "2026-12-10T14:34:14.062Z"
+      "lastCheckedAt": "2026-12-11T15:13:54.909Z"
     },
     {
       "listingId": "aqua-imports:38905",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Celestial Pearl Danio / Galaxy Rasbora (Celestichthys margaritatus)",
-      "lastCheckedAt": "2026-12-10T14:36:47.339Z"
+      "lastCheckedAt": "2026-12-11T15:16:19.158Z"
     }
   ],
   "events": [
@@ -1519,6 +1519,86 @@
       ],
       "listingId": "aquatic-arts:4737632838",
       "storeSlug": "aquatic-arts"
+    },
+    {
+      "observedAt": "2026-12-11T15:13:19.057Z",
+      "price": 15.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "12321206337622",
+          "label": "School of 3",
+          "price": 15.99,
+          "available": true
+        },
+        {
+          "id": "15497331142",
+          "label": "School of 6",
+          "price": 32.99,
+          "available": true
+        },
+        {
+          "id": "12321206501462",
+          "label": "School of 9",
+          "price": 45.99,
+          "available": true
+        },
+        {
+          "id": "15497331206",
+          "label": "School of 12",
+          "price": 55.99,
+          "available": true
+        },
+        {
+          "id": "52701504700783",
+          "label": "School of 3 (Locally Bred)",
+          "price": 29.99,
+          "available": false
+        },
+        {
+          "id": "52701504733551",
+          "label": "School of 6 (Locally Bred)",
+          "price": 55.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-10T14:33:36.793Z",
+      "listingId": "aquatic-arts:4737632838",
+      "storeSlug": "aquatic-arts"
+    },
+    {
+      "observedAt": "2026-12-11T15:14:18.290Z",
+      "price": 13.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "31439569191014",
+          "label": "Imported / 1 Fish",
+          "price": 13.99,
+          "available": true
+        },
+        {
+          "id": "47226443202662",
+          "label": "Flip Bred / 1 Fish",
+          "price": 14.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-10T14:34:39.223Z",
+      "listingId": "flip-aquatics:754845941862",
+      "storeSlug": "flip-aquatics"
     }
   ]
 }

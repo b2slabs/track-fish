@@ -8,7 +8,7 @@
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Weathered Spider Wood",
-      "lastCheckedAt": "2026-12-10T14:36:18.414Z"
+      "lastCheckedAt": "2026-12-11T15:15:52.131Z"
     }
   ],
   "events": [
@@ -47,6 +47,46 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "nu-aqua-shop:10411423760700",
+      "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-11T15:15:52.131Z",
+      "price": 14.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "53148446425404",
+          "label": "Small",
+          "price": 6.99,
+          "available": false
+        },
+        {
+          "id": "53148446458172",
+          "label": "Medium",
+          "price": 14.99,
+          "available": true
+        },
+        {
+          "id": "53148446490940",
+          "label": "Large",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "id": "53148446523708",
+          "label": "XL",
+          "price": 49.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-10T14:36:18.414Z",
       "listingId": "nu-aqua-shop:10411423760700",
       "storeSlug": "nu-aqua-shop"
     }

@@ -8,7 +8,7 @@
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Black Spiderwood",
-      "lastCheckedAt": "2026-12-10T14:36:18.414Z"
+      "lastCheckedAt": "2026-12-11T15:15:52.131Z"
     }
   ],
   "events": [
@@ -47,6 +47,45 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "nu-aqua-shop:10006355083580",
+      "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-11T15:15:52.131Z",
+      "price": 12.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "51647501304124",
+          "label": "Small",
+          "price": 12.99,
+          "available": true
+        },
+        {
+          "id": "51647501336892",
+          "label": "Medium",
+          "price": 23.99,
+          "available": true
+        },
+        {
+          "id": "51647501369660",
+          "label": "Large",
+          "price": 53.99,
+          "available": false
+        },
+        {
+          "id": "52208953229628",
+          "label": "XL",
+          "price": 83.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-10T14:36:18.414Z",
       "listingId": "nu-aqua-shop:10006355083580",
       "storeSlug": "nu-aqua-shop"
     }

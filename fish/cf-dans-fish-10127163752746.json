@@ -8,14 +8,14 @@
       "storeSlug": "dans-fish",
       "storeName": "Dan's Fish",
       "commonName": "Dwarf Giraffe Catfish",
-      "lastCheckedAt": "2026-12-10T14:36:31.455Z"
+      "lastCheckedAt": "2026-12-11T15:16:04.723Z"
     },
     {
       "listingId": "aqua-imports:61279",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Dwarf Giraffe Catfish (Notoglanidium macrostoma)",
-      "lastCheckedAt": "2026-12-10T14:36:47.339Z"
+      "lastCheckedAt": "2026-12-11T15:16:19.158Z"
     }
   ],
   "events": [
@@ -58,6 +58,28 @@
       ],
       "listingId": "aqua-imports:61279",
       "storeSlug": "aqua-imports"
+    },
+    {
+      "observedAt": "2026-12-11T15:16:04.723Z",
+      "price": 9.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "51534066057514",
+          "label": "Unsexed",
+          "price": 9.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-10T14:36:31.455Z",
+      "listingId": "dans-fish:10127163752746",
+      "storeSlug": "dans-fish"
     }
   ]
 }

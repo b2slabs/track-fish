@@ -8,21 +8,21 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Veil Tail Angelfish",
-      "lastCheckedAt": "2026-12-10T14:34:52.301Z"
+      "lastCheckedAt": "2026-12-11T15:14:30.692Z"
     },
     {
       "listingId": "imperial-tropicals:8397983711539+8547955179827",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Assorted Veil-Tail Angelfish (Pterophyllum scalare)",
-      "lastCheckedAt": "2026-12-10T14:35:16.898Z"
+      "lastCheckedAt": "2026-12-11T15:14:53.724Z"
     },
     {
       "listingId": "aqua-imports:116271",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Veiltail Angelfish (Pterophyllum scalare)",
-      "lastCheckedAt": "2026-12-10T14:36:47.339Z"
+      "lastCheckedAt": "2026-12-11T15:16:19.158Z"
     }
   ],
   "events": [
@@ -365,6 +365,47 @@
         "variants"
       ],
       "confirmedSameUntil": "2026-12-04T01:18:44.331Z",
+      "listingId": "aquarium-fish:5993627846",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-11T15:14:30.692Z",
+      "price": 25.49,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "18968669126",
+          "label": "Medium",
+          "price": 25.49,
+          "available": true
+        },
+        {
+          "id": "8657526030455",
+          "label": "Jumbo",
+          "price": 58.79,
+          "available": false
+        },
+        {
+          "id": "49066594697515",
+          "label": "Small",
+          "price": 17.59,
+          "available": false
+        },
+        {
+          "id": "49066601382187",
+          "label": "Large",
+          "price": 33.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-10T14:34:52.301Z",
       "listingId": "aquarium-fish:5993627846",
       "storeSlug": "aquarium-fish"
     }

@@ -8,28 +8,28 @@
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Blue Coral Platy (Xiphophorus maculatus)",
-      "lastCheckedAt": "2026-12-10T14:35:16.898Z"
+      "lastCheckedAt": "2026-12-11T15:14:53.724Z"
     },
     {
       "listingId": "aquatic-arts:14629026464111+14663410712943",
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Blue Coral Platy (Xiphophorus maculatus) – Tank Bred",
-      "lastCheckedAt": "2026-12-10T14:33:36.793Z"
+      "lastCheckedAt": "2026-12-11T15:13:19.057Z"
     },
     {
       "listingId": "aquarium-fish:10096158703915+10130816827691+4669037871185",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Blue Wag Platy",
-      "lastCheckedAt": "2026-12-10T14:34:52.301Z"
+      "lastCheckedAt": "2026-12-11T15:14:30.692Z"
     },
     {
       "listingId": "flip-aquatics:7391319261286+7737476677734",
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Coral Blue Platy | Xiphophorus maculatus",
-      "lastCheckedAt": "2026-12-10T14:34:39.223Z"
+      "lastCheckedAt": "2026-12-11T15:14:18.290Z"
     }
   ],
   "events": [
@@ -1457,6 +1457,52 @@
       "confirmedSameUntil": "2026-12-04T01:18:44.331Z",
       "listingId": "aquarium-fish:10096158703915+10130816827691+4669037871185",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-11T15:13:19.057Z",
+      "price": 5.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "51759067824495",
+          "label": "Trio ( 1 Male + 2 Females)",
+          "price": 16.99,
+          "available": true
+        },
+        {
+          "id": "51759067890031",
+          "label": "1 Female",
+          "price": 5.99,
+          "available": true
+        },
+        {
+          "id": "51663143731567",
+          "label": "Trio (1 Male + 2 Female)",
+          "price": 15.99,
+          "available": false
+        },
+        {
+          "id": "51663143764335",
+          "label": "1 Male",
+          "price": 6.99,
+          "available": false
+        },
+        {
+          "id": "51663143797103",
+          "label": "1 Female",
+          "price": 6.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-10T14:33:36.793Z",
+      "listingId": "aquatic-arts:14629026464111+14663410712943",
+      "storeSlug": "aquatic-arts"
     }
   ]
 }

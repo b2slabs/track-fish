@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Bacopa Caroliniana Red",
-      "lastCheckedAt": "2026-12-10T14:35:36.294Z"
+      "lastCheckedAt": "2026-12-11T15:15:11.951Z"
     },
     {
       "listingId": "aqua-imports:60047",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Bacopa caroliniana Red",
-      "lastCheckedAt": "2026-12-10T14:36:47.339Z"
+      "lastCheckedAt": "2026-12-11T15:16:19.158Z"
     }
   ],
   "events": [
@@ -89,6 +89,33 @@
         "price",
         "variants"
       ],
+      "listingId": "buce-plant:9625628173",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-11T15:15:11.951Z",
+      "price": 6.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "35885720013",
+          "label": "Lead Bunch",
+          "price": 6.99,
+          "available": true
+        },
+        {
+          "id": "12390925369425",
+          "label": "3 Bunches + 1 Free",
+          "price": 20.97,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-10T14:35:36.294Z",
       "listingId": "buce-plant:9625628173",
       "storeSlug": "buce-plant"
     }
