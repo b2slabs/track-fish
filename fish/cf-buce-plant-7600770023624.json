@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "UNS Mini Protein Skimmer",
-      "lastCheckedAt": "2026-12-11T15:15:11.951Z"
+      "lastCheckedAt": "2026-12-12T14:54:13.617Z"
     },
     {
       "listingId": "glass-aqua:6889121513558",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "UNS Mini Protein Skimmer",
-      "lastCheckedAt": "2026-12-11T15:15:33.099Z"
+      "lastCheckedAt": "2026-12-12T14:54:34.518Z"
     }
   ],
   "events": [
@@ -56,6 +56,50 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "glass-aqua:6889121513558",
+      "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-12T14:54:13.617Z",
+      "price": 114.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "42885128749256",
+          "label": "Title",
+          "price": 114.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-11T15:15:11.951Z",
+      "listingId": "buce-plant:7600770023624",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-12T14:54:34.518Z",
+      "price": 114.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "40324058677334",
+          "label": "Title",
+          "price": 114.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-11T15:15:33.099Z",
       "listingId": "glass-aqua:6889121513558",
       "storeSlug": "glass-aqua"
     }

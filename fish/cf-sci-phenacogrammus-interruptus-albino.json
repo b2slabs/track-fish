@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:sci:phenacogrammus-interruptus:albino",
-  "commonName": "Albino Congo Tetra (Phenacogrammus interruptus)",
+  "commonName": "Albino Congo Tetra",
   "scientificName": "Phenacogrammus interruptus",
   "listings": [
     {
@@ -8,14 +8,14 @@
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Albino Congo Tetra (Phenacogrammus interruptus)",
-      "lastCheckedAt": "2026-12-11T15:13:43.096Z"
+      "lastCheckedAt": "2026-12-12T14:52:44.273Z"
     },
     {
       "listingId": "global-exoticquatics:8514128052416",
       "storeSlug": "global-exoticquatics",
       "storeName": "Global Exoticquatics",
       "commonName": "Albino Congo Tetra",
-      "lastCheckedAt": "2026-12-11T15:15:46.264Z"
+      "lastCheckedAt": "2026-12-12T14:54:47.497Z"
     },
     {
       "listingId": "ck-fish-world:8760608194775",
@@ -29,7 +29,7 @@
       "storeSlug": "dans-fish",
       "storeName": "Dan's Fish",
       "commonName": "Albino Congo Tetra",
-      "lastCheckedAt": "2026-12-11T15:16:04.723Z"
+      "lastCheckedAt": "2026-12-12T14:55:05.780Z"
     },
     {
       "listingId": "aqua-imports:102341",
@@ -37,6 +37,13 @@
       "storeName": "Aqua Imports",
       "commonName": "Albino Congo Tetra (Phenacogrammus interruptus)",
       "lastCheckedAt": "2026-12-11T15:16:19.158Z"
+    },
+    {
+      "listingId": "aquatic-arts:15598739685743",
+      "storeSlug": "aquatic-arts",
+      "storeName": "Aquatic Arts",
+      "commonName": "Albino Congo Tetra (Phenacogrammus interruptus)",
+      "lastCheckedAt": "2026-12-12T14:52:20.201Z"
     }
   ],
   "events": [
@@ -185,6 +192,44 @@
       "confirmedSameUntil": "2026-11-30T22:03:47.319Z",
       "listingId": "aqua-imports:102341",
       "storeSlug": "aqua-imports"
+    },
+    {
+      "observedAt": "2026-12-12T14:52:20.201Z",
+      "price": 14.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "68582235275631",
+          "label": "School of 3 (Tank-Bred)",
+          "price": 14.99,
+          "available": true
+        },
+        {
+          "id": "68582235308399",
+          "label": "School of 6 (Tank-Bred)",
+          "price": 24.99,
+          "available": true
+        },
+        {
+          "id": "68582235341167",
+          "label": "School of 9 (Tank-Bred)",
+          "price": 34.99,
+          "available": true
+        },
+        {
+          "id": "68582235373935",
+          "label": "School of 12 (Tank-Bred)",
+          "price": 42.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "first-observed"
+      ],
+      "listingId": "aquatic-arts:15598739685743",
+      "storeSlug": "aquatic-arts"
     }
   ]
 }

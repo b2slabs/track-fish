@@ -8,14 +8,14 @@
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "UNS Controsand-Bora",
-      "lastCheckedAt": "2026-12-11T15:15:52.131Z"
+      "lastCheckedAt": "2026-12-12T14:54:53.364Z"
     },
     {
       "listingId": "buce-plant:7523825909960+7600786997448",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "UNS Controsand - Kona",
-      "lastCheckedAt": "2026-12-11T15:15:11.951Z"
+      "lastCheckedAt": "2026-12-12T14:54:13.617Z"
     }
   ],
   "events": [
@@ -132,6 +132,45 @@
       "changedFields": [
         "variants"
       ],
+      "listingId": "buce-plant:7523825909960+7600786997448",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-12T14:54:13.617Z",
+      "price": 29.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "42885157781704",
+          "label": "3L",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "id": "42885157814472",
+          "label": "8L",
+          "price": 49.99,
+          "available": false
+        },
+        {
+          "id": "42592762626248",
+          "label": "3L",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "id": "42592762659016",
+          "label": "8L",
+          "price": 49.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-11T15:15:11.951Z",
       "listingId": "buce-plant:7523825909960+7600786997448",
       "storeSlug": "buce-plant"
     }

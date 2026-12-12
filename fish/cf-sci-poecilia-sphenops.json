@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:sci:poecilia-sphenops",
-  "commonName": "Assorted Molly (Poecilia sphenops)",
+  "commonName": "Assorted Molly Package (Poecilia sphenops)",
   "scientificName": "Poecilia sphenops",
   "listings": [
     {
@@ -8,28 +8,28 @@
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Assorted Molly Package (Poecilia sphenops)",
-      "lastCheckedAt": "2026-12-11T15:14:53.724Z"
+      "lastCheckedAt": "2026-12-12T14:53:55.513Z"
     },
     {
       "listingId": "aquahuna:2180224909355+2180225957931+4202002317355",
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "Assorted Molly",
-      "lastCheckedAt": "2026-12-11T15:13:54.909Z"
+      "lastCheckedAt": "2026-12-12T14:52:56.198Z"
     },
     {
       "listingId": "aquarium-fish:10130831835435+4749755613265+6552971462+6553114438+6553129158+6553144262+9923502028+9923504780+9923505228",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Balloon Molly",
-      "lastCheckedAt": "2026-12-11T15:14:30.692Z"
+      "lastCheckedAt": "2026-12-12T14:53:32.156Z"
     },
     {
       "listingId": "ck-fish-world:8150006399191",
       "storeSlug": "ck-fish-world",
       "storeName": "CK Fish World",
       "commonName": "Balloon Molly",
-      "lastCheckedAt": "2026-12-11T15:14:04.876Z"
+      "lastCheckedAt": "2026-12-12T14:53:06.292Z"
     },
     {
       "listingId": "aqua-imports:57432",
@@ -1361,6 +1361,75 @@
         "available",
         "variants"
       ],
+      "listingId": "imperial-tropicals:8398025261363",
+      "storeSlug": "imperial-tropicals"
+    },
+    {
+      "observedAt": "2026-12-12T14:52:56.198Z",
+      "price": 5,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "30674419089451",
+          "label": "Assorted Balloon LT Molly",
+          "price": 5,
+          "available": true
+        },
+        {
+          "id": "20610414706731",
+          "label": "Assorted LT Molly",
+          "price": 4,
+          "available": false
+        },
+        {
+          "id": "20610411823147",
+          "label": "Assorted Molly",
+          "price": 3.25,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-11T15:13:54.909Z",
+      "listingId": "aquahuna:2180224909355+2180225957931+4202002317355",
+      "storeSlug": "aquahuna"
+    },
+    {
+      "observedAt": "2026-12-12T14:53:55.513Z",
+      "price": 19.98,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "45611847516467",
+          "label": "(3 Pack) 1-2\" Unsexed",
+          "price": 9.99,
+          "available": false
+        },
+        {
+          "id": "45611847582003",
+          "label": "(10 Pack) 1-2\" Unsexed",
+          "price": 29.99,
+          "available": false
+        },
+        {
+          "id": "68230851395891",
+          "label": "BOGO · (3 Pack) 1-2\" Unsexed · 6 fish",
+          "price": 19.98,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-11T15:14:53.724Z",
       "listingId": "imperial-tropicals:8398025261363",
       "storeSlug": "imperial-tropicals"
     }
