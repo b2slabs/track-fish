@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:monster-aquarium:7716252811473",
-  "commonName": "Microdevario kubotai (Neon Green Rasbora)",
+  "commonName": "Microdevario kubotai",
   "scientificName": null,
   "listings": [
     {
@@ -8,14 +8,14 @@
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Microdevario kubotai (Neon Green Rasbora)",
-      "lastCheckedAt": "2026-12-12T14:52:44.273Z"
+      "lastCheckedAt": "2026-12-12T17:09:58.507Z"
     },
     {
       "listingId": "wet-spot-tropical-fish:685418",
       "storeSlug": "wet-spot-tropical-fish",
       "storeName": "The Wet Spot Tropical Fish",
       "commonName": "Microdevario kubotai",
-      "lastCheckedAt": "2026-12-11T15:16:12.933Z"
+      "lastCheckedAt": "2026-12-12T17:11:50.540Z"
     }
   ],
   "events": [
@@ -206,6 +206,28 @@
       "confirmedSameUntil": "2026-12-06T07:40:38.773Z",
       "listingId": "monster-aquarium:7716252811473",
       "storeSlug": "monster-aquarium"
+    },
+    {
+      "observedAt": "2026-12-12T17:11:50.540Z",
+      "price": 6.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "685418",
+          "label": "Default",
+          "price": 6.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-11T15:16:12.933Z",
+      "listingId": "wet-spot-tropical-fish:685418",
+      "storeSlug": "wet-spot-tropical-fish"
     }
   ]
 }

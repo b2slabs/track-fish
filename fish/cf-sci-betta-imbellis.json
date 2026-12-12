@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:sci:betta-imbellis",
-  "commonName": "Betta Imbellis- Male",
+  "commonName": "Betta imbellis",
   "scientificName": "Betta imbellis",
   "listings": [
     {
@@ -8,21 +8,21 @@
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Betta imbellis (Betta imbellis) – Tank Bred",
-      "lastCheckedAt": "2026-12-12T14:52:20.201Z"
+      "lastCheckedAt": "2026-12-12T17:09:40.677Z"
     },
     {
       "listingId": "nu-aqua-shop:10305017643324",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Betta Imbellis- Male",
-      "lastCheckedAt": "2026-12-12T14:54:53.364Z"
+      "lastCheckedAt": "2026-12-12T17:11:34.949Z"
     },
     {
       "listingId": "wet-spot-tropical-fish:685708+685710",
       "storeSlug": "wet-spot-tropical-fish",
       "storeName": "The Wet Spot Tropical Fish",
       "commonName": "Betta imbellis",
-      "lastCheckedAt": "2026-12-11T15:16:12.933Z"
+      "lastCheckedAt": "2026-12-12T17:11:50.540Z"
     },
     {
       "listingId": "aqua-imports:68538",
@@ -454,6 +454,34 @@
       ],
       "listingId": "nu-aqua-shop:10305017643324",
       "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-12T17:11:50.540Z",
+      "price": 9.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "685708",
+          "label": "Default",
+          "price": 9.99,
+          "available": true
+        },
+        {
+          "id": "685710",
+          "label": "Default",
+          "price": 6.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-11T15:16:12.933Z",
+      "listingId": "wet-spot-tropical-fish:685708+685710",
+      "storeSlug": "wet-spot-tropical-fish"
     }
   ]
 }
