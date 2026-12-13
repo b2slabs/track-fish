@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:sci:phractocephalus-hemioliopterus",
-  "commonName": "Redtail Catfish",
+  "commonName": "Redtail Catfish (Phractocephalus hemioliopterus)",
   "scientificName": "Phractocephalus hemioliopterus",
   "listings": [
     {
@@ -8,21 +8,21 @@
       "storeSlug": "global-exoticquatics",
       "storeName": "Global Exoticquatics",
       "commonName": "Redtail Catfish",
-      "lastCheckedAt": "2026-12-12T20:02:51.092Z"
+      "lastCheckedAt": "2026-12-13T13:35:14.286Z"
     },
     {
       "listingId": "monster-aquarium:6966805332177+7014188646609",
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Redtail Catfish (Phractocephalus hemioliopterus)",
-      "lastCheckedAt": "2026-12-12T20:00:38.940Z"
+      "lastCheckedAt": "2026-12-13T13:33:01.114Z"
     },
     {
       "listingId": "aqua-imports:39381",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Redtail Catfish (Phractocephalus hemioliopterus)",
-      "lastCheckedAt": "2026-12-11T15:16:19.158Z"
+      "lastCheckedAt": "2026-12-13T13:35:50.614Z"
     }
   ],
   "events": [
@@ -157,6 +157,45 @@
       ],
       "listingId": "aqua-imports:39381",
       "storeSlug": "aqua-imports"
+    },
+    {
+      "observedAt": "2026-12-13T13:33:01.114Z",
+      "price": 30.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "41001044410577",
+          "label": "5-6\"",
+          "price": 299,
+          "available": false
+        },
+        {
+          "id": "40847504113873",
+          "label": "2\"-2.5”",
+          "price": 25,
+          "available": false
+        },
+        {
+          "id": "41405834264785",
+          "label": "3\"",
+          "price": 30.99,
+          "available": true
+        },
+        {
+          "id": "41890419671249",
+          "label": "4\"-5\"",
+          "price": 44.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-12T20:00:38.940Z",
+      "listingId": "monster-aquarium:6966805332177+7014188646609",
+      "storeSlug": "monster-aquarium"
     }
   ]
 }

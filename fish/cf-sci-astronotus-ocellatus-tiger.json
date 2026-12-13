@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:sci:astronotus-ocellatus:tiger",
-  "commonName": "Tiger Oscar (Astronotus ocellatus)",
+  "commonName": "Nemo Tiger Oscar (Astronotus ocellatus)",
   "scientificName": "Astronotus ocellatus",
   "listings": [
     {
@@ -8,35 +8,35 @@
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Short Body Tiger Oscar (Astronotus ocellatus)",
-      "lastCheckedAt": "2026-12-12T20:00:38.940Z"
+      "lastCheckedAt": "2026-12-13T13:33:01.114Z"
     },
     {
       "listingId": "aquarium-fish:5951733062",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Tiger Oscar",
-      "lastCheckedAt": "2026-12-12T20:01:30.855Z"
+      "lastCheckedAt": "2026-12-13T13:33:53.716Z"
     },
     {
       "listingId": "imperial-tropicals:8398037483827",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Tiger Oscar (Astronotus ocellatus)",
-      "lastCheckedAt": "2026-12-12T20:01:55.660Z"
+      "lastCheckedAt": "2026-12-13T13:34:18.616Z"
     },
     {
       "listingId": "aquatic-arts:4508614099030",
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Tiger Oscar (Astronotus ocellatus), Tank-Bred",
-      "lastCheckedAt": "2026-12-12T20:00:12.519Z"
+      "lastCheckedAt": "2026-12-13T13:32:35.141Z"
     },
     {
       "listingId": "aqua-imports:130298",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Nemo Tiger Oscar (Astronotus ocellatus)",
-      "lastCheckedAt": "2026-12-11T15:16:19.158Z"
+      "lastCheckedAt": "2026-12-13T13:35:50.614Z"
     }
   ],
   "events": [
@@ -311,6 +311,34 @@
         "price",
         "variants"
       ],
+      "listingId": "aquarium-fish:5951733062",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-13T13:33:53.716Z",
+      "price": 23.79,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "44878033289515",
+          "label": "Small (1.5-2\")",
+          "price": 15.29,
+          "available": false
+        },
+        {
+          "id": "44878033322283",
+          "label": "Medium (2-3\")",
+          "price": 23.79,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-12T20:01:30.855Z",
       "listingId": "aquarium-fish:5951733062",
       "storeSlug": "aquarium-fish"
     }

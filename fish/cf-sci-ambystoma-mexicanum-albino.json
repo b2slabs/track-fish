@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:sci:ambystoma-mexicanum:albino",
-  "commonName": "GFP Albino Axolotl",
+  "commonName": "Albino Axolotl (Ambystoma mexicanum)",
   "scientificName": "Ambystoma mexicanum",
   "listings": [
     {
@@ -8,21 +8,21 @@
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Albino Axolotl (Ambystoma mexicanum)",
-      "lastCheckedAt": "2026-12-12T20:00:38.940Z"
+      "lastCheckedAt": "2026-12-13T13:33:01.114Z"
     },
     {
       "listingId": "shrimpy-business:10508672991522",
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "GFP Albino Axolotl",
-      "lastCheckedAt": "2026-12-12T20:01:11.104Z"
+      "lastCheckedAt": "2026-12-13T13:33:33.858Z"
     },
     {
       "listingId": "aqua-imports:120560",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Albino Axolotl (Ambystoma mexicanum)",
-      "lastCheckedAt": "2026-12-11T15:16:19.158Z"
+      "lastCheckedAt": "2026-12-13T13:35:50.614Z"
     }
   ],
   "events": [
@@ -367,6 +367,28 @@
       "confirmedSameUntil": "2026-12-06T07:41:11.027Z",
       "listingId": "shrimpy-business:10508672991522",
       "storeSlug": "shrimpy-business"
+    },
+    {
+      "observedAt": "2026-12-13T13:35:50.614Z",
+      "price": 64.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "120560",
+          "label": "Default",
+          "price": 64.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-11T15:16:19.158Z",
+      "listingId": "aqua-imports:120560",
+      "storeSlug": "aqua-imports"
     }
   ]
 }

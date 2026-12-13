@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:sci:anubias-heterophylla",
-  "commonName": "Anubias Congensis",
+  "commonName": "Anubias Lanceolata (Anubias heterophylla ‘Lanceolata’)",
   "scientificName": "Anubias heterophylla",
   "listings": [
     {
@@ -8,14 +8,14 @@
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Anubias Lanceolata",
-      "lastCheckedAt": "2026-12-12T20:00:12.519Z"
+      "lastCheckedAt": "2026-12-13T13:32:35.141Z"
     },
     {
       "listingId": "aqua-imports:59917",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Anubias Lanceolata (Anubias heterophylla ‘Lanceolata’)",
-      "lastCheckedAt": "2026-12-11T15:16:19.158Z"
+      "lastCheckedAt": "2026-12-13T13:35:50.614Z"
     },
     {
       "listingId": "daku-aquatics:9074820939994",
@@ -29,7 +29,7 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Anubias Congensis",
-      "lastCheckedAt": "2026-12-12T20:02:15.133Z"
+      "lastCheckedAt": "2026-12-13T13:34:37.997Z"
     }
   ],
   "events": [
@@ -727,6 +727,45 @@
       "confirmedSameUntil": "2026-12-09T15:16:27.325Z",
       "listingId": "buce-plant:1380088283217+3192627134545+7720155807944+8478835469+8844061261",
       "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-13T13:32:35.141Z",
+      "price": 11.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "31322532184150",
+          "label": "1 Plant",
+          "price": 11.99,
+          "available": true
+        },
+        {
+          "id": "31322532216918",
+          "label": "2 Plants",
+          "price": 22.99,
+          "available": true
+        },
+        {
+          "id": "31322532249686",
+          "label": "3 Plants",
+          "price": 32.99,
+          "available": false
+        },
+        {
+          "id": "32772195909718",
+          "label": "Anubias Congensis (Anubias heterophylla), bare root",
+          "price": 6.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-12T20:00:12.519Z",
+      "listingId": "aquatic-arts:4383440732246+4756820918358",
+      "storeSlug": "aquatic-arts"
     }
   ]
 }

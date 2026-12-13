@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:sci:cichla-temensis",
-  "commonName": "Temensis Peacock Bass",
+  "commonName": "Temensis Peacock Bass (Cichla temensis)",
   "scientificName": "Cichla temensis",
   "listings": [
     {
@@ -8,21 +8,21 @@
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Temensis Peacock Bass (Cichla temensis)",
-      "lastCheckedAt": "2026-12-12T20:00:38.940Z"
+      "lastCheckedAt": "2026-12-13T13:33:01.114Z"
     },
     {
       "listingId": "global-exoticquatics:8663030005952",
       "storeSlug": "global-exoticquatics",
       "storeName": "Global Exoticquatics",
       "commonName": "Temensis Peacock Bass",
-      "lastCheckedAt": "2026-12-12T20:02:51.092Z"
+      "lastCheckedAt": "2026-12-13T13:35:14.286Z"
     },
     {
       "listingId": "aqua-imports:37858+42963",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Temensis Peacock Bass (Cichla temensis)",
-      "lastCheckedAt": "2026-12-11T15:16:19.158Z"
+      "lastCheckedAt": "2026-12-13T13:35:50.614Z"
     }
   ],
   "events": [
@@ -118,6 +118,34 @@
       ],
       "listingId": "aqua-imports:37858+42963",
       "storeSlug": "aqua-imports"
+    },
+    {
+      "observedAt": "2026-12-13T13:33:01.114Z",
+      "price": 49.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "42696026226897",
+          "label": "3-4”",
+          "price": 49.99,
+          "available": false
+        },
+        {
+          "id": "41537328775377",
+          "label": "8-9”",
+          "price": 219.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-12T20:00:38.940Z",
+      "listingId": "monster-aquarium:7241458057425",
+      "storeSlug": "monster-aquarium"
     }
   ]
 }
