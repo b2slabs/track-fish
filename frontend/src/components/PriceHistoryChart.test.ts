@@ -11,30 +11,7 @@ import {
   type StoreMeta,
   type VariantPoint,
 } from './PriceHistoryChart';
-import { singlePointStubPath } from './price-history-chart-geometry';
 import type { HistoryEvent } from '@/types/data';
-
-// Issue #89: a run with exactly one point must render using the same
-// "line-style marker" visual language as a multi-point run's connected
-// step-line (color, dash pattern, stroke width) rather than a lone dot with
-// no line-like geometry at all. `singlePointStubPath` is the pure geometry
-// behind that marker: a short horizontal stub centered on the point, drawn
-// as an SVG path `d` string so it can share the exact same <path> stroke
-// styling (color/dash/width) multi-point runs already use.
-describe('singlePointStubPath', () => {
-  it('centers a horizontal stub of the given half-width on the point', () => {
-    const d = singlePointStubPath(100, 50, 8);
-    expect(d).toBe('M 92 50 H 108');
-  });
-
-  it('defaults to a small, non-zero half-width when none is given', () => {
-    const d = singlePointStubPath(100, 50);
-    // Must not collapse to a zero-length path (an `M` with no draw command is
-    // invisible — that's exactly the "renders as a dot, not a line" bug).
-    expect(d).not.toBe('M 100 50');
-    expect(d).toMatch(/^M -?\d+(\.\d+)? 50 H -?\d+(\.\d+)?$/);
-  });
-});
 
 function makeEvent(overrides: Partial<HistoryEvent> = {}): HistoryEvent {
   return {
@@ -306,14 +283,9 @@ describe('computeVariantLines — trailing outOfStockSegments (issue #103)', () 
     expect(start.timestamp).toBe(new Date('2026-11-20T00:00:00Z').getTime());
     expect(end.timestamp).toBe(new Date('2026-11-26T00:00:00Z').getTime());
     expect(end.price).toBe(10); // flat at the last real price
-    // Regression (user report, NU Aqua Shop / Gastrodermus hastatus): this
-    // run has exactly one real point, so `LinesOverlay` would otherwise draw
-    // issue #89's symmetric single-point stub centered on it AND the gray
-    // segment's line starting from it, double-drawing a short line right on
-    // top of the stub's own right half -- visually a stray line crossing
-    // the point. The segment's start identifying the exact same point as
-    // the lone point in `runs[0]` is what `LinesOverlay` keys off of to
-    // skip the redundant stub in that case.
+    // The gray out-of-stock segment's start is the same point as the lone
+    // point in `runs[0]` -- a single-point run renders as just that point
+    // marker, with the gray segment supplying the only line geometry.
     expect(start.key).toBe(line.runs[0][0].key);
   });
 

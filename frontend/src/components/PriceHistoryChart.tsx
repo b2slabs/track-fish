@@ -3,7 +3,6 @@ import type { MouseEvent as ReactMouseEvent, RefObject } from 'react';
 import { CartesianGrid, Line, LineChart, ResponsiveContainer, XAxis, YAxis } from 'recharts';
 import { formatDateTime, formatPrice, normalizeVariantLabel } from '@/lib/format';
 import type { HistoryEvent } from '@/types/data';
-import { singlePointStubPath } from './price-history-chart-geometry';
 
 /**
  * Per-variant price history chart (issue #75) — replaces the median-per-Store
@@ -681,11 +680,8 @@ function LineSwatch({ color, dash }: { color: string; dash?: string }) {
  * independent schedules, so a single shared x-axis dataset would force
  * spurious breaks into a line at every *other* line's observation time, not
  * just its own). A run of exactly one point (nothing to connect it to,
- * isolated on both sides by a gap) renders as a short line-style stub (see
- * `singlePointStubPath`, issue #89) plus the usual point marker, rather than
- * either a zero-length path or a lone dot with no line-like styling — same
- * color/dash/width as a multi-point run, so point count alone never reads
- * as a different line style.
+ * isolated on both sides by a gap) renders as a lone point marker with no
+ * line segment.
  */
 function LinesOverlay({
   lines,
@@ -701,14 +697,6 @@ function LinesOverlay({
   return (
     <svg className="pointer-events-none absolute inset-0 h-full w-full" aria-hidden="true">
       {lines.map((line) => {
-        // Issue #111: a single-point run's symmetric stub (issue #89) would
-        // double-draw a short second line on top of a gray
-        // `outOfStockSegments` connector that touches that same point (on
-        // either side) — the gray line already carries the "this is a
-        // line, not a dot" signal in that case, so the stub is skipped.
-        const graySegmentPointKeys = new Set(
-          line.outOfStockSegments.flatMap(([a, b]) => [a.key, b.key]),
-        );
         // A segment's end point only needs its own marker drawn here when
         // it's NOT already part of a real run (true for every mid-stream
         // connector, whose both ends belong to adjacent runs already
@@ -721,35 +709,20 @@ function LinesOverlay({
             {line.runs.map((run, runIdx) => {
               if (run.length === 0) return null;
               if (run.length === 1) {
-                // Issue #89: isolated on both sides by a gap, so there's no
-                // neighboring point to draw a real step to — but it still
-                // needs to read as "this Store's line", not a plain dot, so
-                // it gets the same short line-style stub + point marker a
-                // multi-point run's own points are drawn with below.
-                const touchesGraySegment = graySegmentPointKeys.has(run[0].key);
+                // Isolated on both sides by a gap, so there's no neighboring
+                // point to draw a real step to — just the point marker.
                 const { cx, cy } = pointXY(rect, domain, run[0]);
                 const isHovered = run[0].key === hoveredKey;
                 return (
-                  <g key={`${line.key}-${runIdx}`}>
-                    {!touchesGraySegment && (
-                      <path
-                        d={singlePointStubPath(cx, cy)}
-                        fill="none"
-                        stroke={line.color}
-                        strokeWidth={LINE_WIDTH}
-                        strokeDasharray={line.dash}
-                        strokeLinecap="round"
-                      />
-                    )}
-                    <circle
-                      cx={cx}
-                      cy={cy}
-                      r={isHovered ? POINT_RADIUS_HOVERED : POINT_RADIUS}
-                      fill={line.color}
-                      stroke="var(--color-background, #fff)"
-                      strokeWidth={POINT_RING_WIDTH}
-                    />
-                  </g>
+                  <circle
+                    key={`${line.key}-${runIdx}`}
+                    cx={cx}
+                    cy={cy}
+                    r={isHovered ? POINT_RADIUS_HOVERED : POINT_RADIUS}
+                    fill={line.color}
+                    stroke="var(--color-background, #fff)"
+                    strokeWidth={POINT_RING_WIDTH}
+                  />
                 );
               }
               return (
