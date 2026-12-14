@@ -8,14 +8,14 @@
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Pseudotropheus polit",
-      "lastCheckedAt": "2026-12-13T13:34:18.616Z"
+      "lastCheckedAt": "2026-12-14T14:14:55.834Z"
     },
     {
       "listingId": "wet-spot-tropical-fish:680185",
       "storeSlug": "wet-spot-tropical-fish",
       "storeName": "The Wet Spot Tropical Fish",
       "commonName": "Pseudotropheus polit",
-      "lastCheckedAt": "2026-12-13T13:35:43.386Z"
+      "lastCheckedAt": "2026-12-14T14:16:01.484Z"
     }
   ],
   "events": [
@@ -76,6 +76,45 @@
       ],
       "listingId": "wet-spot-tropical-fish:680185",
       "storeSlug": "wet-spot-tropical-fish"
+    },
+    {
+      "observedAt": "2026-12-14T14:14:55.834Z",
+      "price": 14.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "45612032295219",
+          "label": "1-2” Unsexed",
+          "price": 14.99,
+          "available": true
+        },
+        {
+          "id": "53364308181299",
+          "label": "2-3” Unsexed",
+          "price": 19.99,
+          "available": true
+        },
+        {
+          "id": "51770227818803",
+          "label": "2-3\" Male",
+          "price": 29.99,
+          "available": false
+        },
+        {
+          "id": "51770227851571",
+          "label": "3-4\" Male",
+          "price": 39.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-13T13:34:18.616Z",
+      "listingId": "imperial-tropicals:8398072250675",
+      "storeSlug": "imperial-tropicals"
     }
   ]
 }

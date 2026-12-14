@@ -4,18 +4,11 @@
   "scientificName": null,
   "listings": [
     {
-      "listingId": "nationwide-aquatics-usa:15432305049753",
-      "storeSlug": "nationwide-aquatics-usa",
-      "storeName": "Nationwide Aquatics USA",
-      "commonName": "Polypterus retropinnis",
-      "lastCheckedAt": "2026-12-13T13:33:30.704Z"
-    },
-    {
       "listingId": "wet-spot-tropical-fish:687779",
       "storeSlug": "wet-spot-tropical-fish",
       "storeName": "The Wet Spot Tropical Fish",
       "commonName": "Polypterus retropinnis",
-      "lastCheckedAt": "2026-12-13T13:35:43.386Z"
+      "lastCheckedAt": "2026-12-14T14:16:01.484Z"
     },
     {
       "listingId": "nationwide-aquatics-usa:15400253587609",
@@ -23,6 +16,13 @@
       "storeName": "Nationwide Aquatics USA",
       "commonName": "4 pack of polypterus retropinnis",
       "lastCheckedAt": "2026-10-17T04:00:00.000Z"
+    },
+    {
+      "listingId": "nationwide-aquatics-usa:15432305049753+15589173526681",
+      "storeSlug": "nationwide-aquatics-usa",
+      "storeName": "Nationwide Aquatics USA",
+      "commonName": "Polypterus retropinnis",
+      "lastCheckedAt": "2026-12-14T14:14:19.528Z"
     }
   ],
   "events": [
@@ -63,7 +63,7 @@
       "changedFields": [
         "first-observed"
       ],
-      "listingId": "nationwide-aquatics-usa:15432305049753",
+      "listingId": "nationwide-aquatics-usa:15432305049753+15589173526681",
       "storeSlug": "nationwide-aquatics-usa"
     },
     {
@@ -85,6 +85,32 @@
       ],
       "listingId": "wet-spot-tropical-fish:687779",
       "storeSlug": "wet-spot-tropical-fish"
+    },
+    {
+      "observedAt": "2026-12-14T14:14:19.528Z",
+      "price": 70,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "68403438878873",
+          "label": "Polypterus retropinnis 2 pack",
+          "price": 120,
+          "available": true
+        },
+        {
+          "id": "67727688597657",
+          "label": "Polypterus retropinnis",
+          "price": 70,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "listingId": "nationwide-aquatics-usa:15432305049753+15589173526681",
+      "storeSlug": "nationwide-aquatics-usa"
     }
   ]
 }
