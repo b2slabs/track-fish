@@ -8,7 +8,7 @@
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Hikari PraziPro",
-      "lastCheckedAt": "2026-12-14T14:15:44.186Z"
+      "lastCheckedAt": "2026-12-15T19:42:27.290Z"
     }
   ],
   "events": [
@@ -41,6 +41,39 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "nu-aqua-shop:10110867341628",
+      "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-15T19:42:27.290Z",
+      "price": 4.79,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "51954481627452",
+          "label": "4oz",
+          "price": 15.49,
+          "available": true
+        },
+        {
+          "id": "51954481660220",
+          "label": "1oz",
+          "price": 4.79,
+          "available": true
+        },
+        {
+          "id": "52414330896700",
+          "label": "16oz",
+          "price": 39.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-14T14:15:44.186Z",
       "listingId": "nu-aqua-shop:10110867341628",
       "storeSlug": "nu-aqua-shop"
     }

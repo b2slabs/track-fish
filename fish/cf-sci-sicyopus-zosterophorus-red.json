@@ -8,14 +8,14 @@
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Red Belted Goby (Sicyopus zosterophorus)",
-      "lastCheckedAt": "2026-12-14T14:13:37.383Z"
+      "lastCheckedAt": "2026-12-15T19:39:04.408Z"
     },
     {
       "listingId": "shrimpy-business:9837744226594",
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Red Belted Goby",
-      "lastCheckedAt": "2026-12-14T14:14:21.918Z"
+      "lastCheckedAt": "2026-12-15T19:40:15.094Z"
     }
   ],
   "events": [
@@ -1200,6 +1200,45 @@
       "changedFields": [
         "variants"
       ],
+      "listingId": "shrimpy-business:9837744226594",
+      "storeSlug": "shrimpy-business"
+    },
+    {
+      "observedAt": "2026-12-15T19:40:15.094Z",
+      "price": 15.5,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "50283770839330",
+          "label": "1 Fish",
+          "price": 15.5,
+          "available": true
+        },
+        {
+          "id": "50283770872098",
+          "label": "3 Fish",
+          "price": 41.95,
+          "available": false
+        },
+        {
+          "id": "51662836728098",
+          "label": "6 Fish",
+          "price": 78.95,
+          "available": false
+        },
+        {
+          "id": "51662836760866",
+          "label": "12 Fish",
+          "price": 148.95,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-14T14:14:21.918Z",
       "listingId": "shrimpy-business:9837744226594",
       "storeSlug": "shrimpy-business"
     }

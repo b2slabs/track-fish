@@ -7,15 +7,15 @@
       "listingId": "imperial-tropicals:8398121402675",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
-      "commonName": "Festivum/Flag Cichlid (Mesonauta insignis)",
-      "lastCheckedAt": "2026-12-14T14:14:55.834Z"
+      "commonName": "Orinoco Festivum (Mesonauta insignis)",
+      "lastCheckedAt": "2026-12-15T19:41:10.220Z"
     },
     {
       "listingId": "aqua-imports:44118",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Insignis Festivum Cichlid (Mesonauta insignis)",
-      "lastCheckedAt": "2026-12-14T14:16:07.010Z"
+      "lastCheckedAt": "2026-12-15T19:43:03.599Z"
     },
     {
       "listingId": "nationwide-aquatics-usa:8617495298201",
@@ -341,6 +341,73 @@
       "confirmedSameUntil": "2026-12-11T15:14:53.724Z",
       "listingId": "imperial-tropicals:8398121402675",
       "storeSlug": "imperial-tropicals"
+    },
+    {
+      "observedAt": "2026-12-15T19:41:10.220Z",
+      "price": 14.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "45612156322099",
+          "label": "1-2\" Unsexed F1 Tank Raised",
+          "price": 14.99,
+          "available": true
+        },
+        {
+          "id": "53136936927539",
+          "label": "2-3\" Unsexed F1 Tank Raised",
+          "price": 19.99,
+          "available": false
+        },
+        {
+          "id": "49112899977523",
+          "label": "1-2\" Unsexed WILD – El Cruce",
+          "price": 14.99,
+          "available": true
+        },
+        {
+          "id": "49712179609907",
+          "label": "2-3\" Unsexed WILD – El Cruce",
+          "price": 24.99,
+          "available": true
+        },
+        {
+          "id": "49712222110003",
+          "label": "3-4\" Unsexed WILD – El Cruce",
+          "price": 34.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-14T14:14:55.834Z",
+      "listingId": "imperial-tropicals:8398121402675",
+      "storeSlug": "imperial-tropicals"
+    },
+    {
+      "observedAt": "2026-12-15T19:43:03.599Z",
+      "price": 14.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "44118",
+          "label": "Default",
+          "price": 14.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-14T14:16:07.010Z",
+      "listingId": "aqua-imports:44118",
+      "storeSlug": "aqua-imports"
     }
   ]
 }

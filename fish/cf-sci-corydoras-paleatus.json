@@ -8,70 +8,70 @@
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "Paleatus Cory",
-      "lastCheckedAt": "2026-12-14T14:14:06.946Z"
+      "lastCheckedAt": "2026-12-15T19:39:51.599Z"
     },
     {
       "listingId": "aquarium-fish:6319116166+9178977141035",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Paleatus Cory",
-      "lastCheckedAt": "2026-12-14T14:14:36.844Z"
+      "lastCheckedAt": "2026-12-15T19:40:39.638Z"
     },
     {
       "listingId": "flip-aquatics:6596834820198",
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Peppered Cory | Corydoras Paleatus",
-      "lastCheckedAt": "2026-12-14T14:14:26.742Z"
+      "lastCheckedAt": "2026-12-15T19:40:23.191Z"
     },
     {
       "listingId": "wet-spot-tropical-fish:682641+682644+682646+755745+755747",
       "storeSlug": "wet-spot-tropical-fish",
       "storeName": "The Wet Spot Tropical Fish",
       "commonName": "Corydoras paleatus",
-      "lastCheckedAt": "2026-12-14T14:16:01.484Z"
+      "lastCheckedAt": "2026-12-15T19:42:54.621Z"
     },
     {
       "listingId": "aqua-imports:56892",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Peppered Cory (Hoplisoma paleatus)",
-      "lastCheckedAt": "2026-12-14T14:16:07.010Z"
+      "lastCheckedAt": "2026-12-15T19:43:03.599Z"
     },
     {
       "listingId": "ck-fish-world:8149573533911",
       "storeSlug": "ck-fish-world",
       "storeName": "CK Fish World",
       "commonName": "Peppered Cory",
-      "lastCheckedAt": "2026-12-14T14:14:15.341Z"
+      "lastCheckedAt": "2026-12-15T19:40:04.874Z"
     },
     {
       "listingId": "shrimpy-business:9377565901090",
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Peppered Corydoras (Tank-Bred)",
-      "lastCheckedAt": "2026-12-14T14:14:21.918Z"
+      "lastCheckedAt": "2026-12-15T19:40:15.094Z"
     },
     {
       "listingId": "global-exoticquatics:10284469747904",
       "storeSlug": "global-exoticquatics",
       "storeName": "Global Exoticquatics",
       "commonName": "Peppered Cory",
-      "lastCheckedAt": "2026-12-14T14:15:39.065Z"
+      "lastCheckedAt": "2026-12-15T19:42:19.434Z"
     },
     {
       "listingId": "dans-fish:10127136031018",
       "storeSlug": "dans-fish",
       "storeName": "Dan's Fish",
       "commonName": "Peppered Cory",
-      "lastCheckedAt": "2026-12-14T14:15:54.636Z"
+      "lastCheckedAt": "2026-12-15T19:42:43.824Z"
     },
     {
       "listingId": "imperial-tropicals:8398017921331",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Peppered Cory (Hoplisoma paleatus)",
-      "lastCheckedAt": "2026-12-14T14:14:55.834Z"
+      "lastCheckedAt": "2026-12-15T19:41:10.220Z"
     }
   ],
   "events": [
@@ -1588,6 +1588,74 @@
       "confirmedSameUntil": "2026-12-10T14:34:52.301Z",
       "listingId": "aquarium-fish:6319116166+9178977141035",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-15T19:40:39.638Z",
+      "price": 5.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "48413719953707",
+          "label": "Paleatus Cory (Gang of 3)",
+          "price": 15.59,
+          "available": false
+        },
+        {
+          "id": "51437703233835",
+          "label": "Paleatus Cory",
+          "price": 5.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-14T14:14:36.844Z",
+      "listingId": "aquarium-fish:6319116166+9178977141035",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-15T19:41:10.220Z",
+      "price": 14.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "45611825627443",
+          "label": "(3 Pack) 1-2\" Unsexed",
+          "price": 14.99,
+          "available": true
+        },
+        {
+          "id": "49636908925235",
+          "label": "(6 Pack) 1-2\" Unsexed",
+          "price": 24.99,
+          "available": false
+        },
+        {
+          "id": "52982331736371",
+          "label": "(3 Pack) 2-3\" Unsexed",
+          "price": 24.99,
+          "available": false
+        },
+        {
+          "id": "52982337667379",
+          "label": "(6 Pack) 2-3\" Unsexed",
+          "price": 44.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-14T14:14:55.834Z",
+      "listingId": "imperial-tropicals:8398017921331",
+      "storeSlug": "imperial-tropicals"
     }
   ]
 }

@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Cabomba Piauhyensis Red",
-      "lastCheckedAt": "2026-12-14T14:15:11.190Z"
+      "lastCheckedAt": "2026-12-15T19:41:34.329Z"
     },
     {
       "listingId": "glass-aqua:6644272431190",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Cabomba Piauhyensis Red",
-      "lastCheckedAt": "2026-12-14T14:15:28.108Z"
+      "lastCheckedAt": "2026-12-15T19:42:01.957Z"
     }
   ],
   "events": [
@@ -208,6 +208,56 @@
         "variants"
       ],
       "confirmedSameUntil": "2026-12-09T15:16:43.300Z",
+      "listingId": "glass-aqua:6644272431190",
+      "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-15T19:41:34.329Z",
+      "price": 9.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "3734955196456",
+          "label": "Lead Bunch",
+          "price": 9.99,
+          "available": false
+        },
+        {
+          "id": "12397025755217",
+          "label": "3 Bunches + 1 Free",
+          "price": 29.97,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-14T14:15:11.190Z",
+      "listingId": "buce-plant:435835928616",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-15T19:42:01.957Z",
+      "price": 9.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "39575564877910",
+          "label": "Title",
+          "price": 9.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-14T14:15:28.108Z",
       "listingId": "glass-aqua:6644272431190",
       "storeSlug": "glass-aqua"
     }

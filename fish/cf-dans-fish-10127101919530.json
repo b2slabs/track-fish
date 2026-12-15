@@ -8,7 +8,7 @@
       "storeSlug": "dans-fish",
       "storeName": "Dan's Fish",
       "commonName": "Notho rubripinnis 'Mbezi'",
-      "lastCheckedAt": "2026-12-14T14:15:54.636Z"
+      "lastCheckedAt": "2026-12-15T19:42:43.824Z"
     }
   ],
   "events": [
@@ -41,6 +41,40 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "dans-fish:10127101919530",
+      "storeSlug": "dans-fish"
+    },
+    {
+      "observedAt": "2026-12-15T19:42:43.824Z",
+      "price": 24.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "51533885964586",
+          "label": "Unsexed",
+          "price": 24.99,
+          "available": false
+        },
+        {
+          "id": "51533885997354",
+          "label": "Male",
+          "price": 24.99,
+          "available": true
+        },
+        {
+          "id": "51533886030122",
+          "label": "Female",
+          "price": 24.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-14T14:15:54.636Z",
       "listingId": "dans-fish:10127101919530",
       "storeSlug": "dans-fish"
     }
