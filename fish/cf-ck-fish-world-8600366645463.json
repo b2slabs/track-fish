@@ -8,21 +8,21 @@
       "storeSlug": "ck-fish-world",
       "storeName": "CK Fish World",
       "commonName": "Seiryu Stone",
-      "lastCheckedAt": "2026-12-15T19:40:04.874Z"
+      "lastCheckedAt": "2026-12-16T00:42:06.546Z"
     },
     {
       "listingId": "flip-aquatics:295630340136",
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Seiryu Stone",
-      "lastCheckedAt": "2026-12-15T19:40:23.191Z"
+      "lastCheckedAt": "2026-12-16T00:42:25.347Z"
     },
     {
       "listingId": "glass-aqua:11222905351",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Seiryu Stone",
-      "lastCheckedAt": "2026-12-15T19:42:01.957Z"
+      "lastCheckedAt": "2026-12-16T00:44:10.362Z"
     }
   ],
   "events": [
@@ -137,6 +137,46 @@
       "confirmedSameUntil": "2026-12-14T14:14:26.742Z",
       "listingId": "flip-aquatics:295630340136",
       "storeSlug": "flip-aquatics"
+    },
+    {
+      "observedAt": "2026-12-16T00:44:10.362Z",
+      "price": 33.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "52195625351",
+          "label": "5LB",
+          "price": 18.99,
+          "available": false
+        },
+        {
+          "id": "52195625415",
+          "label": "10LB",
+          "price": 33.99,
+          "available": true
+        },
+        {
+          "id": "52195625543",
+          "label": "20LB",
+          "price": 69.99,
+          "available": true
+        },
+        {
+          "id": "52195625607",
+          "label": "30LB",
+          "price": 89.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-15T19:42:01.957Z",
+      "listingId": "glass-aqua:11222905351",
+      "storeSlug": "glass-aqua"
     }
   ]
 }

@@ -8,7 +8,7 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Gobi Desert Stone",
-      "lastCheckedAt": "2026-12-15T19:41:34.329Z"
+      "lastCheckedAt": "2026-12-16T00:43:41.119Z"
     }
   ],
   "events": [
@@ -47,6 +47,46 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "buce-plant:3162252181585",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-16T00:43:41.119Z",
+      "price": 17.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "43023890219208",
+          "label": "5LB",
+          "price": 17.99,
+          "available": true
+        },
+        {
+          "id": "23779606102097",
+          "label": "10LB",
+          "price": 32.99,
+          "available": true
+        },
+        {
+          "id": "23779606134865",
+          "label": "20LB",
+          "price": 53.99,
+          "available": true
+        },
+        {
+          "id": "23779606167633",
+          "label": "30LB",
+          "price": 76.49,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-15T19:41:34.329Z",
       "listingId": "buce-plant:3162252181585",
       "storeSlug": "buce-plant"
     }
