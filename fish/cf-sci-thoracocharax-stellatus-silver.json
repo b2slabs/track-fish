@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:sci:thoracocharax-stellatus:silver",
-  "commonName": "Silver Hatchetfish (Thoracocharax stellatus)",
+  "commonName": "Spotfin Silver Hatchet (Thoracocharax stellatus)",
   "scientificName": "Thoracocharax stellatus",
   "listings": [
     {
@@ -8,14 +8,14 @@
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Spotfin Silver Hatchet (Thoracocharax stellatus)",
-      "lastCheckedAt": "2026-12-15T19:43:03.599Z"
+      "lastCheckedAt": "2026-12-16T11:52:23.669Z"
     },
     {
       "listingId": "imperial-tropicals:8398113964339",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Silver Hatchetfish (Thoracocharax stellatus)",
-      "lastCheckedAt": "2026-12-16T00:43:15.572Z"
+      "lastCheckedAt": "2026-12-16T11:50:29.765Z"
     }
   ],
   "events": [
@@ -88,6 +88,34 @@
       "changedFields": [
         "variants"
       ],
+      "listingId": "imperial-tropicals:8398113964339",
+      "storeSlug": "imperial-tropicals"
+    },
+    {
+      "observedAt": "2026-12-16T11:50:29.765Z",
+      "price": 59.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "45612136333619",
+          "label": "(3 Pack) 1-2\" Unsexed",
+          "price": 19.99,
+          "available": false
+        },
+        {
+          "id": "49925163745587",
+          "label": "(10 Pack) 1-2\" Unsexed",
+          "price": 59.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-16T00:43:15.572Z",
       "listingId": "imperial-tropicals:8398113964339",
       "storeSlug": "imperial-tropicals"
     }

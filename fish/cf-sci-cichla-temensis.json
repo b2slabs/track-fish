@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:sci:cichla-temensis",
-  "commonName": "Temensis Peacock Bass",
+  "commonName": "Temensis Peacock Bass (Cichla temensis)",
   "scientificName": "Cichla temensis",
   "listings": [
     {
@@ -8,21 +8,21 @@
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Temensis Peacock Bass (Cichla temensis)",
-      "lastCheckedAt": "2026-12-16T00:41:35.296Z"
+      "lastCheckedAt": "2026-12-16T11:48:55.228Z"
     },
     {
       "listingId": "global-exoticquatics:8663030005952",
       "storeSlug": "global-exoticquatics",
       "storeName": "Global Exoticquatics",
       "commonName": "Temensis Peacock Bass",
-      "lastCheckedAt": "2026-12-16T00:44:28.688Z"
+      "lastCheckedAt": "2026-12-16T11:51:39.500Z"
     },
     {
       "listingId": "aqua-imports:37858+42963",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Temensis Peacock Bass (Cichla temensis)",
-      "lastCheckedAt": "2026-12-15T19:43:03.599Z"
+      "lastCheckedAt": "2026-12-16T11:52:23.669Z"
     }
   ],
   "events": [
@@ -144,6 +144,35 @@
         "variants"
       ],
       "confirmedSameUntil": "2026-12-12T20:00:38.940Z",
+      "listingId": "monster-aquarium:7241458057425",
+      "storeSlug": "monster-aquarium"
+    },
+    {
+      "observedAt": "2026-12-16T11:48:55.228Z",
+      "price": 80,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "42696026226897",
+          "label": "4.5-5.5”",
+          "price": 80,
+          "available": true
+        },
+        {
+          "id": "41537328775377",
+          "label": "8-9”",
+          "price": 219.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-16T00:41:35.296Z",
       "listingId": "monster-aquarium:7241458057425",
       "storeSlug": "monster-aquarium"
     }
