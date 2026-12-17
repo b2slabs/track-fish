@@ -8,14 +8,14 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Four Eyed Anablep",
-      "lastCheckedAt": "2026-12-16T11:49:58.638Z"
+      "lastCheckedAt": "2026-12-17T05:59:26.570Z"
     },
     {
       "listingId": "aqua-imports:85770",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Four Eyed Fish (Anableps anableps)",
-      "lastCheckedAt": "2026-12-16T11:52:23.669Z"
+      "lastCheckedAt": "2026-12-17T06:01:13.254Z"
     }
   ],
   "events": [
@@ -123,6 +123,28 @@
       "confirmedSameUntil": "2026-11-30T22:01:20.549Z",
       "listingId": "aquarium-fish:1336823447622",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-17T06:01:13.254Z",
+      "price": 89.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "85770",
+          "label": "Default",
+          "price": 89.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-16T11:52:23.669Z",
+      "listingId": "aqua-imports:85770",
+      "storeSlug": "aqua-imports"
     }
   ]
 }

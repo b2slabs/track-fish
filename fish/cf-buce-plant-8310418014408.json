@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Nymphoides Hydrophylla Taiwan",
-      "lastCheckedAt": "2026-12-16T11:50:54.340Z"
+      "lastCheckedAt": "2026-12-17T06:00:07.430Z"
     },
     {
       "listingId": "glass-aqua:1920540016726",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Nymphoides Hydrophylla Taiwan",
-      "lastCheckedAt": "2026-12-16T11:51:22.123Z"
+      "lastCheckedAt": "2026-12-17T06:00:28.139Z"
     }
   ],
   "events": [
@@ -909,6 +909,56 @@
         "variants"
       ],
       "confirmedSameUntil": "2026-12-06T07:42:38.352Z",
+      "listingId": "glass-aqua:1920540016726",
+      "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-17T06:00:07.430Z",
+      "price": 9.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "45052082290888",
+          "label": "Title",
+          "price": 9.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-16T11:50:54.340Z",
+      "listingId": "buce-plant:8310418014408",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-17T06:00:28.139Z",
+      "price": 9.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "44430707097686",
+          "label": "Potted",
+          "price": 9.99,
+          "available": true
+        },
+        {
+          "id": "44430707130454",
+          "label": "UNS Tissue Culture - Regular",
+          "price": 9.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-16T11:51:22.123Z",
       "listingId": "glass-aqua:1920540016726",
       "storeSlug": "glass-aqua"
     }

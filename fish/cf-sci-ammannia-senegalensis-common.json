@@ -8,21 +8,21 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Ammania Senegalensis",
-      "lastCheckedAt": "2026-12-16T11:50:54.340Z"
+      "lastCheckedAt": "2026-12-17T06:00:07.430Z"
     },
     {
       "listingId": "glass-aqua:490067886112",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Ammania Senegalensis",
-      "lastCheckedAt": "2026-12-16T11:51:22.123Z"
+      "lastCheckedAt": "2026-12-17T06:00:28.139Z"
     },
     {
       "listingId": "aqua-imports:60029",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Ammannia senegalensis",
-      "lastCheckedAt": "2026-12-16T11:52:23.669Z"
+      "lastCheckedAt": "2026-12-17T06:01:13.254Z"
     }
   ],
   "events": [
@@ -139,6 +139,33 @@
       ],
       "listingId": "glass-aqua:490067886112",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-17T06:00:07.430Z",
+      "price": 7.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "34485168717",
+          "label": "Lead Bunch",
+          "price": 7.99,
+          "available": true
+        },
+        {
+          "id": "12390925172817",
+          "label": "3 Bunches + 1 Free",
+          "price": 23.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-16T11:50:54.340Z",
+      "listingId": "buce-plant:9404121485",
+      "storeSlug": "buce-plant"
     }
   ]
 }

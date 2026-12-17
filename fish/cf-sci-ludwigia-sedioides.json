@@ -8,21 +8,21 @@
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Mosaic Plant (Ludwigia sedioides)",
-      "lastCheckedAt": "2026-12-16T11:52:23.669Z"
+      "lastCheckedAt": "2026-12-17T06:01:13.254Z"
     },
     {
       "listingId": "buce-plant:9364163469",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Ludwigia Sedioides",
-      "lastCheckedAt": "2026-12-16T11:50:54.340Z"
+      "lastCheckedAt": "2026-12-17T06:00:07.430Z"
     },
     {
       "listingId": "glass-aqua:3524346052694",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Ludwigia Sedioides",
-      "lastCheckedAt": "2026-12-16T11:51:22.123Z"
+      "lastCheckedAt": "2026-12-17T06:00:28.139Z"
     }
   ],
   "events": [
@@ -259,6 +259,50 @@
         "variants"
       ],
       "confirmedSameUntil": "2026-12-13T13:35:00.092Z",
+      "listingId": "glass-aqua:3524346052694",
+      "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-17T06:00:07.430Z",
+      "price": 12.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "34248075213",
+          "label": "Loose (4-5 stems)",
+          "price": 12.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-16T11:50:54.340Z",
+      "listingId": "buce-plant:9364163469",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-17T06:00:28.139Z",
+      "price": 12.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "28060366405718",
+          "label": "Title",
+          "price": 12.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-16T11:51:22.123Z",
       "listingId": "glass-aqua:3524346052694",
       "storeSlug": "glass-aqua"
     }

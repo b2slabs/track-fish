@@ -8,14 +8,21 @@
       "storeSlug": "wet-spot-tropical-fish",
       "storeName": "The Wet Spot Tropical Fish",
       "commonName": "Apistogramma elizabethae",
-      "lastCheckedAt": "2026-12-16T11:52:15.165Z"
+      "lastCheckedAt": "2026-12-17T06:01:07.238Z"
     },
     {
       "listingId": "aqua-imports:109921",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Apistogramma elizabethae",
-      "lastCheckedAt": "2026-12-16T11:52:23.669Z"
+      "lastCheckedAt": "2026-12-17T06:01:13.254Z"
+    },
+    {
+      "listingId": "imperial-tropicals:9595434303795",
+      "storeSlug": "imperial-tropicals",
+      "storeName": "Imperial Tropicals",
+      "commonName": "Apistogramma elizabethae",
+      "lastCheckedAt": "2026-12-17T05:59:49.501Z"
     }
   ],
   "events": [
@@ -58,6 +65,44 @@
       ],
       "listingId": "aqua-imports:109921",
       "storeSlug": "aqua-imports"
+    },
+    {
+      "observedAt": "2026-12-17T05:59:49.501Z",
+      "price": 29.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "50820958748979",
+          "label": "0.5-1\" Unsexed Rio Negro",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "id": "50820958781747",
+          "label": "(5 Pack) 0.5-1\" Unsexed Rio Negro",
+          "price": 134.99,
+          "available": true
+        },
+        {
+          "id": "50820958814515",
+          "label": "1-2\" Unsexed Rio Negro",
+          "price": 34.99,
+          "available": false
+        },
+        {
+          "id": "50820958847283",
+          "label": "(5 Pack) 1-2\" Unsexed Rio Negro",
+          "price": 157.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "first-observed"
+      ],
+      "listingId": "imperial-tropicals:9595434303795",
+      "storeSlug": "imperial-tropicals"
     }
   ]
 }
