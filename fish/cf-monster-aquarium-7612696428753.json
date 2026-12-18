@@ -8,21 +8,21 @@
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Ultra Fresh VEGETABLES shrimp pie",
-      "lastCheckedAt": "2026-12-17T05:58:39.134Z"
+      "lastCheckedAt": "2026-12-18T05:30:36.593Z"
     },
     {
       "listingId": "buce-plant:8308321616072",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Ultra Fresh Vegetables Shrimp Pie",
-      "lastCheckedAt": "2026-12-17T06:00:07.430Z"
+      "lastCheckedAt": "2026-12-18T05:32:39.231Z"
     },
     {
       "listingId": "nu-aqua-shop:10360387600700",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Ultra Fresh Vegetables Shrimp Pie",
-      "lastCheckedAt": "2026-12-17T06:00:46.706Z"
+      "lastCheckedAt": "2026-12-18T05:33:32.955Z"
     }
   ],
   "events": [
@@ -89,6 +89,35 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "nu-aqua-shop:10360387600700",
+      "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-18T05:33:32.955Z",
+      "price": 6.49,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "68599960207676",
+          "label": "120mL/60G",
+          "price": 6.49,
+          "available": true
+        },
+        {
+          "id": "68599960240444",
+          "label": "330mL/145G",
+          "price": 10.49,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-17T06:00:46.706Z",
       "listingId": "nu-aqua-shop:10360387600700",
       "storeSlug": "nu-aqua-shop"
     }

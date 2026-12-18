@@ -8,21 +8,21 @@
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Amazon Sword | Echinodorus amazonicus",
-      "lastCheckedAt": "2026-12-17T05:59:14.261Z"
+      "lastCheckedAt": "2026-12-18T05:31:25.390Z"
     },
     {
       "listingId": "aquatic-arts:4738926918",
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Amazon Sword Plant",
-      "lastCheckedAt": "2026-12-17T05:58:15.117Z"
+      "lastCheckedAt": "2026-12-18T05:30:03.758Z"
     },
     {
       "listingId": "aquarium-fish:6260565190",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Amazon Sword Plant",
-      "lastCheckedAt": "2026-12-17T05:59:26.570Z"
+      "lastCheckedAt": "2026-12-18T05:31:42.274Z"
     }
   ],
   "events": [
@@ -437,6 +437,46 @@
       "confirmedSameUntil": "2026-12-12T17:09:40.677Z",
       "listingId": "aquatic-arts:4738926918",
       "storeSlug": "aquatic-arts"
+    },
+    {
+      "observedAt": "2026-12-18T05:31:42.274Z",
+      "price": 12.49,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "39342596522065",
+          "label": "Small (3-4\")",
+          "price": 7.59,
+          "available": false
+        },
+        {
+          "id": "19809685702",
+          "label": "Medium (6-9\")",
+          "price": 12.49,
+          "available": true
+        },
+        {
+          "id": "12644253925446",
+          "label": "Large (10 - 14\")",
+          "price": 21.49,
+          "available": true
+        },
+        {
+          "id": "53643706663211",
+          "label": "Extra Large (approx. 18\")",
+          "price": 32.79,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-17T05:59:26.570Z",
+      "listingId": "aquarium-fish:6260565190",
+      "storeSlug": "aquarium-fish"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:sci:cyphotilapia-frontosa",
-  "commonName": "Frontosa (Cyphotilapia frontosa)",
+  "commonName": "Kigoma 7 Stripe Frontosa (Cyphotilapia frontosa)",
   "scientificName": "Cyphotilapia frontosa",
   "listings": [
     {
@@ -8,21 +8,21 @@
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "Frontosa Cichlid (1.0-1.5\")",
-      "lastCheckedAt": "2026-12-17T05:58:50.970Z"
+      "lastCheckedAt": "2026-12-18T05:30:53.067Z"
     },
     {
       "listingId": "aquarium-fish:11250739852",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Frontosa Cichlid",
-      "lastCheckedAt": "2026-12-17T05:59:26.570Z"
+      "lastCheckedAt": "2026-12-18T05:31:42.274Z"
     },
     {
       "listingId": "monster-aquarium:6972220342481+7348784726225",
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Frontosa cichlid (Cyphotilapia frontosa)",
-      "lastCheckedAt": "2026-12-17T05:58:39.134Z"
+      "lastCheckedAt": "2026-12-18T05:30:36.593Z"
     },
     {
       "listingId": "aqua-imports:75293",
@@ -36,7 +36,7 @@
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Kigoma 7 Stripe Frontosa (Cyphotilapia frontosa)",
-      "lastCheckedAt": "2026-12-17T05:59:49.501Z"
+      "lastCheckedAt": "2026-12-18T05:32:14.434Z"
     }
   ],
   "events": [
@@ -1030,6 +1030,34 @@
       "confirmedSameUntil": "2026-12-14T14:14:06.946Z",
       "listingId": "aquahuna:1716783743019",
       "storeSlug": "aquahuna"
+    },
+    {
+      "observedAt": "2026-12-18T05:31:42.274Z",
+      "price": 40.59,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "42553145740",
+          "label": "Small",
+          "price": 17.69,
+          "available": false
+        },
+        {
+          "id": "8729788350583",
+          "label": "Medium",
+          "price": 40.59,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-17T05:59:26.570Z",
+      "listingId": "aquarium-fish:11250739852",
+      "storeSlug": "aquarium-fish"
     }
   ]
 }

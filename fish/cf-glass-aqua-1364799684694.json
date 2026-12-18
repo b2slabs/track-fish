@@ -8,14 +8,14 @@
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Anubias Barteri Coffeefolia",
-      "lastCheckedAt": "2026-12-17T06:00:28.139Z"
+      "lastCheckedAt": "2026-12-18T05:33:07.266Z"
     },
     {
       "listingId": "imperial-tropicals:8303245328691",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Anubias barteri 'Coffeefolia'",
-      "lastCheckedAt": "2026-12-17T05:59:49.501Z"
+      "lastCheckedAt": "2026-12-18T05:32:14.434Z"
     }
   ],
   "events": [
@@ -209,6 +209,35 @@
       "confirmedSameUntil": "2026-12-02T03:48:15.433Z",
       "listingId": "glass-aqua:1364799684694",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-18T05:32:14.434Z",
+      "price": 19.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "53660631269683",
+          "label": "1 Medium Plant",
+          "price": 14.99,
+          "available": false
+        },
+        {
+          "id": "45224043643187",
+          "label": "1 Potted Plant",
+          "price": 19.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-17T05:59:49.501Z",
+      "listingId": "imperial-tropicals:8303245328691",
+      "storeSlug": "imperial-tropicals"
     }
   ]
 }

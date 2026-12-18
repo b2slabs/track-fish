@@ -8,21 +8,21 @@
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Malawi Eyebiter Cichlid (Dimidiochromis compressiceps)",
-      "lastCheckedAt": "2026-12-17T05:58:39.134Z"
+      "lastCheckedAt": "2026-12-18T05:30:36.593Z"
     },
     {
       "listingId": "aquarium-fish:5403900550",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Compressiceps Cichlid",
-      "lastCheckedAt": "2026-12-17T05:59:26.570Z"
+      "lastCheckedAt": "2026-12-18T05:31:42.274Z"
     },
     {
       "listingId": "imperial-tropicals:8398073233715",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Malawi Eyebiter (Dimidiochromis compressiceps)",
-      "lastCheckedAt": "2026-12-17T05:59:49.501Z"
+      "lastCheckedAt": "2026-12-18T05:32:14.434Z"
     }
   ],
   "events": [
@@ -341,6 +341,62 @@
         "variants"
       ],
       "confirmedSameUntil": "2026-12-15T19:41:10.220Z",
+      "listingId": "imperial-tropicals:8398073233715",
+      "storeSlug": "imperial-tropicals"
+    },
+    {
+      "observedAt": "2026-12-18T05:31:42.274Z",
+      "price": 22.69,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "8658051989623",
+          "label": "Medium",
+          "price": 22.69,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-17T05:59:26.570Z",
+      "listingId": "aquarium-fish:5403900550",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-18T05:32:14.434Z",
+      "price": 7.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "45612033409331",
+          "label": "2-3\" Unsexed",
+          "price": 9.99,
+          "available": false
+        },
+        {
+          "id": "45612033442099",
+          "label": "3-4” Unsexed",
+          "price": 19.99,
+          "available": true
+        },
+        {
+          "id": "68320227328307",
+          "label": "1-2\" Unsexed",
+          "price": 7.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-17T05:59:49.501Z",
       "listingId": "imperial-tropicals:8398073233715",
       "storeSlug": "imperial-tropicals"
     }

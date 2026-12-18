@@ -8,7 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Ultra Fresh Tropical Excellent Bits",
-      "lastCheckedAt": "2026-12-17T06:00:07.430Z"
+      "lastCheckedAt": "2026-12-18T05:32:39.231Z"
+    },
+    {
+      "listingId": "nu-aqua-shop:10360388878652",
+      "storeSlug": "nu-aqua-shop",
+      "storeName": "NU Aqua Shop",
+      "commonName": "Ultra Fresh Tropical Excellent Bits",
+      "lastCheckedAt": "2026-12-18T05:33:32.955Z"
     }
   ],
   "events": [
@@ -31,6 +38,54 @@
       ],
       "listingId": "buce-plant:8308321386696",
       "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-11-21T01:29:44.090Z",
+      "price": 7.04,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "52967827636540",
+          "label": "Title",
+          "price": 7.04,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "first-observed"
+      ],
+      "listingId": "nu-aqua-shop:10360388878652",
+      "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-18T05:33:32.955Z",
+      "price": 6.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "68599942938940",
+          "label": "120mL/53G",
+          "price": 6.99,
+          "available": true
+        },
+        {
+          "id": "68599942971708",
+          "label": "330mL/130G",
+          "price": 10.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "listingId": "nu-aqua-shop:10360388878652",
+      "storeSlug": "nu-aqua-shop"
     }
   ]
 }

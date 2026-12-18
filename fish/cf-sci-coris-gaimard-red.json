@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:sci:coris-gaimard:red",
-  "commonName": "Red Coris Wrasse (Coris gaimard)",
+  "commonName": "Red Coris Wrasse",
   "scientificName": "Coris gaimard",
   "listings": [
     {
@@ -8,7 +8,7 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Red Coris Wrasse",
-      "lastCheckedAt": "2026-12-17T05:59:26.570Z"
+      "lastCheckedAt": "2026-12-18T05:31:42.274Z"
     },
     {
       "listingId": "aqua-imports:155633",
@@ -172,6 +172,52 @@
         "variants"
       ],
       "confirmedSameUntil": "2026-11-30T22:01:20.549Z",
+      "listingId": "aquarium-fish:9006745548",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-18T05:31:42.274Z",
+      "price": 33.19,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "51359153422635",
+          "label": "Adult / Small (1.5-2.5\")",
+          "price": 114.19,
+          "available": true
+        },
+        {
+          "id": "32267648335953",
+          "label": "Adult / Medium (2.5-3.5\")",
+          "price": 125.39,
+          "available": true
+        },
+        {
+          "id": "32267648368721",
+          "label": "Adult / Large (3.5-4.5\")",
+          "price": 140.79,
+          "available": false
+        },
+        {
+          "id": "51359154929963",
+          "label": "Juvenile / Small (1.5-2.5\")",
+          "price": 33.19,
+          "available": true
+        },
+        {
+          "id": "51359154962731",
+          "label": "Juvenile / Medium (2.5-3.5\")",
+          "price": 41.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-17T05:59:26.570Z",
       "listingId": "aquarium-fish:9006745548",
       "storeSlug": "aquarium-fish"
     }

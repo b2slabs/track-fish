@@ -8,28 +8,28 @@
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Silver Zebra Angel (Pterophyllum scalare)",
-      "lastCheckedAt": "2026-12-17T05:58:39.134Z"
+      "lastCheckedAt": "2026-12-18T05:30:36.593Z"
     },
     {
       "listingId": "aquarium-fish:5993637318",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Silver Angelfish",
-      "lastCheckedAt": "2026-12-17T05:59:26.570Z"
+      "lastCheckedAt": "2026-12-18T05:31:42.274Z"
     },
     {
       "listingId": "imperial-tropicals:8398157906227",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Silver Angelfish (Pterophyllum scalare)",
-      "lastCheckedAt": "2026-12-17T05:59:49.501Z"
+      "lastCheckedAt": "2026-12-18T05:32:14.434Z"
     },
     {
       "listingId": "nu-aqua-shop:10006360490300",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Silver Angelfish",
-      "lastCheckedAt": "2026-12-17T06:00:46.706Z"
+      "lastCheckedAt": "2026-12-18T05:33:32.955Z"
     }
   ],
   "events": [
@@ -390,6 +390,40 @@
       ],
       "listingId": "nu-aqua-shop:10006360490300",
       "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-18T05:31:42.274Z",
+      "price": 20.59,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "18968727814",
+          "label": "Medium (1-1.5\")",
+          "price": 20.59,
+          "available": true
+        },
+        {
+          "id": "12635018461254",
+          "label": "Large (2\")",
+          "price": 35.39,
+          "available": true
+        },
+        {
+          "id": "12635018494022",
+          "label": "Jumbo (4\")",
+          "price": 67.39,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-17T05:59:26.570Z",
+      "listingId": "aquarium-fish:5993637318",
+      "storeSlug": "aquarium-fish"
     }
   ]
 }

@@ -8,14 +8,14 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Peacock Cichlid Eureka",
-      "lastCheckedAt": "2026-12-17T05:59:26.570Z"
+      "lastCheckedAt": "2026-12-18T05:31:42.274Z"
     },
     {
       "listingId": "imperial-tropicals:8398027882803",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Otter Point Jake Peacock (Aulonocara jacobfreibergi)",
-      "lastCheckedAt": "2026-12-17T05:59:49.501Z"
+      "lastCheckedAt": "2026-12-18T05:32:14.434Z"
     }
   ],
   "events": [
@@ -476,6 +476,34 @@
       ],
       "listingId": "imperial-tropicals:8398027882803",
       "storeSlug": "imperial-tropicals"
+    },
+    {
+      "observedAt": "2026-12-18T05:31:42.274Z",
+      "price": 22.39,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "44394791633195",
+          "label": "Medium",
+          "price": 22.39,
+          "available": true
+        },
+        {
+          "id": "44394791665963",
+          "label": "Large",
+          "price": 47.89,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-17T05:59:26.570Z",
+      "listingId": "aquarium-fish:5837159174",
+      "storeSlug": "aquarium-fish"
     }
   ]
 }

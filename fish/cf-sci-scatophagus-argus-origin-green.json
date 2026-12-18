@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:sci:scatophagus-argus-origin:green",
-  "commonName": "Green Scat (Scatophagus argus)",
+  "commonName": "Green Scat",
   "scientificName": "Scatophagus argus",
   "listings": [
     {
@@ -8,14 +8,14 @@
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Green Scats (Scatophagus argus)",
-      "lastCheckedAt": "2026-12-17T05:58:39.134Z"
+      "lastCheckedAt": "2026-12-18T05:30:36.593Z"
     },
     {
       "listingId": "aquarium-fish:6574266694",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Green Scat",
-      "lastCheckedAt": "2026-12-17T05:59:26.570Z"
+      "lastCheckedAt": "2026-12-18T05:31:42.274Z"
     },
     {
       "listingId": "aqua-imports:69727",
@@ -172,6 +172,34 @@
         "price",
         "variants"
       ],
+      "listingId": "aquarium-fish:6574266694",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-18T05:31:42.274Z",
+      "price": 31.19,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "20798838406",
+          "label": "Jumbo",
+          "price": 62.39,
+          "available": false
+        },
+        {
+          "id": "21353710944337",
+          "label": "Medium",
+          "price": 31.19,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-17T05:59:26.570Z",
       "listingId": "aquarium-fish:6574266694",
       "storeSlug": "aquarium-fish"
     }

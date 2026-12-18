@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:sci:carassius-auratus:panda",
-  "commonName": "Panda Oranda Goldfish (Carassius auratus)",
+  "commonName": "Panda Oranda Goldfish",
   "scientificName": "Carassius auratus",
   "listings": [
     {
@@ -8,7 +8,7 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Panda Oranda Goldfish",
-      "lastCheckedAt": "2026-12-17T05:59:26.570Z"
+      "lastCheckedAt": "2026-12-18T05:31:42.274Z"
     },
     {
       "listingId": "aqua-imports:153730",
@@ -273,6 +273,46 @@
         "variants"
       ],
       "confirmedSameUntil": "2026-12-04T01:18:44.331Z",
+      "listingId": "aquarium-fish:1403918614598+1426636341318",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-18T05:31:42.274Z",
+      "price": 25.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "12652689293382",
+          "label": "Medium (2\")",
+          "price": 25.99,
+          "available": true
+        },
+        {
+          "id": "12652689358918",
+          "label": "Large (3\")",
+          "price": 34.39,
+          "available": false
+        },
+        {
+          "id": "12545642496070",
+          "label": "Medium (2\")",
+          "price": 31.19,
+          "available": false
+        },
+        {
+          "id": "12545642528838",
+          "label": "Large (4\")",
+          "price": 46.79,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-17T05:59:26.570Z",
       "listingId": "aquarium-fish:1403918614598+1426636341318",
       "storeSlug": "aquarium-fish"
     }

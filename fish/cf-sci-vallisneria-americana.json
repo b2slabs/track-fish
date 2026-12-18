@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:sci:vallisneria-americana",
-  "commonName": "Vallisneria “Jungle” (Vallisneria americana)",
+  "commonName": "Jungle Vallisneria",
   "scientificName": "Vallisneria americana",
   "listings": [
     {
@@ -8,21 +8,21 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Vallisneria Americana",
-      "lastCheckedAt": "2026-12-17T06:00:07.430Z"
+      "lastCheckedAt": "2026-12-18T05:32:39.231Z"
     },
     {
       "listingId": "glass-aqua:7436497485910",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Vallisneria Americana",
-      "lastCheckedAt": "2026-12-17T06:00:28.139Z"
+      "lastCheckedAt": "2026-12-18T05:33:07.266Z"
     },
     {
       "listingId": "aquatic-arts:1378925936726+3876540874838",
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Jungle Vallisneria (Vallisneria americana), Bunch w/Lead",
-      "lastCheckedAt": "2026-12-17T05:58:15.117Z"
+      "lastCheckedAt": "2026-12-18T05:30:03.758Z"
     },
     {
       "listingId": "aqua-imports:59970",
@@ -36,28 +36,28 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Jungle vallisneria",
-      "lastCheckedAt": "2026-12-17T05:59:26.570Z"
+      "lastCheckedAt": "2026-12-18T05:31:42.274Z"
     },
     {
       "listingId": "nu-aqua-shop:10377643032892",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Jungle Vallisneria",
-      "lastCheckedAt": "2026-12-17T06:00:46.706Z"
+      "lastCheckedAt": "2026-12-18T05:33:32.955Z"
     },
     {
       "listingId": "imperial-tropicals:8398022213939",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Jungle Val (Vallisneria americana)",
-      "lastCheckedAt": "2026-12-17T05:59:49.501Z"
+      "lastCheckedAt": "2026-12-18T05:32:14.434Z"
     },
     {
       "listingId": "flip-aquatics:4974812364902",
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Jungle Val",
-      "lastCheckedAt": "2026-12-17T05:59:14.261Z"
+      "lastCheckedAt": "2026-12-18T05:31:25.390Z"
     }
   ],
   "events": [
@@ -556,6 +556,56 @@
       "confirmedSameUntil": "2026-12-10T14:36:18.414Z",
       "listingId": "nu-aqua-shop:10377643032892",
       "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-18T05:31:42.274Z",
+      "price": 5.59,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "19810081798",
+          "label": "Title",
+          "price": 5.59,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-17T05:59:26.570Z",
+      "listingId": "aquarium-fish:6260712134",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-18T05:32:14.434Z",
+      "price": 4.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "45611840176435",
+          "label": "1 Bunch",
+          "price": 4.99,
+          "available": true
+        },
+        {
+          "id": "45611840209203",
+          "label": "1 Potted Plant",
+          "price": 8.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-17T05:59:49.501Z",
+      "listingId": "imperial-tropicals:8398022213939",
+      "storeSlug": "imperial-tropicals"
     }
   ]
 }

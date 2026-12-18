@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:sci:xiphophorus-hellerii:green",
-  "commonName": "Wild Type Green Swordtail (Xiphophorus hellerii)",
+  "commonName": "Wild Type Green Swordtail",
   "scientificName": "Xiphophorus hellerii",
   "listings": [
     {
@@ -8,14 +8,14 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Green Swordtail",
-      "lastCheckedAt": "2026-12-17T05:59:26.570Z"
+      "lastCheckedAt": "2026-12-18T05:31:42.274Z"
     },
     {
       "listingId": "imperial-tropicals:8397993935155",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Green Swordtail (Xiphophorus hellerii)",
-      "lastCheckedAt": "2026-12-17T05:59:49.501Z"
+      "lastCheckedAt": "2026-12-18T05:32:14.434Z"
     },
     {
       "listingId": "aqua-imports:119081+154425+68423",
@@ -36,7 +36,7 @@
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Wild Type Green Swordtail",
-      "lastCheckedAt": "2026-12-17T06:00:46.706Z"
+      "lastCheckedAt": "2026-12-18T05:33:32.955Z"
     }
   ],
   "events": [
@@ -814,6 +814,34 @@
       "confirmedSameUntil": "2026-12-10T14:35:16.898Z",
       "listingId": "imperial-tropicals:8397993935155",
       "storeSlug": "imperial-tropicals"
+    },
+    {
+      "observedAt": "2026-12-18T05:31:42.274Z",
+      "price": 7.29,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "53921557053739",
+          "label": "Green Swordtail (4-Pack)",
+          "price": 29.19,
+          "available": true
+        },
+        {
+          "id": "20007227014",
+          "label": "Green Swordtail",
+          "price": 7.29,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-17T05:59:26.570Z",
+      "listingId": "aquarium-fish:10436233363755+6318627398",
+      "storeSlug": "aquarium-fish"
     }
   ]
 }

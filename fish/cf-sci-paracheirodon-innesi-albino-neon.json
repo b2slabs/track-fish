@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:sci:paracheirodon-innesi:albino-neon",
-  "commonName": "Albino Neon Tetra (Paracheirodon innesi)",
+  "commonName": "Albino Neon Tetra",
   "scientificName": "Paracheirodon innesi",
   "listings": [
     {
@@ -8,7 +8,7 @@
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "Albino Neon Tetra",
-      "lastCheckedAt": "2026-12-17T05:58:50.970Z"
+      "lastCheckedAt": "2026-12-18T05:30:53.067Z"
     },
     {
       "listingId": "ck-fish-world:8149530738903",
@@ -29,7 +29,7 @@
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Albino Neon Tetra (Paracheirodon innesi)",
-      "lastCheckedAt": "2026-12-17T05:58:15.117Z"
+      "lastCheckedAt": "2026-12-18T05:30:03.758Z"
     }
   ],
   "events": [
@@ -121,6 +121,45 @@
       "type": "change",
       "changedFields": [
         "first-observed"
+      ],
+      "listingId": "aquatic-arts:15633495621999",
+      "storeSlug": "aquatic-arts"
+    },
+    {
+      "observedAt": "2026-12-18T05:30:03.758Z",
+      "price": 11.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "68803802890607",
+          "label": "School of 3 (Tank Bred)",
+          "price": 11.99,
+          "available": false
+        },
+        {
+          "id": "68803802923375",
+          "label": "School of 6 (Tank Bred)",
+          "price": 19.99,
+          "available": false
+        },
+        {
+          "id": "68803802956143",
+          "label": "School of 9 (Tank Bred)",
+          "price": 27.99,
+          "available": false
+        },
+        {
+          "id": "68803802988911",
+          "label": "School of 12 (Tank Bred)",
+          "price": 34.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
       ],
       "listingId": "aquatic-arts:15633495621999",
       "storeSlug": "aquatic-arts"

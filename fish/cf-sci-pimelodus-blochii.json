@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:sci:pimelodus-blochii",
-  "commonName": "Four Line Pictus Catfish (Pimelodus blochii)",
+  "commonName": "Pictus Catfish",
   "scientificName": "Pimelodus blochii",
   "listings": [
     {
@@ -15,14 +15,14 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Pictus Catfish",
-      "lastCheckedAt": "2026-12-17T05:59:26.570Z"
+      "lastCheckedAt": "2026-12-18T05:31:42.274Z"
     },
     {
       "listingId": "nu-aqua-shop:10244494131516",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Pictus Catfish",
-      "lastCheckedAt": "2026-12-17T06:00:46.706Z"
+      "lastCheckedAt": "2026-12-18T05:33:32.955Z"
     }
   ],
   "events": [
@@ -173,6 +173,28 @@
       "confirmedSameUntil": "2026-11-30T22:03:09.635Z",
       "listingId": "nu-aqua-shop:10244494131516",
       "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-18T05:31:42.274Z",
+      "price": 23.59,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "47231958319403",
+          "label": "Title",
+          "price": 23.59,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-17T05:59:26.570Z",
+      "listingId": "aquarium-fish:8807493304619",
+      "storeSlug": "aquarium-fish"
     }
   ]
 }

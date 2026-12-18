@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:sci:atya-gabonensis",
-  "commonName": "Vampire Shrimp (Atya gabonensis)",
+  "commonName": "Vampire Shrimp - L",
   "scientificName": "Atya gabonensis",
   "listings": [
     {
@@ -8,21 +8,21 @@
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Vampire AKA Viper Shrimp (Atya gabonensis)",
-      "lastCheckedAt": "2026-12-17T05:58:15.117Z"
+      "lastCheckedAt": "2026-12-18T05:30:03.758Z"
     },
     {
       "listingId": "shrimpy-business:6590500929621",
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Vampire Shrimp (Atya gabonensis)",
-      "lastCheckedAt": "2026-12-17T05:59:08.466Z"
+      "lastCheckedAt": "2026-12-18T05:31:17.371Z"
     },
     {
       "listingId": "monster-aquarium:6967147888849+7358950342865",
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Atya vampire Shrimp (Atya gabonensis)",
-      "lastCheckedAt": "2026-12-17T05:58:39.134Z"
+      "lastCheckedAt": "2026-12-18T05:30:36.593Z"
     },
     {
       "listingId": "aqua-imports:44509",
@@ -36,14 +36,14 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Vampire Shrimp",
-      "lastCheckedAt": "2026-12-17T05:59:26.570Z"
+      "lastCheckedAt": "2026-12-18T05:31:42.274Z"
     },
     {
       "listingId": "nu-aqua-shop:10295121871164",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Vampire Shrimp - L",
-      "lastCheckedAt": "2026-12-17T06:00:46.706Z"
+      "lastCheckedAt": "2026-12-18T05:33:32.955Z"
     }
   ],
   "events": [
@@ -600,6 +600,98 @@
       "confirmedSameUntil": "2026-12-15T19:43:03.599Z",
       "listingId": "aqua-imports:44509",
       "storeSlug": "aqua-imports"
+    },
+    {
+      "observedAt": "2026-12-18T05:30:03.758Z",
+      "price": 25.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "15320367174",
+          "label": "1 Small Shrimp",
+          "price": 25.99,
+          "available": true
+        },
+        {
+          "id": "15581238534",
+          "label": "2 Small Shrimp",
+          "price": 48.99,
+          "available": true
+        },
+        {
+          "id": "15320367366",
+          "label": "3 Small Shrimp",
+          "price": 69.99,
+          "available": true
+        },
+        {
+          "id": "43047494540",
+          "label": "5 Small Shrimp",
+          "price": 75.99,
+          "available": true
+        },
+        {
+          "id": "31945451503702",
+          "label": "1 Medium Shrimp",
+          "price": 18.99,
+          "available": false
+        },
+        {
+          "id": "31945452159062",
+          "label": "2 Medium Shrimp",
+          "price": 36.99,
+          "available": false
+        },
+        {
+          "id": "31945452945494",
+          "label": "3 Medium Shrimp",
+          "price": 58.99,
+          "available": false
+        },
+        {
+          "id": "31945453437014",
+          "label": "5 Medium Shrimp",
+          "price": 91.99,
+          "available": false
+        },
+        {
+          "id": "31945454157910",
+          "label": "1 Large Shrimp",
+          "price": 28.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-17T05:58:15.117Z",
+      "listingId": "aquatic-arts:4685251526",
+      "storeSlug": "aquatic-arts"
+    },
+    {
+      "observedAt": "2026-12-18T05:31:42.274Z",
+      "price": 27.19,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "12849177329734",
+          "label": "Title",
+          "price": 27.19,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-17T05:59:26.570Z",
+      "listingId": "aquarium-fish:1457636868166",
+      "storeSlug": "aquarium-fish"
     }
   ]
 }

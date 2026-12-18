@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:sci:symphysodon-aequifasciatus:red",
-  "commonName": "Red Alenquer Discus (Symphysodon aequifasciatus)",
+  "commonName": "Red Alenquer Discus",
   "scientificName": "Symphysodon aequifasciatus",
   "listings": [
     {
@@ -8,21 +8,21 @@
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Fiji Red Discus (Symphysodon aequifasciatus)",
-      "lastCheckedAt": "2026-12-17T05:58:39.134Z"
+      "lastCheckedAt": "2026-12-18T05:30:36.593Z"
     },
     {
       "listingId": "aquahuna:15236562714699+15280490217547",
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "Red Melon Discus",
-      "lastCheckedAt": "2026-12-17T05:58:50.970Z"
+      "lastCheckedAt": "2026-12-18T05:30:53.067Z"
     },
     {
       "listingId": "aquarium-fish:6189870982+9240533452",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Red Marlboro Discus",
-      "lastCheckedAt": "2026-12-17T05:59:26.570Z"
+      "lastCheckedAt": "2026-12-18T05:31:42.274Z"
     },
     {
       "listingId": "aqua-imports:130303+39156+70070+80605",
@@ -36,14 +36,14 @@
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Marlboro Red Discus (Symphysodon aequifasciata)",
-      "lastCheckedAt": "2026-12-17T05:59:49.501Z"
+      "lastCheckedAt": "2026-12-18T05:32:14.434Z"
     },
     {
       "listingId": "global-exoticquatics:10249365782720+10332458221760",
       "storeSlug": "global-exoticquatics",
       "storeName": "Global Exoticquatics",
       "commonName": "Red Alenquer Discus",
-      "lastCheckedAt": "2026-12-17T06:00:40.963Z"
+      "lastCheckedAt": "2026-12-18T05:33:25.033Z"
     }
   ],
   "events": [
@@ -1029,6 +1029,58 @@
       "confirmedSameUntil": "2026-12-10T14:36:11.989Z",
       "listingId": "global-exoticquatics:10249365782720+10332458221760",
       "storeSlug": "global-exoticquatics"
+    },
+    {
+      "observedAt": "2026-12-18T05:31:42.274Z",
+      "price": 93.59,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "39544943214673",
+          "label": "Medium (1.5-2\")",
+          "price": 83.19,
+          "available": false
+        },
+        {
+          "id": "32019209932",
+          "label": "Large (2.5-3\")",
+          "price": 93.59,
+          "available": false
+        },
+        {
+          "id": "12633358532678",
+          "label": "Extra Large (4\")",
+          "price": 155.99,
+          "available": false
+        },
+        {
+          "id": "19603260166",
+          "label": "X-Large (4\")",
+          "price": 135.19,
+          "available": false
+        },
+        {
+          "id": "12633098813510",
+          "label": "Large (2.5-3\")",
+          "price": 93.59,
+          "available": true
+        },
+        {
+          "id": "39544979750993",
+          "label": "Medium (1.5-2\")",
+          "price": 72.79,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-17T05:59:26.570Z",
+      "listingId": "aquarium-fish:6189870982+9240533452",
+      "storeSlug": "aquarium-fish"
     }
   ]
 }
