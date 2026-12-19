@@ -8,14 +8,14 @@
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Red Cap Lethrinops (Lethrinops sp.)",
-      "lastCheckedAt": "2026-12-18T08:41:12.812Z"
+      "lastCheckedAt": "2026-12-19T05:21:01.834Z"
     },
     {
       "listingId": "global-exoticquatics:8251605450944",
       "storeSlug": "global-exoticquatics",
       "storeName": "Global Exoticquatics",
       "commonName": "Red Cap Lethrinops",
-      "lastCheckedAt": "2026-12-18T08:42:22.351Z"
+      "lastCheckedAt": "2026-12-19T05:21:58.514Z"
     }
   ],
   "events": [
@@ -131,6 +131,70 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "imperial-tropicals:8398087356723",
+      "storeSlug": "imperial-tropicals"
+    },
+    {
+      "observedAt": "2026-12-19T05:21:01.834Z",
+      "price": 24.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "45612072206643",
+          "label": "1-2” Unsexed",
+          "price": 14.99,
+          "available": false
+        },
+        {
+          "id": "45612072239411",
+          "label": "2-3\" Unsexed",
+          "price": 19.99,
+          "available": false
+        },
+        {
+          "id": "51538759156019",
+          "label": "3-4\" Female",
+          "price": 24.99,
+          "available": true
+        },
+        {
+          "id": "45612072304947",
+          "label": "3-4\" Male",
+          "price": 49.99,
+          "available": true
+        },
+        {
+          "id": "51538759188787",
+          "label": "4-5\" Female",
+          "price": 34.99,
+          "available": false
+        },
+        {
+          "id": "51538759221555",
+          "label": "4-5\" Male",
+          "price": 59.99,
+          "available": true
+        },
+        {
+          "id": "51538759254323",
+          "label": "5-6\" Female",
+          "price": 44.99,
+          "available": false
+        },
+        {
+          "id": "51538759287091",
+          "label": "5-6\" Male",
+          "price": 69.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-18T08:41:12.812Z",
       "listingId": "imperial-tropicals:8398087356723",
       "storeSlug": "imperial-tropicals"
     }

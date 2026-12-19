@@ -8,14 +8,14 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Powder Brown Tang",
-      "lastCheckedAt": "2026-12-18T08:40:41.277Z"
+      "lastCheckedAt": "2026-12-19T05:20:36.748Z"
     },
     {
       "listingId": "aqua-imports:133859",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Powder Brown Tang (Acanthurus japonicus)",
-      "lastCheckedAt": "2026-12-18T08:43:07.264Z"
+      "lastCheckedAt": "2026-12-19T05:22:33.711Z"
     }
   ],
   "events": [
@@ -262,6 +262,40 @@
       "confirmedSameUntil": "2026-12-17T06:01:13.254Z",
       "listingId": "aqua-imports:133859",
       "storeSlug": "aqua-imports"
+    },
+    {
+      "observedAt": "2026-12-19T05:20:36.748Z",
+      "price": 64.42,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "51227658649899",
+          "label": "Small (2-3\")",
+          "price": 64.42,
+          "available": true
+        },
+        {
+          "id": "51227658715435",
+          "label": "Medium (3-4\")",
+          "price": 82.7,
+          "available": true
+        },
+        {
+          "id": "51227658780971",
+          "label": "Large (4-6\")",
+          "price": 89.92,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-18T08:40:41.277Z",
+      "listingId": "aquarium-fish:10072033067307",
+      "storeSlug": "aquarium-fish"
     }
   ]
 }

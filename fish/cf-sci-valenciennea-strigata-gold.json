@@ -8,14 +8,14 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Gold Head Sleeper Goby",
-      "lastCheckedAt": "2026-12-18T08:40:41.277Z"
+      "lastCheckedAt": "2026-12-19T05:20:36.748Z"
     },
     {
       "listingId": "aqua-imports:108661",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Golden Head Sleeper Goby (Valenciennea strigata)",
-      "lastCheckedAt": "2026-12-18T08:43:07.264Z"
+      "lastCheckedAt": "2026-12-19T05:22:33.711Z"
     }
   ],
   "events": [
@@ -227,6 +227,40 @@
       "confirmedSameUntil": "2026-12-17T06:01:13.254Z",
       "listingId": "aqua-imports:108661",
       "storeSlug": "aqua-imports"
+    },
+    {
+      "observedAt": "2026-12-19T05:20:36.748Z",
+      "price": 43.59,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "40154490765393",
+          "label": "Small (1-2.5\")",
+          "price": 43.59,
+          "available": true
+        },
+        {
+          "id": "40154490241105",
+          "label": "Medium (2.5-3.5\")",
+          "price": 62.99,
+          "available": true
+        },
+        {
+          "id": "40154500235345",
+          "label": "Large (3.5-5\")",
+          "price": 77.79,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-18T08:40:41.277Z",
+      "listingId": "aquarium-fish:6999204626513",
+      "storeSlug": "aquarium-fish"
     }
   ]
 }

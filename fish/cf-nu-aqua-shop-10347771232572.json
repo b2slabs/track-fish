@@ -8,42 +8,42 @@
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Anubias Congensis",
-      "lastCheckedAt": "2026-12-18T08:42:30.213Z"
+      "lastCheckedAt": "2026-12-19T05:22:04.792Z"
     },
     {
       "listingId": "shrimpy-business:6721556480085",
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Anubias Congensis",
-      "lastCheckedAt": "2026-12-18T08:40:16.515Z"
+      "lastCheckedAt": "2026-12-19T05:20:16.714Z"
     },
     {
       "listingId": "flip-aquatics:6692632854630",
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Anubias Congensis",
-      "lastCheckedAt": "2026-12-18T08:40:24.380Z"
+      "lastCheckedAt": "2026-12-19T05:20:23.211Z"
     },
     {
       "listingId": "imperial-tropicals:9490239390003",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Anubias congensis",
-      "lastCheckedAt": "2026-12-18T08:41:12.812Z"
+      "lastCheckedAt": "2026-12-19T05:21:01.834Z"
     },
     {
       "listingId": "glass-aqua:6863580561494",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Anubias Congensis",
-      "lastCheckedAt": "2026-12-18T08:42:05.032Z"
+      "lastCheckedAt": "2026-12-19T05:21:44.392Z"
     },
     {
       "listingId": "aqua-imports:59900",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Anubias Congensis (Anubias afzelii)",
-      "lastCheckedAt": "2026-12-18T08:43:07.264Z"
+      "lastCheckedAt": "2026-12-19T05:22:33.711Z"
     }
   ],
   "events": [
@@ -769,6 +769,34 @@
       "confirmedSameUntil": "2026-12-02T03:46:33.281Z",
       "listingId": "flip-aquatics:6692632854630",
       "storeSlug": "flip-aquatics"
+    },
+    {
+      "observedAt": "2026-12-19T05:21:01.834Z",
+      "price": 9.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "53603124937011",
+          "label": "1 Medium Plant",
+          "price": 9.99,
+          "available": true
+        },
+        {
+          "id": "50255771697459",
+          "label": "1 Potted Plant",
+          "price": 14.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-18T08:41:12.812Z",
+      "listingId": "imperial-tropicals:9490239390003",
+      "storeSlug": "imperial-tropicals"
     }
   ]
 }

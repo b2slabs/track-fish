@@ -8,28 +8,28 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Apistogramma Agassizi",
-      "lastCheckedAt": "2026-12-18T08:40:41.277Z"
+      "lastCheckedAt": "2026-12-19T05:20:36.748Z"
     },
     {
       "listingId": "imperial-tropicals:8303244181811",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Apistogramma agassizii",
-      "lastCheckedAt": "2026-12-18T08:41:12.812Z"
+      "lastCheckedAt": "2026-12-19T05:21:01.834Z"
     },
     {
       "listingId": "wet-spot-tropical-fish:681588+681590+681592+681597+681600+681602+681604+681606+681608+681610",
       "storeSlug": "wet-spot-tropical-fish",
       "storeName": "The Wet Spot Tropical Fish",
       "commonName": "Apistogramma agassizii",
-      "lastCheckedAt": "2026-12-18T08:42:58.658Z"
+      "lastCheckedAt": "2026-12-19T05:22:26.801Z"
     },
     {
       "listingId": "aqua-imports:185980+51743",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Agassizi Apistogramma (Apistogramma agassizi)",
-      "lastCheckedAt": "2026-12-18T08:43:07.264Z"
+      "lastCheckedAt": "2026-12-19T05:22:33.711Z"
     }
   ],
   "events": [
@@ -319,6 +319,81 @@
       "confirmedSameUntil": "2026-12-17T05:59:26.570Z",
       "listingId": "aquarium-fish:1518766751814",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-19T05:22:26.801Z",
+      "price": 6.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "681588",
+          "label": "Default",
+          "price": 49.99,
+          "available": true
+        },
+        {
+          "id": "681592",
+          "label": "Default",
+          "price": 6.99,
+          "available": true
+        },
+        {
+          "id": "681597",
+          "label": "Default",
+          "price": 19.99,
+          "available": true
+        },
+        {
+          "id": "681590",
+          "label": "Default",
+          "price": 34.99,
+          "available": false
+        },
+        {
+          "id": "681600",
+          "label": "Default",
+          "price": 34.99,
+          "available": false
+        },
+        {
+          "id": "681602",
+          "label": "Default",
+          "price": 7.99,
+          "available": false
+        },
+        {
+          "id": "681604",
+          "label": "Default",
+          "price": 29.99,
+          "available": false
+        },
+        {
+          "id": "681606",
+          "label": "Default",
+          "price": 49.99,
+          "available": false
+        },
+        {
+          "id": "681608",
+          "label": "Default",
+          "price": 24.99,
+          "available": false
+        },
+        {
+          "id": "681610",
+          "label": "Default",
+          "price": 49.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-18T08:42:58.658Z",
+      "listingId": "wet-spot-tropical-fish:681588+681590+681592+681597+681600+681602+681604+681606+681608+681610",
+      "storeSlug": "wet-spot-tropical-fish"
     }
   ]
 }

@@ -8,14 +8,14 @@
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Hyphessobrycon vinaceus",
-      "lastCheckedAt": "2026-12-18T08:41:12.812Z"
+      "lastCheckedAt": "2026-12-19T05:21:01.834Z"
     },
     {
       "listingId": "wet-spot-tropical-fish:684655+684719",
       "storeSlug": "wet-spot-tropical-fish",
       "storeName": "The Wet Spot Tropical Fish",
       "commonName": "Hyphessobrycon rosaceus",
-      "lastCheckedAt": "2026-12-18T08:42:58.658Z"
+      "lastCheckedAt": "2026-12-19T05:22:26.801Z"
     }
   ],
   "events": [
@@ -188,6 +188,34 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "wet-spot-tropical-fish:684655+684719",
+      "storeSlug": "wet-spot-tropical-fish"
+    },
+    {
+      "observedAt": "2026-12-19T05:22:26.801Z",
+      "price": 4.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "684655",
+          "label": "Default",
+          "price": 4.99,
+          "available": true
+        },
+        {
+          "id": "684719",
+          "label": "Default",
+          "price": 5.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-18T08:42:58.658Z",
       "listingId": "wet-spot-tropical-fish:684655+684719",
       "storeSlug": "wet-spot-tropical-fish"
     }

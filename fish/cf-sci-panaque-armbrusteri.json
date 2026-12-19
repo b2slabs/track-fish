@@ -4,18 +4,11 @@
   "scientificName": "Panaque armbrusteri",
   "listings": [
     {
-      "listingId": "nationwide-aquatics-usa:8936611905689+8936622948505",
-      "storeSlug": "nationwide-aquatics-usa",
-      "storeName": "Nationwide Aquatics USA",
-      "commonName": "L027 C - araguaia (Panaque armbrusteri)",
-      "lastCheckedAt": "2026-12-18T08:40:12.739Z"
-    },
-    {
       "listingId": "aqua-imports:109997+60337+72495",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "L027 Goldline Araguaia Royal Pleco (Panaque armbrusteri)",
-      "lastCheckedAt": "2026-12-18T08:43:07.264Z"
+      "lastCheckedAt": "2026-12-19T05:22:33.711Z"
     },
     {
       "listingId": "nationwide-aquatics-usa:8649601482905",
@@ -36,7 +29,14 @@
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "L027d Thunder Royal Pleco (Panaque armbrusteri)",
-      "lastCheckedAt": "2026-12-18T08:41:12.812Z"
+      "lastCheckedAt": "2026-12-19T05:21:01.834Z"
+    },
+    {
+      "listingId": "nationwide-aquatics-usa:8936611905689",
+      "storeSlug": "nationwide-aquatics-usa",
+      "storeName": "Nationwide Aquatics USA",
+      "commonName": "L027 C - araguaia (Panaque armbrusteri)",
+      "lastCheckedAt": "2026-12-19T05:20:13.482Z"
     }
   ],
   "events": [
@@ -237,6 +237,26 @@
     },
     {
       "observedAt": "2026-08-28T12:00:00.000Z",
+      "price": 114.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "53902520582451",
+          "label": "2-3\" Unsexed Rio Tapajos",
+          "price": 114.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "first-observed"
+      ],
+      "listingId": "imperial-tropicals:10399375622451+8398010155315+9741515096371",
+      "storeSlug": "imperial-tropicals"
+    },
+    {
+      "observedAt": "2026-08-28T12:00:00.000Z",
       "price": 165,
       "currency": "USD",
       "available": true,
@@ -258,28 +278,8 @@
       "changedFields": [
         "first-observed"
       ],
-      "listingId": "nationwide-aquatics-usa:8936611905689+8936622948505",
+      "listingId": "nationwide-aquatics-usa:8936611905689",
       "storeSlug": "nationwide-aquatics-usa"
-    },
-    {
-      "observedAt": "2026-08-28T12:00:00.000Z",
-      "price": 114.99,
-      "currency": "USD",
-      "available": true,
-      "variants": [
-        {
-          "id": "53902520582451",
-          "label": "2-3\" Unsexed Rio Tapajos",
-          "price": 114.99,
-          "available": true
-        }
-      ],
-      "type": "change",
-      "changedFields": [
-        "first-observed"
-      ],
-      "listingId": "imperial-tropicals:10399375622451+8398010155315+9741515096371",
-      "storeSlug": "imperial-tropicals"
     },
     {
       "observedAt": "2026-09-04T05:00:00.000Z",
@@ -305,7 +305,7 @@
         "price",
         "variants"
       ],
-      "listingId": "nationwide-aquatics-usa:8936611905689+8936622948505",
+      "listingId": "nationwide-aquatics-usa:8936611905689",
       "storeSlug": "nationwide-aquatics-usa"
     },
     {
@@ -484,7 +484,7 @@
       "changedFields": [
         "variants"
       ],
-      "listingId": "nationwide-aquatics-usa:8936611905689+8936622948505",
+      "listingId": "nationwide-aquatics-usa:8936611905689",
       "storeSlug": "nationwide-aquatics-usa"
     },
     {
@@ -506,7 +506,7 @@
         "available",
         "variants"
       ],
-      "listingId": "nationwide-aquatics-usa:8936611905689+8936622948505",
+      "listingId": "nationwide-aquatics-usa:8936611905689",
       "storeSlug": "nationwide-aquatics-usa"
     },
     {
@@ -554,7 +554,7 @@
         "available",
         "variants"
       ],
-      "listingId": "nationwide-aquatics-usa:8936611905689+8936622948505",
+      "listingId": "nationwide-aquatics-usa:8936611905689",
       "storeSlug": "nationwide-aquatics-usa"
     },
     {
@@ -614,7 +614,7 @@
         "variants"
       ],
       "confirmedSameUntil": "2026-12-02T03:46:21.487Z",
-      "listingId": "nationwide-aquatics-usa:8936611905689+8936622948505",
+      "listingId": "nationwide-aquatics-usa:8936611905689",
       "storeSlug": "nationwide-aquatics-usa"
     },
     {
@@ -656,6 +656,28 @@
       ],
       "listingId": "imperial-tropicals:10399375622451+8398010155315+9741515096371",
       "storeSlug": "imperial-tropicals"
+    },
+    {
+      "observedAt": "2026-12-19T05:20:13.482Z",
+      "price": 165,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "48942281752729",
+          "label": "Title",
+          "price": 165,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "listingId": "nationwide-aquatics-usa:8936611905689",
+      "storeSlug": "nationwide-aquatics-usa"
     }
   ]
 }

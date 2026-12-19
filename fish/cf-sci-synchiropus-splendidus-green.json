@@ -8,14 +8,14 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Green Mandarin Goby",
-      "lastCheckedAt": "2026-12-18T08:40:41.277Z"
+      "lastCheckedAt": "2026-12-19T05:20:36.748Z"
     },
     {
       "listingId": "aqua-imports:85083",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Green Mandarin Dragonet (Synchiropus splendidus)",
-      "lastCheckedAt": "2026-12-18T08:43:07.264Z"
+      "lastCheckedAt": "2026-12-19T05:22:33.711Z"
     }
   ],
   "events": [
@@ -420,6 +420,64 @@
       "confirmedSameUntil": "2026-12-17T06:01:13.254Z",
       "listingId": "aqua-imports:85083",
       "storeSlug": "aqua-imports"
+    },
+    {
+      "observedAt": "2026-12-19T05:20:36.748Z",
+      "price": 25.75,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "95053053977",
+          "label": "Small (1-1.5\")",
+          "price": 25.75,
+          "available": true
+        },
+        {
+          "id": "29257574470",
+          "label": "Medium (1.5-2.5\")",
+          "price": 31.49,
+          "available": true
+        },
+        {
+          "id": "95055118361",
+          "label": "Large (2.5-3\")",
+          "price": 38.21,
+          "available": true
+        },
+        {
+          "id": "51327618056491",
+          "label": "X-Large (3\"+)",
+          "price": 55.29,
+          "available": true
+        },
+        {
+          "id": "39488646774865",
+          "label": "Small (1.5-2\")",
+          "price": 56.19,
+          "available": true
+        },
+        {
+          "id": "39488646807633",
+          "label": "Medium (2-2.5\")",
+          "price": 61.69,
+          "available": true
+        },
+        {
+          "id": "39488646840401",
+          "label": "Large (2.5-3\")",
+          "price": 71.79,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-18T08:40:41.277Z",
+      "listingId": "aquarium-fish:6636017909841+7903846726",
+      "storeSlug": "aquarium-fish"
     }
   ]
 }

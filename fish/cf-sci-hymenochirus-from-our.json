@@ -8,28 +8,28 @@
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "African Dwarf Frog",
-      "lastCheckedAt": "2026-12-18T08:39:52.718Z"
+      "lastCheckedAt": "2026-12-19T05:19:57.122Z"
     },
     {
       "listingId": "shrimpy-business:9659237433634",
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "African Dwarf Frogs",
-      "lastCheckedAt": "2026-12-18T08:40:16.515Z"
+      "lastCheckedAt": "2026-12-19T05:20:16.714Z"
     },
     {
       "listingId": "aquatic-arts:6567603568726",
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Dwarf African Frog (Hymenochirus curtipes), Tank-Bred",
-      "lastCheckedAt": "2026-12-18T08:39:03.711Z"
+      "lastCheckedAt": "2026-12-19T05:19:18.314Z"
     },
     {
       "listingId": "aqua-imports:58024",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "African Dwarf Frog (Hymenochirus curtipes)",
-      "lastCheckedAt": "2026-12-18T08:43:07.264Z"
+      "lastCheckedAt": "2026-12-19T05:22:33.711Z"
     }
   ],
   "events": [
@@ -166,6 +166,39 @@
       ],
       "listingId": "aqua-imports:58024",
       "storeSlug": "aqua-imports"
+    },
+    {
+      "observedAt": "2026-12-19T05:19:18.314Z",
+      "price": 4.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "39349038153814",
+          "label": "1 Frog",
+          "price": 4.99,
+          "available": true
+        },
+        {
+          "id": "39349038186582",
+          "label": "3 Frogs",
+          "price": 13.99,
+          "available": false
+        },
+        {
+          "id": "39349038219350",
+          "label": "6 Frogs",
+          "price": 29.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-18T08:39:03.711Z",
+      "listingId": "aquatic-arts:6567603568726",
+      "storeSlug": "aquatic-arts"
     }
   ]
 }

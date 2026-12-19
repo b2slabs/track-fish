@@ -8,21 +8,21 @@
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Jack Dempsey Cichlid (Rocio octofasciata), Tank-Bred",
-      "lastCheckedAt": "2026-12-18T08:39:03.711Z"
+      "lastCheckedAt": "2026-12-19T05:19:18.314Z"
     },
     {
       "listingId": "aquarium-fish:5951888774",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Jack Dempsey Cichlid",
-      "lastCheckedAt": "2026-12-18T08:40:41.277Z"
+      "lastCheckedAt": "2026-12-19T05:20:36.748Z"
     },
     {
       "listingId": "imperial-tropicals:8398015529267",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Jack Dempsey Cichlid (Rocio octofasciata)",
-      "lastCheckedAt": "2026-12-18T08:41:12.812Z"
+      "lastCheckedAt": "2026-12-19T05:21:01.834Z"
     }
   ],
   "events": [
@@ -240,6 +240,52 @@
       "confirmedSameUntil": "2026-12-17T05:59:26.570Z",
       "listingId": "aquarium-fish:5951888774",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-19T05:21:01.834Z",
+      "price": 24.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "45611820876083",
+          "label": "1-2\" Unsexed",
+          "price": 9.99,
+          "available": false
+        },
+        {
+          "id": "45611820908851",
+          "label": "2-3” Unsexed",
+          "price": 14.99,
+          "available": false
+        },
+        {
+          "id": "68102455755059",
+          "label": "3-4” Unsexed",
+          "price": 24.99,
+          "available": true
+        },
+        {
+          "id": "68102457164083",
+          "label": "4-5” Unsexed",
+          "price": 34.99,
+          "available": true
+        },
+        {
+          "id": "68147630440755",
+          "label": "5-6” Unsexed",
+          "price": 49.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-18T08:41:12.812Z",
+      "listingId": "imperial-tropicals:8398015529267",
+      "storeSlug": "imperial-tropicals"
     }
   ]
 }

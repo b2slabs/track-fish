@@ -8,28 +8,28 @@
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Blushing Blue Angelfish - M",
-      "lastCheckedAt": "2026-12-18T08:42:30.213Z"
+      "lastCheckedAt": "2026-12-19T05:22:04.792Z"
     },
     {
       "listingId": "aquatic-arts:14747521581423+1563326152790+4930435448918+5006777679958+6719927025750",
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Blue Zebra Angelfish (Pterophyllum scalare), Tank Bred",
-      "lastCheckedAt": "2026-12-18T08:39:03.711Z"
+      "lastCheckedAt": "2026-12-19T05:19:18.314Z"
     },
     {
       "listingId": "aquarium-fish:10311832460+10400435241259+5993494278",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Blue Zebra Angelfish",
-      "lastCheckedAt": "2026-12-18T08:40:41.277Z"
+      "lastCheckedAt": "2026-12-19T05:20:36.748Z"
     },
     {
       "listingId": "imperial-tropicals:8398055244083+8398195360051+8547955245363",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Blue Blushing Angelfish (Pterophyllum scalare)",
-      "lastCheckedAt": "2026-12-18T08:41:12.812Z"
+      "lastCheckedAt": "2026-12-19T05:21:01.834Z"
     },
     {
       "listingId": "aquatic-arts:14747521581423",
@@ -43,7 +43,7 @@
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Blue Pinoy Angelfish (Pterophyllum scalare)",
-      "lastCheckedAt": "2026-12-18T08:43:07.264Z"
+      "lastCheckedAt": "2026-12-19T05:22:33.711Z"
     }
   ],
   "events": [
@@ -1337,6 +1337,91 @@
       "confirmedSameUntil": "2026-12-17T05:59:26.570Z",
       "listingId": "aquarium-fish:10311832460+10400435241259+5993494278",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-19T05:20:36.748Z",
+      "price": 20.19,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "53614476165419",
+          "label": "Blue Pinoy Angelfish (Group of 3)",
+          "price": 63.74,
+          "available": true
+        },
+        {
+          "id": "39644872638545",
+          "label": "Medium",
+          "price": 25.49,
+          "available": true
+        },
+        {
+          "id": "39644872671313",
+          "label": "Large",
+          "price": 33.99,
+          "available": true
+        },
+        {
+          "id": "18968293062",
+          "label": "Small (1\")",
+          "price": 20.19,
+          "available": true
+        },
+        {
+          "id": "23155709837393",
+          "label": "Medium (2\")",
+          "price": 28.39,
+          "available": true
+        },
+        {
+          "id": "23155709870161",
+          "label": "Large (3\")",
+          "price": 40.89,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-18T08:40:41.277Z",
+      "listingId": "aquarium-fish:10311832460+10400435241259+5993494278",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-19T05:22:33.711Z",
+      "price": 14.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "190215",
+          "label": "Default",
+          "price": 19.99,
+          "available": false
+        },
+        {
+          "id": "158729",
+          "label": "Default",
+          "price": 44.99,
+          "available": false
+        },
+        {
+          "id": "80160",
+          "label": "Default",
+          "price": 14.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-18T08:43:07.264Z",
+      "listingId": "aqua-imports:158729+190215+80160",
+      "storeSlug": "aqua-imports"
     }
   ]
 }
