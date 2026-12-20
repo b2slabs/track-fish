@@ -8,21 +8,21 @@
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Rotala Florida Sunset",
-      "lastCheckedAt": "2026-12-19T05:21:44.392Z"
+      "lastCheckedAt": "2026-12-20T05:10:16.182Z"
     },
     {
       "listingId": "buce-plant:7284601290952+7522440609992",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Rotala Florida Sunset",
-      "lastCheckedAt": "2026-12-19T05:21:21.933Z"
+      "lastCheckedAt": "2026-12-20T05:09:53.957Z"
     },
     {
       "listingId": "aqua-imports:186946",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Rotala Florida (Rotala ramosior ‘Florida’)",
-      "lastCheckedAt": "2026-12-19T05:22:33.711Z"
+      "lastCheckedAt": "2026-12-20T05:11:06.031Z"
     }
   ],
   "events": [
@@ -147,6 +147,70 @@
       ],
       "listingId": "aqua-imports:186946",
       "storeSlug": "aqua-imports"
+    },
+    {
+      "observedAt": "2026-12-20T05:09:53.957Z",
+      "price": 9.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "42589297443016",
+          "label": "Rotala Sunset Tissue Culture",
+          "price": 12.99,
+          "available": false
+        },
+        {
+          "id": "41707067769032",
+          "label": "Rotala Florida Sunset",
+          "price": 9.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-19T05:21:21.933Z",
+      "listingId": "buce-plant:7284601290952+7522440609992",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-20T05:10:16.182Z",
+      "price": 9.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "40207478128726",
+          "label": "Bunch",
+          "price": 9.99,
+          "available": false
+        },
+        {
+          "id": "40207478194262",
+          "label": "UNS Tissue Culture",
+          "price": 12.99,
+          "available": false
+        },
+        {
+          "id": "42456095948886",
+          "label": "Aquatic Farmer Tissue Culture",
+          "price": 13.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-19T05:21:44.392Z",
+      "listingId": "glass-aqua:6738760499286",
+      "storeSlug": "glass-aqua"
     }
   ]
 }

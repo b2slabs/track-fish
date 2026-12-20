@@ -8,14 +8,14 @@
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "GlasGarten - Bacter AE (35g)",
-      "lastCheckedAt": "2026-12-19T05:20:16.714Z"
+      "lastCheckedAt": "2026-12-20T05:08:49.844Z"
     },
     {
       "listingId": "nu-aqua-shop:10399094636860",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "GlasGarten Bacter AE",
-      "lastCheckedAt": "2026-12-19T05:22:04.792Z"
+      "lastCheckedAt": "2026-12-20T05:10:36.560Z"
     }
   ],
   "events": [
@@ -68,6 +68,39 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "nu-aqua-shop:10399094636860",
+      "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-20T05:10:36.560Z",
+      "price": 17.79,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "53106790826300",
+          "label": "35g",
+          "price": 17.79,
+          "available": true
+        },
+        {
+          "id": "53106790859068",
+          "label": "70g",
+          "price": 21.99,
+          "available": false
+        },
+        {
+          "id": "53106790891836",
+          "label": "140g",
+          "price": 34.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-19T05:22:04.792Z",
       "listingId": "nu-aqua-shop:10399094636860",
       "storeSlug": "nu-aqua-shop"
     }

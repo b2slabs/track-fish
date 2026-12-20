@@ -8,7 +8,7 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Blue Angelfish",
-      "lastCheckedAt": "2026-12-19T05:20:36.748Z"
+      "lastCheckedAt": "2026-12-20T05:09:09.306Z"
     },
     {
       "listingId": "ck-fish-world:8150014066903",
@@ -22,7 +22,7 @@
       "storeSlug": "dans-fish",
       "storeName": "Dan's Fish",
       "commonName": "Blue Angelfish",
-      "lastCheckedAt": "2026-12-19T05:22:18.089Z"
+      "lastCheckedAt": "2026-12-20T05:10:50.054Z"
     }
   ],
   "events": [
@@ -276,6 +276,28 @@
       "confirmedSameUntil": "2026-12-17T05:59:26.570Z",
       "listingId": "aquarium-fish:10071857627435",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-20T05:10:50.054Z",
+      "price": 24.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "51533866205482",
+          "label": "Unsexed",
+          "price": 24.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-19T05:22:18.089Z",
+      "listingId": "dans-fish:10127095431466",
+      "storeSlug": "dans-fish"
     }
   ]
 }

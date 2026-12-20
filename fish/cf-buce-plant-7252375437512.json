@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Echinodorus Ozelot Narrow Mini",
-      "lastCheckedAt": "2026-12-19T05:21:21.933Z"
+      "lastCheckedAt": "2026-12-20T05:09:53.957Z"
     },
     {
       "listingId": "glass-aqua:6712635097174",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Echinodorus Ozelot Narrow Mini",
-      "lastCheckedAt": "2026-12-19T05:21:44.392Z"
+      "lastCheckedAt": "2026-12-20T05:10:16.182Z"
     }
   ],
   "events": [
@@ -731,6 +731,57 @@
         "variants"
       ],
       "confirmedSameUntil": "2026-12-09T15:16:43.300Z",
+      "listingId": "glass-aqua:6712635097174",
+      "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-20T05:09:53.957Z",
+      "price": 7.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "41592249516232",
+          "label": "Title",
+          "price": 7.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-19T05:21:21.933Z",
+      "listingId": "buce-plant:7252375437512",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-20T05:10:16.182Z",
+      "price": 6.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "43427040952406",
+          "label": "Potted",
+          "price": 7.99,
+          "available": false
+        },
+        {
+          "id": "43427040985174",
+          "label": "Bunch",
+          "price": 6.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-19T05:21:44.392Z",
       "listingId": "glass-aqua:6712635097174",
       "storeSlug": "glass-aqua"
     }
