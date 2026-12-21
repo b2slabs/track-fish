@@ -8,56 +8,56 @@
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Brazilian Pennywort (Hydrocotyle leucocephala)",
-      "lastCheckedAt": "2026-12-20T05:09:34.234Z"
+      "lastCheckedAt": "2026-12-21T05:47:43.166Z"
     },
     {
       "listingId": "daku-aquatics:8741033443546",
       "storeSlug": "daku-aquatics",
       "storeName": "Daku Aquatics",
       "commonName": "Brazilian Pennywort",
-      "lastCheckedAt": "2026-12-20T05:09:51.623Z"
+      "lastCheckedAt": "2026-12-21T05:48:05.733Z"
     },
     {
       "listingId": "nu-aqua-shop:10127075737916",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Brazilian Pennywort",
-      "lastCheckedAt": "2026-12-20T05:10:36.560Z"
+      "lastCheckedAt": "2026-12-21T05:49:02.755Z"
     },
     {
       "listingId": "flip-aquatics:5002072490086",
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Brazilian Pennywort",
-      "lastCheckedAt": "2026-12-20T05:08:56.140Z"
+      "lastCheckedAt": "2026-12-21T05:46:53.335Z"
     },
     {
       "listingId": "glass-aqua:4581901467734",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Hydrocotyle Leucocephala",
-      "lastCheckedAt": "2026-12-20T05:10:16.182Z"
+      "lastCheckedAt": "2026-12-21T05:48:36.833Z"
     },
     {
       "listingId": "aquatic-arts:14650247676271+4740998854",
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Brazilian Pennywort (Hydrocotyle leucocephala), Bunched",
-      "lastCheckedAt": "2026-12-20T05:07:52.692Z"
+      "lastCheckedAt": "2026-12-21T05:45:31.010Z"
     },
     {
       "listingId": "aqua-imports:60110",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Brazilian Pennywort (Hydrocotyle leucocephala)",
-      "lastCheckedAt": "2026-12-20T05:11:06.031Z"
+      "lastCheckedAt": "2026-12-21T05:49:31.328Z"
     },
     {
       "listingId": "buce-plant:4649369796689+9625754253",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Hydrocotyle Leucocephala",
-      "lastCheckedAt": "2026-12-20T05:09:53.957Z"
+      "lastCheckedAt": "2026-12-21T05:48:08.462Z"
     }
   ],
   "events": [
@@ -1427,6 +1427,55 @@
       "confirmedSameUntil": "2026-12-16T11:51:22.123Z",
       "listingId": "glass-aqua:4581901467734",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-21T05:48:08.462Z",
+      "price": 7.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "32449584627793",
+          "label": "Potted",
+          "price": 8.99,
+          "available": false
+        },
+        {
+          "id": "35886208141",
+          "label": "Hydrocotyle Leucocephala",
+          "price": 7.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-20T05:09:53.957Z",
+      "listingId": "buce-plant:4649369796689+9625754253",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-21T05:49:02.755Z",
+      "price": 7.64,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "52016138846524",
+          "label": "Title",
+          "price": 7.64,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-20T05:10:36.560Z",
+      "listingId": "nu-aqua-shop:10127075737916",
+      "storeSlug": "nu-aqua-shop"
     }
   ]
 }

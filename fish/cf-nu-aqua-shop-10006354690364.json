@@ -8,7 +8,7 @@
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Betta Albimarginata - PAIR",
-      "lastCheckedAt": "2026-12-20T05:10:36.560Z"
+      "lastCheckedAt": "2026-12-21T05:49:02.755Z"
     },
     {
       "listingId": "wet-spot-tropical-fish:685656+685658+689998+765932",
@@ -22,7 +22,7 @@
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Betta albimarginata",
-      "lastCheckedAt": "2026-12-20T05:11:06.031Z"
+      "lastCheckedAt": "2026-12-21T05:49:31.328Z"
     }
   ],
   "events": [
@@ -358,6 +358,40 @@
       "confirmedSameUntil": "2026-12-18T08:42:58.658Z",
       "listingId": "wet-spot-tropical-fish:685656+685658+689998+765932",
       "storeSlug": "wet-spot-tropical-fish"
+    },
+    {
+      "observedAt": "2026-12-21T05:49:02.755Z",
+      "price": 31.44,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "68252310569276",
+          "label": "Pair",
+          "price": 63.74,
+          "available": false
+        },
+        {
+          "id": "68252310602044",
+          "label": "Female",
+          "price": 31.44,
+          "available": true
+        },
+        {
+          "id": "68252310634812",
+          "label": "Male",
+          "price": 31.44,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-20T05:10:36.560Z",
+      "listingId": "nu-aqua-shop:10006354690364",
+      "storeSlug": "nu-aqua-shop"
     }
   ]
 }

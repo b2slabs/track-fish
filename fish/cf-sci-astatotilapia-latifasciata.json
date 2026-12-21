@@ -8,14 +8,14 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Obliquidens Zebra Cichlid",
-      "lastCheckedAt": "2026-12-20T05:09:09.306Z"
+      "lastCheckedAt": "2026-12-21T05:47:10.625Z"
     },
     {
       "listingId": "imperial-tropicals:8397974372659",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Zebra Obliquidens (Astatotilapia latifasciata)",
-      "lastCheckedAt": "2026-12-20T05:09:34.234Z"
+      "lastCheckedAt": "2026-12-21T05:47:43.166Z"
     }
   ],
   "events": [
@@ -334,6 +334,81 @@
       "confirmedSameUntil": "2026-12-17T05:59:26.570Z",
       "listingId": "aquarium-fish:791802380407",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-21T05:47:43.166Z",
+      "price": 11.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "45611721195827",
+          "label": "1-2\" Unsexed",
+          "price": 6.99,
+          "available": false
+        },
+        {
+          "id": "45611721228595",
+          "label": "(5 Pack) 1-2\" Unsexed",
+          "price": 29.99,
+          "available": false
+        },
+        {
+          "id": "45611721261363",
+          "label": "2-3\" Unsexed",
+          "price": 11.99,
+          "available": true
+        },
+        {
+          "id": "51878257230131",
+          "label": "(5 Pack) 2-3\" Unsexed",
+          "price": 54.99,
+          "available": true
+        },
+        {
+          "id": "45611721326899",
+          "label": "3-4\" Female",
+          "price": 14.99,
+          "available": true
+        },
+        {
+          "id": "45611721294131",
+          "label": "3-4\" Male",
+          "price": 24.99,
+          "available": true
+        },
+        {
+          "id": "45611721359667",
+          "label": "3-4\" Pair (1 Male, 1 Female)",
+          "price": 34.99,
+          "available": false
+        },
+        {
+          "id": "45611721392435",
+          "label": "3-4\" Breeder Pack (1 Male, 3 Female)",
+          "price": 54.99,
+          "available": true
+        },
+        {
+          "id": "45611721425203",
+          "label": "4-5” Male",
+          "price": 39.99,
+          "available": false
+        },
+        {
+          "id": "68420691624243",
+          "label": "BOGO: 2 FISH TOTAL PER BOGO · 2–3″ Unsexed",
+          "price": 23.98,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-20T05:09:34.234Z",
+      "listingId": "imperial-tropicals:8397974372659",
+      "storeSlug": "imperial-tropicals"
     }
   ]
 }

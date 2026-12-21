@@ -8,28 +8,28 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Gardneri Killifish",
-      "lastCheckedAt": "2026-12-20T05:09:09.306Z"
+      "lastCheckedAt": "2026-12-21T05:47:10.625Z"
     },
     {
       "listingId": "imperial-tropicals:8398108819763",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Gardneri Killifish (Fundulopanchax gardneri)",
-      "lastCheckedAt": "2026-12-20T05:09:34.234Z"
+      "lastCheckedAt": "2026-12-21T05:47:43.166Z"
     },
     {
       "listingId": "nu-aqua-shop:10278871761212",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Gardneri Killifish",
-      "lastCheckedAt": "2026-12-20T05:10:36.560Z"
+      "lastCheckedAt": "2026-12-21T05:49:02.755Z"
     },
     {
       "listingId": "aqua-imports:85048",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Gardneri Killifish (Fundulopanchax gardneri)",
-      "lastCheckedAt": "2026-12-20T05:11:06.031Z"
+      "lastCheckedAt": "2026-12-21T05:49:31.328Z"
     }
   ],
   "events": [
@@ -308,6 +308,69 @@
       "confirmedSameUntil": "2026-12-17T05:59:26.570Z",
       "listingId": "aquarium-fish:6548624006",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-21T05:47:43.166Z",
+      "price": 5.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "45612126699827",
+          "label": "0.5-1\" Unsexed",
+          "price": 5.99,
+          "available": false
+        },
+        {
+          "id": "50480807641395",
+          "label": "1-2\" Unsexed",
+          "price": 7.99,
+          "available": false
+        },
+        {
+          "id": "45612126732595",
+          "label": "1-2\" Pair (1 Male, 1 Female)",
+          "price": 24.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-20T05:09:34.234Z",
+      "listingId": "imperial-tropicals:8398108819763",
+      "storeSlug": "imperial-tropicals"
+    },
+    {
+      "observedAt": "2026-12-21T05:49:02.755Z",
+      "price": 15.29,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "52660832600380",
+          "label": "Male",
+          "price": 15.29,
+          "available": false
+        },
+        {
+          "id": "52660832633148",
+          "label": "Pair",
+          "price": 33.14,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-20T05:10:36.560Z",
+      "listingId": "nu-aqua-shop:10278871761212",
+      "storeSlug": "nu-aqua-shop"
     }
   ]
 }

@@ -8,14 +8,14 @@
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Aqua Worx Flux - Stainless Steel Lily Pipes",
-      "lastCheckedAt": "2026-12-20T05:10:16.182Z"
+      "lastCheckedAt": "2026-12-21T05:48:36.833Z"
     },
     {
       "listingId": "buce-plant:7600774021320+7600774119624",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Aqua Worx Flux Stainless Steel Lily Pipes",
-      "lastCheckedAt": "2026-12-20T05:09:53.957Z"
+      "lastCheckedAt": "2026-12-21T05:48:08.462Z"
     }
   ],
   "events": [
@@ -265,6 +265,46 @@
       ],
       "listingId": "glass-aqua:6961601019990",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-21T05:48:08.462Z",
+      "price": 38.69,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "42885137301704",
+          "label": "12/16MM [1/2\"] + SKIMMER",
+          "price": 47.69,
+          "available": true
+        },
+        {
+          "id": "42885137334472",
+          "label": "16/22MM [5/8\"] + SKIMMER",
+          "price": 52.19,
+          "available": false
+        },
+        {
+          "id": "42885137039560",
+          "label": "12/16MM [1/2\"]",
+          "price": 38.69,
+          "available": true
+        },
+        {
+          "id": "42885137105096",
+          "label": "16/22MM [5/8\"]",
+          "price": 41.39,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-20T05:09:53.957Z",
+      "listingId": "buce-plant:7600774021320+7600774119624",
+      "storeSlug": "buce-plant"
     }
   ]
 }

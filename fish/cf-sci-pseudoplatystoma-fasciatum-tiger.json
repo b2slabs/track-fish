@@ -8,28 +8,28 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Tiger Shovelnose Catfish",
-      "lastCheckedAt": "2026-12-20T05:09:09.306Z"
+      "lastCheckedAt": "2026-12-21T05:47:10.625Z"
     },
     {
       "listingId": "global-exoticquatics:8256106889408",
       "storeSlug": "global-exoticquatics",
       "storeName": "Global Exoticquatics",
       "commonName": "Tiger Shovelnose Catfish",
-      "lastCheckedAt": "2026-12-20T05:10:30.178Z"
+      "lastCheckedAt": "2026-12-21T05:48:54.774Z"
     },
     {
       "listingId": "monster-aquarium:6988421595345+7273907159249+7360249856209+7479314055377",
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Tiger Shovelnose Catfish (Pseudoplatystoma fasciatum)",
-      "lastCheckedAt": "2026-12-20T05:08:17.948Z"
+      "lastCheckedAt": "2026-12-21T05:46:04.061Z"
     },
     {
       "listingId": "aqua-imports:42646+88302",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Tiger Shovelnose Catfish (Pseudoplatystoma fasciatum)",
-      "lastCheckedAt": "2026-12-20T05:11:06.031Z"
+      "lastCheckedAt": "2026-12-21T05:49:31.328Z"
     }
   ],
   "events": [
@@ -440,6 +440,53 @@
       "confirmedSameUntil": "2026-12-17T05:59:26.570Z",
       "listingId": "aquarium-fish:11251209420",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-21T05:46:04.061Z",
+      "price": 37.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "42263161635025",
+          "label": "6-7\"",
+          "price": 120,
+          "available": false
+        },
+        {
+          "id": "41956907942097",
+          "label": "6-7”",
+          "price": 4999.99,
+          "available": false
+        },
+        {
+          "id": "42305569128657",
+          "label": "2.5-3”",
+          "price": 37.99,
+          "available": false
+        },
+        {
+          "id": "41618111299793",
+          "label": "4-5\"",
+          "price": 60,
+          "available": false
+        },
+        {
+          "id": "40903307788497",
+          "label": "6-7”",
+          "price": 260,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-20T05:08:17.948Z",
+      "listingId": "monster-aquarium:6988421595345+7273907159249+7360249856209+7479314055377",
+      "storeSlug": "monster-aquarium"
     }
   ]
 }

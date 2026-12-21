@@ -8,21 +8,21 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Limnophila aromatica - Tissue Culture",
-      "lastCheckedAt": "2026-12-20T05:09:09.306Z"
+      "lastCheckedAt": "2026-12-21T05:47:10.625Z"
     },
     {
       "listingId": "aquatic-arts:6633463054422+8578144141591",
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Limnophila Aromatica AKA Rice Paddy Herb (Limnophila aromatica), Bunch",
-      "lastCheckedAt": "2026-12-20T05:07:52.692Z"
+      "lastCheckedAt": "2026-12-21T05:45:31.010Z"
     },
     {
       "listingId": "glass-aqua:3876108632150+6674773114966",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Limnophila Aromatica",
-      "lastCheckedAt": "2026-12-20T05:10:16.182Z"
+      "lastCheckedAt": "2026-12-21T05:48:36.833Z"
     },
     {
       "listingId": "aquatic-arts:6633463054422",
@@ -36,7 +36,7 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Limnophila Aromatica",
-      "lastCheckedAt": "2026-12-20T05:09:53.957Z"
+      "lastCheckedAt": "2026-12-21T05:48:08.462Z"
     }
   ],
   "events": [
@@ -873,6 +873,85 @@
       "confirmedSameUntil": "2026-12-17T05:59:26.570Z",
       "listingId": "aquarium-fish:10106311115051",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-21T05:48:08.462Z",
+      "price": 6.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "45278695162056",
+          "label": "Limnophila Aromatica Mini UNS Tissue Culture",
+          "price": 13.99,
+          "available": true
+        },
+        {
+          "id": "43949798916296",
+          "label": "Limnophila Aromatica Mini",
+          "price": 6.99,
+          "available": true
+        },
+        {
+          "id": "41269034877128",
+          "label": "Limnophila Aromatica Aquatic Farmer Tissue Culture",
+          "price": 9.99,
+          "available": true
+        },
+        {
+          "id": "199708573709",
+          "label": "Lead Bunch",
+          "price": 6.99,
+          "available": false
+        },
+        {
+          "id": "12396219662417",
+          "label": "3 Bunches + 1 Free",
+          "price": 17.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-20T05:09:53.957Z",
+      "listingId": "buce-plant:29004857357+7155006406856+8010694525128+8361496576200",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-21T05:48:36.833Z",
+      "price": 9.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "39629612515414",
+          "label": "Limnophila Aromatica Tissue Culture",
+          "price": 9.99,
+          "available": true
+        },
+        {
+          "id": "42188735184982",
+          "label": "Bunch",
+          "price": 6.99,
+          "available": false
+        },
+        {
+          "id": "42188735217750",
+          "label": "Aquatic Farmer Tissue Culture",
+          "price": 9.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-20T05:10:16.182Z",
+      "listingId": "glass-aqua:3876108632150+6674773114966",
+      "storeSlug": "glass-aqua"
     }
   ]
 }

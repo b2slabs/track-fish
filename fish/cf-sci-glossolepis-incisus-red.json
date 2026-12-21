@@ -8,35 +8,35 @@
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Red Rainbow ( Glossolepis incisus)",
-      "lastCheckedAt": "2026-12-20T05:08:17.948Z"
+      "lastCheckedAt": "2026-12-21T05:46:04.061Z"
     },
     {
       "listingId": "aquahuna:1780789313579",
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "Red Rainbow Fish",
-      "lastCheckedAt": "2026-12-20T05:08:30.730Z"
+      "lastCheckedAt": "2026-12-21T05:46:20.645Z"
     },
     {
       "listingId": "aquarium-fish:6007383430",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Red Rainbowfish",
-      "lastCheckedAt": "2026-12-20T05:09:09.306Z"
+      "lastCheckedAt": "2026-12-21T05:47:10.625Z"
     },
     {
       "listingId": "aqua-imports:38735",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "New Guinea Red Rainbow (Glossolepis incisus)",
-      "lastCheckedAt": "2026-12-20T05:11:06.031Z"
+      "lastCheckedAt": "2026-12-21T05:49:31.328Z"
     },
     {
       "listingId": "imperial-tropicals:8397977092403",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Irian Red Rainbowfish (Glossolepis incisus)",
-      "lastCheckedAt": "2026-12-20T05:09:34.234Z"
+      "lastCheckedAt": "2026-12-21T05:47:43.166Z"
     }
   ],
   "events": [
@@ -712,6 +712,64 @@
       "confirmedSameUntil": "2026-12-18T08:40:41.277Z",
       "listingId": "aquarium-fish:6007383430",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-21T05:47:43.166Z",
+      "price": 29.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "48251160920371",
+          "label": "1-2\" Unsexed",
+          "price": 10.99,
+          "available": false
+        },
+        {
+          "id": "47766944776499",
+          "label": "2-3” Unsexed",
+          "price": 12.99,
+          "available": false
+        },
+        {
+          "id": "45611726668083",
+          "label": "2-3\" Female",
+          "price": 14.99,
+          "available": false
+        },
+        {
+          "id": "45611726635315",
+          "label": "2-3\" Male",
+          "price": 16.99,
+          "available": false
+        },
+        {
+          "id": "51467944231219",
+          "label": "2-3\" Pair (1 Male, 1 Female)",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "id": "45611726700851",
+          "label": "2-3\" Breeder pack  (1 Male, 3 Female)",
+          "price": 54.99,
+          "available": false
+        },
+        {
+          "id": "51281548771635",
+          "label": "3-4\" Male",
+          "price": 26.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-20T05:09:34.234Z",
+      "listingId": "imperial-tropicals:8397977092403",
+      "storeSlug": "imperial-tropicals"
     }
   ]
 }

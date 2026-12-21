@@ -8,56 +8,56 @@
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Least Rasbora (Boraras urophthalmoides)",
-      "lastCheckedAt": "2026-12-20T05:07:52.692Z"
+      "lastCheckedAt": "2026-12-21T05:45:31.010Z"
     },
     {
       "listingId": "aquarium-fish:15405746290987",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Exclamation Rasbora",
-      "lastCheckedAt": "2026-12-20T05:09:09.306Z"
+      "lastCheckedAt": "2026-12-21T05:47:10.625Z"
     },
     {
       "listingId": "aquahuna:1774271103019",
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "Exclamation Point Rasbora",
-      "lastCheckedAt": "2026-12-20T05:08:30.730Z"
+      "lastCheckedAt": "2026-12-21T05:46:20.645Z"
     },
     {
       "listingId": "shrimpy-business:9101521715490",
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Exclamation Point Rasbora",
-      "lastCheckedAt": "2026-12-20T05:08:49.844Z"
+      "lastCheckedAt": "2026-12-21T05:46:45.319Z"
     },
     {
       "listingId": "nu-aqua-shop:10145117307196",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Exclamation Point Rasbora",
-      "lastCheckedAt": "2026-12-20T05:10:36.560Z"
+      "lastCheckedAt": "2026-12-21T05:49:02.755Z"
     },
     {
       "listingId": "flip-aquatics:458425040936",
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Exclamation Point Rasbora | Boraras urophthalmoides",
-      "lastCheckedAt": "2026-12-20T05:08:56.140Z"
+      "lastCheckedAt": "2026-12-21T05:46:53.335Z"
     },
     {
       "listingId": "dans-fish:10127082488106",
       "storeSlug": "dans-fish",
       "storeName": "Dan's Fish",
       "commonName": "Exclamation Point Rasbora",
-      "lastCheckedAt": "2026-12-20T05:10:50.054Z"
+      "lastCheckedAt": "2026-12-21T05:49:20.062Z"
     },
     {
       "listingId": "aqua-imports:46042",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Exclamation Point / Least Rasbora (Boraras urophthalmoides)",
-      "lastCheckedAt": "2026-12-20T05:11:06.031Z"
+      "lastCheckedAt": "2026-12-21T05:49:31.328Z"
     }
   ],
   "events": [
@@ -1310,6 +1310,68 @@
       "confirmedSameUntil": "2026-12-18T08:40:41.277Z",
       "listingId": "aquarium-fish:15405746290987",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-21T05:49:02.755Z",
+      "price": 16.04,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "52576132268348",
+          "label": "Single",
+          "price": 5.94,
+          "available": false
+        },
+        {
+          "id": "52576132301116",
+          "label": "Group of 3",
+          "price": 16.04,
+          "available": true
+        },
+        {
+          "id": "52576132333884",
+          "label": "Group of 6",
+          "price": 30.3,
+          "available": false
+        },
+        {
+          "id": "52576132366652",
+          "label": "Group of 12",
+          "price": 57.03,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-20T05:10:36.560Z",
+      "listingId": "nu-aqua-shop:10145117307196",
+      "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-21T05:49:20.062Z",
+      "price": 7.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "51533826916650",
+          "label": "Unsexed",
+          "price": 7.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-20T05:10:50.054Z",
+      "listingId": "dans-fish:10127082488106",
+      "storeSlug": "dans-fish"
     }
   ]
 }

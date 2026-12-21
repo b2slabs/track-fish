@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Grey River Slate",
-      "lastCheckedAt": "2026-12-20T05:09:53.957Z"
+      "lastCheckedAt": "2026-12-21T05:48:08.462Z"
     },
     {
       "listingId": "glass-aqua:6732672008278",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Grey River Slate",
-      "lastCheckedAt": "2026-12-20T05:10:16.182Z"
+      "lastCheckedAt": "2026-12-21T05:48:36.833Z"
     }
   ],
   "events": [
@@ -134,6 +134,46 @@
       "confirmedSameUntil": "2026-12-19T05:21:44.392Z",
       "listingId": "glass-aqua:6732672008278",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-21T05:48:08.462Z",
+      "price": 44.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "41764831658184",
+          "label": "5LB",
+          "price": 24.99,
+          "available": false
+        },
+        {
+          "id": "41764831690952",
+          "label": "10LB",
+          "price": 44.99,
+          "available": true
+        },
+        {
+          "id": "41764831723720",
+          "label": "20LB",
+          "price": 89.99,
+          "available": true
+        },
+        {
+          "id": "43023888318664",
+          "label": "30LB",
+          "price": 134.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-20T05:09:53.957Z",
+      "listingId": "buce-plant:7300441899208",
+      "storeSlug": "buce-plant"
     }
   ]
 }

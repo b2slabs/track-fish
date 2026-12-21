@@ -8,28 +8,28 @@
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Silver Zebra Angel (Pterophyllum scalare)",
-      "lastCheckedAt": "2026-12-20T05:08:17.948Z"
+      "lastCheckedAt": "2026-12-21T05:46:04.061Z"
     },
     {
       "listingId": "aquarium-fish:5993637318",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Silver Angelfish",
-      "lastCheckedAt": "2026-12-20T05:09:09.306Z"
+      "lastCheckedAt": "2026-12-21T05:47:10.625Z"
     },
     {
       "listingId": "imperial-tropicals:8398157906227",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Silver Angelfish (Pterophyllum scalare)",
-      "lastCheckedAt": "2026-12-20T05:09:34.234Z"
+      "lastCheckedAt": "2026-12-21T05:47:43.166Z"
     },
     {
       "listingId": "nu-aqua-shop:10006360490300",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Silver Angelfish",
-      "lastCheckedAt": "2026-12-20T05:10:36.560Z"
+      "lastCheckedAt": "2026-12-21T05:49:02.755Z"
     }
   ],
   "events": [
@@ -424,6 +424,34 @@
       "confirmedSameUntil": "2026-12-17T05:59:26.570Z",
       "listingId": "aquarium-fish:5993637318",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-21T05:49:02.755Z",
+      "price": 12.74,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "51634006196540",
+          "label": "Small",
+          "price": 7.62,
+          "available": false
+        },
+        {
+          "id": "51634006229308",
+          "label": "Large",
+          "price": 12.74,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-20T05:10:36.560Z",
+      "listingId": "nu-aqua-shop:10006360490300",
+      "storeSlug": "nu-aqua-shop"
     }
   ]
 }
