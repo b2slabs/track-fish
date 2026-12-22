@@ -8,28 +8,28 @@
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "Yellow Pigeon Discus",
-      "lastCheckedAt": "2026-12-21T12:15:52.399Z"
+      "lastCheckedAt": "2026-12-22T06:50:47.329Z"
     },
     {
       "listingId": "aquarium-fish:1422387052614",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Yellow Marlboro Discus",
-      "lastCheckedAt": "2026-12-21T12:16:35.152Z"
+      "lastCheckedAt": "2026-12-22T06:51:36.023Z"
     },
     {
       "listingId": "monster-aquarium:7032808734929+7032809259217+7479509582033+7479510073553",
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Yellow Discus (Symphysodon aequifasciatus)",
-      "lastCheckedAt": "2026-12-21T12:15:38.293Z"
+      "lastCheckedAt": "2026-12-22T06:50:30.953Z"
     },
     {
       "listingId": "global-exoticquatics:8519179796672",
       "storeSlug": "global-exoticquatics",
       "storeName": "Global Exoticquatics",
       "commonName": "Yellow Pigeon Discus",
-      "lastCheckedAt": "2026-12-21T12:18:04.041Z"
+      "lastCheckedAt": "2026-12-22T06:53:17.106Z"
     }
   ],
   "events": [
@@ -678,6 +678,57 @@
       "confirmedSameUntil": "2026-12-17T05:59:26.570Z",
       "listingId": "aquarium-fish:1422387052614",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-22T06:50:30.953Z",
+      "price": 69.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "42263592435921",
+          "label": "5”",
+          "price": 94.99,
+          "available": false
+        },
+        {
+          "id": "42263591354577",
+          "label": "4”-4.5”",
+          "price": 79.99,
+          "available": true
+        },
+        {
+          "id": "42912421314769",
+          "label": "3\"-4\"",
+          "price": 68.99,
+          "available": false
+        },
+        {
+          "id": "41152149455057",
+          "label": "3-4\"",
+          "price": 69.99,
+          "available": true
+        },
+        {
+          "id": "41041245470929",
+          "label": "4-5\"",
+          "price": 88.99,
+          "available": false
+        },
+        {
+          "id": "42424240046289",
+          "label": "4”",
+          "price": 78.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-21T12:15:38.293Z",
+      "listingId": "monster-aquarium:7032808734929+7032809259217+7479509582033+7479510073553",
+      "storeSlug": "monster-aquarium"
     }
   ]
 }

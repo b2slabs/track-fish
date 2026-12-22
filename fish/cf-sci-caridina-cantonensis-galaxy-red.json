@@ -8,28 +8,28 @@
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "Red Galaxy Shrimp Mix",
-      "lastCheckedAt": "2026-12-21T12:15:52.399Z"
+      "lastCheckedAt": "2026-12-22T06:50:47.329Z"
     },
     {
       "listingId": "buce-plant:7552032637128",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Red Galaxy Pinto Shrimp",
-      "lastCheckedAt": "2026-12-21T12:17:24.118Z"
+      "lastCheckedAt": "2026-12-22T06:52:32.064Z"
     },
     {
       "listingId": "aquatic-arts:6658566619222",
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Red Galaxy Pinto Shrimp (Caridina cantonensis, A Grade), Tank-Bred",
-      "lastCheckedAt": "2026-12-21T12:15:09.995Z"
+      "lastCheckedAt": "2026-12-22T06:49:57.783Z"
     },
     {
       "listingId": "shrimpy-business:6651164491861",
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Red Galaxy Pinto Shrimp",
-      "lastCheckedAt": "2026-12-21T12:16:13.533Z"
+      "lastCheckedAt": "2026-12-22T06:51:11.326Z"
     }
   ],
   "events": [
@@ -791,6 +791,45 @@
       ],
       "listingId": "buce-plant:7552032637128",
       "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-22T06:51:11.326Z",
+      "price": 49.95,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "39612287025237",
+          "label": "3 Shrimp",
+          "price": 49.95,
+          "available": true
+        },
+        {
+          "id": "39612287058005",
+          "label": "6 Shrimp",
+          "price": 89.95,
+          "available": true
+        },
+        {
+          "id": "51662848262434",
+          "label": "12 Shrimp",
+          "price": 169.95,
+          "available": true
+        },
+        {
+          "id": "51662848295202",
+          "label": "24 Shrimp",
+          "price": 319.95,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-21T12:16:13.533Z",
+      "listingId": "shrimpy-business:6651164491861",
+      "storeSlug": "shrimpy-business"
     }
   ]
 }

@@ -8,35 +8,35 @@
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Micro Sword",
-      "lastCheckedAt": "2026-12-21T12:16:20.510Z"
+      "lastCheckedAt": "2026-12-22T06:51:19.224Z"
     },
     {
       "listingId": "nu-aqua-shop:10006318154044",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Micro Sword",
-      "lastCheckedAt": "2026-12-21T12:18:11.119Z"
+      "lastCheckedAt": "2026-12-22T06:53:24.956Z"
     },
     {
       "listingId": "aquarium-fish:10106310132011",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Lilaeopsis brasiliensis - Tissue Culture",
-      "lastCheckedAt": "2026-12-21T12:16:35.152Z"
+      "lastCheckedAt": "2026-12-22T06:51:36.023Z"
     },
     {
       "listingId": "aquatic-arts:14651939488111+3593931292758+4736623494",
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Micro Sword (Lilaeopsis brasiliensis)",
-      "lastCheckedAt": "2026-12-21T12:15:09.995Z"
+      "lastCheckedAt": "2026-12-22T06:49:57.783Z"
     },
     {
       "listingId": "buce-plant:4373715615825+9520384525",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Micro Sword / Lilaeopsis Novaezelandiae",
-      "lastCheckedAt": "2026-12-21T12:17:24.118Z"
+      "lastCheckedAt": "2026-12-22T06:52:32.064Z"
     }
   ],
   "events": [
@@ -882,6 +882,46 @@
       "confirmedSameUntil": "2026-12-20T05:10:36.560Z",
       "listingId": "nu-aqua-shop:10006318154044",
       "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-22T06:52:32.064Z",
+      "price": 9.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "35246704589",
+          "label": "Pot",
+          "price": 6.99,
+          "available": false
+        },
+        {
+          "id": "12425334521937",
+          "label": "3 Pot Package",
+          "price": 16.99,
+          "available": false
+        },
+        {
+          "id": "12425334554705",
+          "label": "5 Pot Package",
+          "price": 24.99,
+          "available": false
+        },
+        {
+          "id": "31267363586129",
+          "label": "Lilaeopsis Brasilensis Aquatic Farmer Tissue Culture",
+          "price": 9.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-21T12:17:24.118Z",
+      "listingId": "buce-plant:4373715615825+9520384525",
+      "storeSlug": "buce-plant"
     }
   ]
 }

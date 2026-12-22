@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Aridarum Caulecens Sp. White Fang",
-      "lastCheckedAt": "2026-12-21T12:17:24.118Z"
+      "lastCheckedAt": "2026-12-22T06:52:32.064Z"
     },
     {
       "listingId": "glass-aqua:3885592510550",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Aridarum Caulescens White Fang",
-      "lastCheckedAt": "2026-12-21T12:17:48.645Z"
+      "lastCheckedAt": "2026-12-22T06:52:59.792Z"
     }
   ],
   "events": [
@@ -56,6 +56,50 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "glass-aqua:3885592510550",
+      "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-22T06:52:32.064Z",
+      "price": 19.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "23389239378001",
+          "label": "Title",
+          "price": 19.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-21T12:17:24.118Z",
+      "listingId": "buce-plant:3044644978769",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-22T06:52:59.792Z",
+      "price": 19.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "29250620620886",
+          "label": "Title",
+          "price": 19.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-21T12:17:48.645Z",
       "listingId": "glass-aqua:3885592510550",
       "storeSlug": "glass-aqua"
     }
