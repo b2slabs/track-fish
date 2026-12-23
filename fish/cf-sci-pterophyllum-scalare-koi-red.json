@@ -8,21 +8,21 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Red Head Koi Angelfish",
-      "lastCheckedAt": "2026-12-22T06:51:36.023Z"
+      "lastCheckedAt": "2026-12-23T06:09:53.446Z"
     },
     {
       "listingId": "aquahuna:1709533954091",
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "Red Koi Angelfish M",
-      "lastCheckedAt": "2026-12-22T06:50:47.329Z"
+      "lastCheckedAt": "2026-12-23T06:09:05.632Z"
     },
     {
       "listingId": "imperial-tropicals:8398111244595+8765217767731",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Red Koi Angelfish (Pterophyllum scalare)",
-      "lastCheckedAt": "2026-12-22T06:52:07.555Z"
+      "lastCheckedAt": "2026-12-23T06:10:24.112Z"
     }
   ],
   "events": [
@@ -307,6 +307,53 @@
       "confirmedSameUntil": "2026-12-17T05:59:26.570Z",
       "listingId": "aquarium-fish:5993583238",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-23T06:10:24.112Z",
+      "price": 49.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "47240061780275",
+          "label": "1-2” Unsexed",
+          "price": 34.99,
+          "available": false
+        },
+        {
+          "id": "47240061813043",
+          "label": "2-3\" Unsexed",
+          "price": 49.99,
+          "available": true
+        },
+        {
+          "id": "49472970686771",
+          "label": "3-4\" Unsexed",
+          "price": 69.99,
+          "available": false
+        },
+        {
+          "id": "45612131844403",
+          "label": "1-2” Unsexed",
+          "price": 19.99,
+          "available": false
+        },
+        {
+          "id": "45612131877171",
+          "label": "2-3\" Unsexed",
+          "price": 29.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-22T06:52:07.555Z",
+      "listingId": "imperial-tropicals:8398111244595+8765217767731",
+      "storeSlug": "imperial-tropicals"
     }
   ]
 }

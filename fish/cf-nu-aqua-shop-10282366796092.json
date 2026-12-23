@@ -8,14 +8,14 @@
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Bumblebee Otocinclus",
-      "lastCheckedAt": "2026-12-22T06:53:24.956Z"
+      "lastCheckedAt": "2026-12-23T06:11:41.534Z"
     },
     {
       "listingId": "aqua-imports:138833",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Bumblebee Oto (Rhinotocinclus isabelae)",
-      "lastCheckedAt": "2026-12-22T06:54:01.748Z"
+      "lastCheckedAt": "2026-12-23T06:12:17.887Z"
     }
   ],
   "events": [
@@ -146,6 +146,28 @@
       "confirmedSameUntil": "2026-12-20T05:10:36.560Z",
       "listingId": "nu-aqua-shop:10282366796092",
       "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-23T06:12:17.887Z",
+      "price": 19.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "138833",
+          "label": "Default",
+          "price": 19.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-22T06:54:01.748Z",
+      "listingId": "aqua-imports:138833",
+      "storeSlug": "aqua-imports"
     }
   ]
 }

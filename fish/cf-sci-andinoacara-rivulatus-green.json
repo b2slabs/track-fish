@@ -8,28 +8,28 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Green Terror Cichlid",
-      "lastCheckedAt": "2026-12-22T06:51:36.023Z"
+      "lastCheckedAt": "2026-12-23T06:09:53.446Z"
     },
     {
       "listingId": "global-exoticquatics:8263775158464",
       "storeSlug": "global-exoticquatics",
       "storeName": "Global Exoticquatics",
       "commonName": "Green Terror",
-      "lastCheckedAt": "2026-12-22T06:53:17.106Z"
+      "lastCheckedAt": "2026-12-23T06:11:33.673Z"
     },
     {
       "listingId": "monster-aquarium:7002088931537+7112491925713+7237394858193+7273905324241",
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Green Terror (Andinoacara rivulatus)",
-      "lastCheckedAt": "2026-12-22T06:50:30.953Z"
+      "lastCheckedAt": "2026-12-23T06:08:49.911Z"
     },
     {
       "listingId": "aqua-imports:147236",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Green Terror Cichlid (Andinoacara rivulatus)",
-      "lastCheckedAt": "2026-12-22T06:54:01.748Z"
+      "lastCheckedAt": "2026-12-23T06:12:17.887Z"
     },
     {
       "listingId": "imperial-tropicals:10461782933811",
@@ -43,7 +43,7 @@
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Green Terror (Andinoacara rivulatus)",
-      "lastCheckedAt": "2026-12-22T06:52:07.555Z"
+      "lastCheckedAt": "2026-12-23T06:10:24.112Z"
     }
   ],
   "events": [
@@ -826,6 +826,58 @@
       "confirmedSameUntil": "2026-12-17T05:59:26.570Z",
       "listingId": "aquarium-fish:5951337094",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-23T06:10:24.112Z",
+      "price": 7.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "45611726930227",
+          "label": "1-2” Unsexed",
+          "price": 7.99,
+          "available": true
+        },
+        {
+          "id": "45611726962995",
+          "label": "2-3” Unsexed",
+          "price": 14.99,
+          "available": true
+        },
+        {
+          "id": "46470439305523",
+          "label": "3-4\" Unsexed",
+          "price": 24.99,
+          "available": true
+        },
+        {
+          "id": "50892899778867",
+          "label": "4-5\" Unsexed",
+          "price": 34.99,
+          "available": false
+        },
+        {
+          "id": "53874116722995",
+          "label": "7-8\" Male",
+          "price": 99.99,
+          "available": false
+        },
+        {
+          "id": "53874117476659",
+          "label": "8-9\" Male",
+          "price": 149.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-22T06:52:07.555Z",
+      "listingId": "imperial-tropicals:8397977321779",
+      "storeSlug": "imperial-tropicals"
     }
   ]
 }

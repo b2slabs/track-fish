@@ -8,35 +8,35 @@
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Tangerine Tiger Shrimp (Caridina serrata), BREDBY: Aquatic Arts",
-      "lastCheckedAt": "2026-12-22T06:49:57.783Z"
+      "lastCheckedAt": "2026-12-23T06:08:18.627Z"
     },
     {
       "listingId": "flip-aquatics:11056101124",
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Tangerine Tiger Shrimp",
-      "lastCheckedAt": "2026-12-22T06:51:19.224Z"
+      "lastCheckedAt": "2026-12-23T06:09:37.171Z"
     },
     {
       "listingId": "buce-plant:9228963149",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Tangerine Tiger Shrimp",
-      "lastCheckedAt": "2026-12-22T06:52:32.064Z"
+      "lastCheckedAt": "2026-12-23T06:10:48.421Z"
     },
     {
       "listingId": "shrimpy-business:2592273694805",
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Tangerine Tiger Shrimp",
-      "lastCheckedAt": "2026-12-22T06:51:11.326Z"
+      "lastCheckedAt": "2026-12-23T06:09:29.271Z"
     },
     {
       "listingId": "nu-aqua-shop:15472928325948",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Tangerine Tiger Shrimp",
-      "lastCheckedAt": "2026-12-22T06:53:24.956Z"
+      "lastCheckedAt": "2026-12-23T06:11:41.534Z"
     }
   ],
   "events": [
@@ -425,6 +425,45 @@
       "confirmedSameUntil": "2026-12-20T05:10:36.560Z",
       "listingId": "nu-aqua-shop:15472928325948",
       "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-23T06:08:18.627Z",
+      "price": 7.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "47341256081687",
+          "label": "1 Shrimp",
+          "price": 7.99,
+          "available": true
+        },
+        {
+          "id": "44304758767895",
+          "label": "5 Shrimp",
+          "price": 39.99,
+          "available": false
+        },
+        {
+          "id": "44304758800663",
+          "label": "10 Shrimp",
+          "price": 64.99,
+          "available": false
+        },
+        {
+          "id": "44304758833431",
+          "label": "20 Shrimp",
+          "price": 109.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-22T06:49:57.783Z",
+      "listingId": "aquatic-arts:8084794343703",
+      "storeSlug": "aquatic-arts"
     }
   ]
 }

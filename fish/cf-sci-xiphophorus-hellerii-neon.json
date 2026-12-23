@@ -8,14 +8,14 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Neon Swordtail",
-      "lastCheckedAt": "2026-12-22T06:51:36.023Z"
+      "lastCheckedAt": "2026-12-23T06:09:53.446Z"
     },
     {
       "listingId": "imperial-tropicals:8397995901235",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Neon Swordtail (Xiphophorus hellerii)",
-      "lastCheckedAt": "2026-12-22T06:52:07.555Z"
+      "lastCheckedAt": "2026-12-23T06:10:24.112Z"
     }
   ],
   "events": [
@@ -347,6 +347,45 @@
       "confirmedSameUntil": "2026-12-17T05:59:26.570Z",
       "listingId": "aquarium-fish:3018651533393",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-23T06:10:24.112Z",
+      "price": 4.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "45611775164723",
+          "label": "1-2\" Female",
+          "price": 4.99,
+          "available": true
+        },
+        {
+          "id": "45611775131955",
+          "label": "1-2\" Male",
+          "price": 4.99,
+          "available": true
+        },
+        {
+          "id": "45611775197491",
+          "label": "1-2\" Trio (1 Male, 2 Female)",
+          "price": 12.99,
+          "available": false
+        },
+        {
+          "id": "45611775230259",
+          "label": "(10 Pack) 1-2\" Mixed Sex",
+          "price": 39.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-22T06:52:07.555Z",
+      "listingId": "imperial-tropicals:8397995901235",
+      "storeSlug": "imperial-tropicals"
     }
   ]
 }

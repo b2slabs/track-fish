@@ -8,14 +8,14 @@
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Assorted Endler (Poecilia sp.)",
-      "lastCheckedAt": "2026-12-22T06:52:07.555Z"
+      "lastCheckedAt": "2026-12-23T06:10:24.112Z"
     },
     {
       "listingId": "flip-aquatics:7247647375462",
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Assorted Endlers",
-      "lastCheckedAt": "2026-12-22T06:51:19.224Z"
+      "lastCheckedAt": "2026-12-23T06:09:37.171Z"
     }
   ],
   "events": [
@@ -2402,6 +2402,39 @@
       "confirmedSameUntil": "2026-12-11T15:14:53.724Z",
       "listingId": "imperial-tropicals:8398183629107",
       "storeSlug": "imperial-tropicals"
+    },
+    {
+      "observedAt": "2026-12-23T06:09:37.171Z",
+      "price": 8.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "41415568064614",
+          "label": "Imported / 1 Male",
+          "price": 8.99,
+          "available": false
+        },
+        {
+          "id": "41415568097382",
+          "label": "Imported / 1 Female",
+          "price": 8.99,
+          "available": true
+        },
+        {
+          "id": "41415568130150",
+          "label": "Imported / Pair (M/F)",
+          "price": 16.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-22T06:51:19.224Z",
+      "listingId": "flip-aquatics:7247647375462",
+      "storeSlug": "flip-aquatics"
     }
   ]
 }

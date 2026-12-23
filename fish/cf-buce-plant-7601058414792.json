@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "UNS Bonsai 012",
-      "lastCheckedAt": "2026-12-22T06:52:32.064Z"
+      "lastCheckedAt": "2026-12-23T06:10:48.421Z"
     },
     {
       "listingId": "glass-aqua:6877295411286",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "UNS Bonsai 012",
-      "lastCheckedAt": "2026-12-22T06:52:59.792Z"
+      "lastCheckedAt": "2026-12-23T06:11:16.087Z"
     }
   ],
   "events": [
@@ -80,6 +80,74 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "glass-aqua:6877295411286",
+      "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-23T06:10:48.421Z",
+      "price": 24.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "42886303908040",
+          "label": "S012-S",
+          "price": 24.99,
+          "available": true
+        },
+        {
+          "id": "42886303940808",
+          "label": "S012-M",
+          "price": 48.99,
+          "available": false
+        },
+        {
+          "id": "42886303973576",
+          "label": "S012-L",
+          "price": 80.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-22T06:52:32.064Z",
+      "listingId": "buce-plant:7601058414792",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-23T06:11:16.087Z",
+      "price": 24.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "40282420936790",
+          "label": "S012-S",
+          "price": 24.99,
+          "available": true
+        },
+        {
+          "id": "40282420969558",
+          "label": "S012-M",
+          "price": 48.99,
+          "available": false
+        },
+        {
+          "id": "40282421002326",
+          "label": "S012-L",
+          "price": 80.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-22T06:52:59.792Z",
       "listingId": "glass-aqua:6877295411286",
       "storeSlug": "glass-aqua"
     }
