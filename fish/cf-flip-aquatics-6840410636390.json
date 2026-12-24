@@ -8,14 +8,14 @@
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Calico Blue Coral Platy",
-      "lastCheckedAt": "2026-12-23T06:09:37.171Z"
+      "lastCheckedAt": "2026-12-24T06:14:25.158Z"
     },
     {
       "listingId": "dans-fish:10127133442346",
       "storeSlug": "dans-fish",
       "storeName": "Dan's Fish",
       "commonName": "Blue Coral Calico Platy",
-      "lastCheckedAt": "2026-12-23T06:11:58.200Z"
+      "lastCheckedAt": "2026-12-24T06:16:15.937Z"
     }
   ],
   "events": [
@@ -147,6 +147,73 @@
         "variants"
       ],
       "confirmedSameUntil": "2026-12-21T12:18:25.969Z",
+      "listingId": "dans-fish:10127133442346",
+      "storeSlug": "dans-fish"
+    },
+    {
+      "observedAt": "2026-12-24T06:14:25.158Z",
+      "price": 10.49,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "39991509581926",
+          "label": "Imported / Male",
+          "price": 10.49,
+          "available": true
+        },
+        {
+          "id": "42100652408934",
+          "label": "Imported / Female",
+          "price": 10.49,
+          "available": false
+        },
+        {
+          "id": "42100652441702",
+          "label": "Imported / M/F Pair",
+          "price": 17.49,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-23T06:09:37.171Z",
+      "listingId": "flip-aquatics:6840410636390",
+      "storeSlug": "flip-aquatics"
+    },
+    {
+      "observedAt": "2026-12-24T06:16:15.937Z",
+      "price": 9.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "51533988561194",
+          "label": "Unsexed",
+          "price": 9.99,
+          "available": false
+        },
+        {
+          "id": "51533988593962",
+          "label": "Male",
+          "price": 9.99,
+          "available": true
+        },
+        {
+          "id": "51533988626730",
+          "label": "Female",
+          "price": 9.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-23T06:11:58.200Z",
       "listingId": "dans-fish:10127133442346",
       "storeSlug": "dans-fish"
     }

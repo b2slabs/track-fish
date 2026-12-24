@@ -8,21 +8,21 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Ammania Senegalensis",
-      "lastCheckedAt": "2026-12-23T06:10:48.421Z"
+      "lastCheckedAt": "2026-12-24T06:15:21.772Z"
     },
     {
       "listingId": "glass-aqua:490067886112",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Ammania Senegalensis",
-      "lastCheckedAt": "2026-12-23T06:11:16.087Z"
+      "lastCheckedAt": "2026-12-24T06:15:43.191Z"
     },
     {
       "listingId": "aqua-imports:60029",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Ammannia senegalensis",
-      "lastCheckedAt": "2026-12-23T06:12:17.887Z"
+      "lastCheckedAt": "2026-12-24T06:16:31.505Z"
     }
   ],
   "events": [
@@ -214,6 +214,56 @@
         "variants"
       ],
       "confirmedSameUntil": "2026-12-19T05:21:44.392Z",
+      "listingId": "glass-aqua:490067886112",
+      "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-24T06:15:21.772Z",
+      "price": 7.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "34485168717",
+          "label": "Lead Bunch",
+          "price": 7.99,
+          "available": true
+        },
+        {
+          "id": "12390925172817",
+          "label": "3 Bunches + 1 Free",
+          "price": 23.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-23T06:10:48.421Z",
+      "listingId": "buce-plant:9404121485",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-24T06:15:43.191Z",
+      "price": 7.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "5745133781024",
+          "label": "Title",
+          "price": 7.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-23T06:11:16.087Z",
       "listingId": "glass-aqua:490067886112",
       "storeSlug": "glass-aqua"
     }

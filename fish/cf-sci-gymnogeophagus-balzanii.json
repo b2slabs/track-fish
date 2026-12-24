@@ -8,49 +8,49 @@
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Balzanii Geophagus (Gymnogeophagus balzanii)",
-      "lastCheckedAt": "2026-12-23T06:08:49.911Z"
+      "lastCheckedAt": "2026-12-24T06:13:47.465Z"
     },
     {
       "listingId": "global-exoticquatics:8547784392896",
       "storeSlug": "global-exoticquatics",
       "storeName": "Global Exoticquatics",
       "commonName": "Geophagus Balzanii",
-      "lastCheckedAt": "2026-12-23T06:11:33.673Z"
+      "lastCheckedAt": "2026-12-24T06:15:56.719Z"
     },
     {
       "listingId": "aquarium-fish:5950475974",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Fat Head Balzani Cichlid",
-      "lastCheckedAt": "2026-12-23T06:09:53.446Z"
+      "lastCheckedAt": "2026-12-24T06:14:38.217Z"
     },
     {
       "listingId": "aquahuna:6847367839819",
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "Gymnogeophagus balzanii",
-      "lastCheckedAt": "2026-12-23T06:09:05.632Z"
+      "lastCheckedAt": "2026-12-24T06:14:00.036Z"
     },
     {
       "listingId": "imperial-tropicals:8397980696883",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Gymnogeophagus balzanii",
-      "lastCheckedAt": "2026-12-23T06:10:24.112Z"
+      "lastCheckedAt": "2026-12-24T06:15:02.566Z"
     },
     {
       "listingId": "wet-spot-tropical-fish:682054",
       "storeSlug": "wet-spot-tropical-fish",
       "storeName": "The Wet Spot Tropical Fish",
       "commonName": "Gymnogeophagus balzanii",
-      "lastCheckedAt": "2026-12-23T06:12:09.095Z"
+      "lastCheckedAt": "2026-12-24T06:16:24.612Z"
     },
     {
       "listingId": "aqua-imports:73085",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Balzani Eartheater (Gymnogeophagus balzanii)",
-      "lastCheckedAt": "2026-12-23T06:12:17.887Z"
+      "lastCheckedAt": "2026-12-24T06:16:31.505Z"
     }
   ],
   "events": [
@@ -459,6 +459,68 @@
       "confirmedSameUntil": "2026-12-18T08:42:58.658Z",
       "listingId": "wet-spot-tropical-fish:682054",
       "storeSlug": "wet-spot-tropical-fish"
+    },
+    {
+      "observedAt": "2026-12-24T06:14:38.217Z",
+      "price": 35.39,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "18819652166",
+          "label": "Title",
+          "price": 35.39,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-23T06:09:53.446Z",
+      "listingId": "aquarium-fish:5950475974",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-24T06:15:02.566Z",
+      "price": 11.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "45611737612595",
+          "label": "1-2” Unsexed",
+          "price": 11.99,
+          "available": true
+        },
+        {
+          "id": "46470435701043",
+          "label": "2-3” Unsexed",
+          "price": 15.99,
+          "available": true
+        },
+        {
+          "id": "45611737645363",
+          "label": "3-4\" Unsexed",
+          "price": 19.99,
+          "available": false
+        },
+        {
+          "id": "45611737678131",
+          "label": "4-5” Unsexed",
+          "price": 39.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-23T06:10:24.112Z",
+      "listingId": "imperial-tropicals:8397980696883",
+      "storeSlug": "imperial-tropicals"
     }
   ]
 }

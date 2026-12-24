@@ -8,21 +8,21 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Mighty Aquarium Filter HOB",
-      "lastCheckedAt": "2026-12-23T06:10:48.421Z"
+      "lastCheckedAt": "2026-12-24T06:15:21.772Z"
     },
     {
       "listingId": "glass-aqua:6854647677014",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Mighty Aquarium Filter - HOB Filter",
-      "lastCheckedAt": "2026-12-23T06:11:16.087Z"
+      "lastCheckedAt": "2026-12-24T06:15:43.191Z"
     },
     {
       "listingId": "nu-aqua-shop:10441038692668",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Mighty Aquarium Filter XL",
-      "lastCheckedAt": "2026-12-23T06:11:41.534Z"
+      "lastCheckedAt": "2026-12-24T06:16:02.955Z"
     }
   ],
   "events": [
@@ -133,6 +133,52 @@
       ],
       "listingId": "nu-aqua-shop:10441038692668",
       "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-24T06:15:21.772Z",
+      "price": 14.39,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "42581936046280",
+          "label": "XS MG02",
+          "price": 14.39,
+          "available": true
+        },
+        {
+          "id": "42581936079048",
+          "label": "S MG04",
+          "price": 17.09,
+          "available": false
+        },
+        {
+          "id": "42581936111816",
+          "label": "M MG08",
+          "price": 18.89,
+          "available": true
+        },
+        {
+          "id": "43786038902984",
+          "label": "L MG12",
+          "price": 25.19,
+          "available": true
+        },
+        {
+          "id": "43786038935752",
+          "label": "XL MG20",
+          "price": 35.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-23T06:10:48.421Z",
+      "listingId": "buce-plant:7519706185928",
+      "storeSlug": "buce-plant"
     }
   ]
 }

@@ -8,21 +8,21 @@
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Giraffe Cichlid (Nimbochromis venustus)",
-      "lastCheckedAt": "2026-12-23T06:10:24.112Z"
+      "lastCheckedAt": "2026-12-24T06:15:02.566Z"
     },
     {
       "listingId": "aquarium-fish:5837290118",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Venustus Cichlid",
-      "lastCheckedAt": "2026-12-23T06:09:53.446Z"
+      "lastCheckedAt": "2026-12-24T06:14:38.217Z"
     },
     {
       "listingId": "aquahuna:4168269824043",
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "Venustus",
-      "lastCheckedAt": "2026-12-23T06:09:05.632Z"
+      "lastCheckedAt": "2026-12-24T06:14:00.036Z"
     },
     {
       "listingId": "imperial-tropicals:9931592532275",
@@ -43,7 +43,7 @@
       "storeSlug": "global-exoticquatics",
       "storeName": "Global Exoticquatics",
       "commonName": "Venustus",
-      "lastCheckedAt": "2026-12-23T06:11:33.673Z"
+      "lastCheckedAt": "2026-12-24T06:15:56.719Z"
     }
   ],
   "events": [
@@ -647,6 +647,68 @@
       "confirmedSameUntil": "2026-12-17T05:59:26.570Z",
       "listingId": "aquarium-fish:5837290118",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-24T06:14:38.217Z",
+      "price": 27.69,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "39899484258385",
+          "label": "Medium",
+          "price": 27.69,
+          "available": true
+        },
+        {
+          "id": "39899484291153",
+          "label": "Large",
+          "price": 38.29,
+          "available": false
+        },
+        {
+          "id": "40210334482513",
+          "label": "Small",
+          "price": 10.89,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-23T06:09:53.446Z",
+      "listingId": "aquarium-fish:5837290118",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-24T06:15:56.719Z",
+      "price": 80,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "46387093274816",
+          "label": "5-6 in",
+          "price": 60,
+          "available": false
+        },
+        {
+          "id": "46514120196288",
+          "label": "5+ inch",
+          "price": 80,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "listingId": "global-exoticquatics:8241466638528+8269033275584",
+      "storeSlug": "global-exoticquatics"
     }
   ]
 }

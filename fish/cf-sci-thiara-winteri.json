@@ -8,21 +8,21 @@
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Prambanan Snail",
-      "lastCheckedAt": "2026-12-23T06:11:41.534Z"
+      "lastCheckedAt": "2026-12-24T06:16:02.955Z"
     },
     {
       "listingId": "aquatic-arts:6629896552534",
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Prambanan Snail (Thiara winteri)",
-      "lastCheckedAt": "2026-12-23T06:08:18.627Z"
+      "lastCheckedAt": "2026-12-24T06:13:22.434Z"
     },
     {
       "listingId": "aquarium-fish:6795194892369",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Prambanan Snail",
-      "lastCheckedAt": "2026-12-23T06:09:53.446Z"
+      "lastCheckedAt": "2026-12-24T06:14:38.217Z"
     },
     {
       "listingId": "aquahuna:7533777682507",
@@ -36,7 +36,7 @@
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Prambanan Snail (Thiara winteri)",
-      "lastCheckedAt": "2026-12-23T06:12:17.887Z"
+      "lastCheckedAt": "2026-12-24T06:16:31.505Z"
     }
   ],
   "events": [
@@ -376,6 +376,34 @@
       "confirmedSameUntil": "2026-12-20T05:10:36.560Z",
       "listingId": "nu-aqua-shop:10006359310652",
       "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-24T06:14:38.217Z",
+      "price": 5.49,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "51428249796907",
+          "label": "Each",
+          "price": 5.49,
+          "available": false
+        },
+        {
+          "id": "51428249829675",
+          "label": "Group of 5",
+          "price": 24.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-23T06:09:53.446Z",
+      "listingId": "aquarium-fish:6795194892369",
+      "storeSlug": "aquarium-fish"
     }
   ]
 }

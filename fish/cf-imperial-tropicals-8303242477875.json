@@ -8,49 +8,49 @@
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Anubias barteri",
-      "lastCheckedAt": "2026-12-23T06:10:24.112Z"
+      "lastCheckedAt": "2026-12-24T06:15:02.566Z"
     },
     {
       "listingId": "daku-aquatics:8741033672922",
       "storeSlug": "daku-aquatics",
       "storeName": "Daku Aquatics",
       "commonName": "Anubias Barteri XL",
-      "lastCheckedAt": "2026-12-23T06:10:45.570Z"
+      "lastCheckedAt": "2026-12-24T06:15:19.530Z"
     },
     {
       "listingId": "glass-aqua:11277472071",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Anubias Barteri",
-      "lastCheckedAt": "2026-12-23T06:11:16.087Z"
+      "lastCheckedAt": "2026-12-24T06:15:43.191Z"
     },
     {
       "listingId": "nu-aqua-shop:10006313173308",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Anubias Barteri",
-      "lastCheckedAt": "2026-12-23T06:11:41.534Z"
+      "lastCheckedAt": "2026-12-24T06:16:02.955Z"
     },
     {
       "listingId": "shrimpy-business:6721548812373",
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Anubias Barteri",
-      "lastCheckedAt": "2026-12-23T06:09:29.271Z"
+      "lastCheckedAt": "2026-12-24T06:14:18.968Z"
     },
     {
       "listingId": "flip-aquatics:6692631248998",
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Anubias Barteri",
-      "lastCheckedAt": "2026-12-23T06:09:37.171Z"
+      "lastCheckedAt": "2026-12-24T06:14:25.158Z"
     },
     {
       "listingId": "aquarium-fish:2440113815633",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Barteri Anubias",
-      "lastCheckedAt": "2026-12-23T06:09:53.446Z"
+      "lastCheckedAt": "2026-12-24T06:14:38.217Z"
     }
   ],
   "events": [
@@ -1248,6 +1248,40 @@
           "id": "21420566904913",
           "label": "Small (2\")",
           "price": 7.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "listingId": "aquarium-fish:2440113815633",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-24T06:14:38.217Z",
+      "price": 13.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "21420566839377",
+          "label": "Medium (4\")",
+          "price": 13.99,
+          "available": true
+        },
+        {
+          "id": "21420566872145",
+          "label": "Large (6-8\")",
+          "price": 17.99,
+          "available": false
+        },
+        {
+          "id": "21420566904913",
+          "label": "Small (2\")",
+          "price": 8.39,
           "available": false
         }
       ],

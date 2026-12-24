@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "UNS Bonsai 011",
-      "lastCheckedAt": "2026-12-23T06:10:48.421Z"
+      "lastCheckedAt": "2026-12-24T06:15:21.772Z"
     },
     {
       "listingId": "glass-aqua:6877295345750",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "UNS Bonsai 011",
-      "lastCheckedAt": "2026-12-23T06:11:16.087Z"
+      "lastCheckedAt": "2026-12-24T06:15:43.191Z"
     }
   ],
   "events": [
@@ -80,6 +80,74 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "glass-aqua:6877295345750",
+      "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-24T06:15:21.772Z",
+      "price": 61.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "42886303776968",
+          "label": "Q011-S",
+          "price": 34.99,
+          "available": false
+        },
+        {
+          "id": "42886303809736",
+          "label": "Q011-M",
+          "price": 61.99,
+          "available": true
+        },
+        {
+          "id": "42886303842504",
+          "label": "Q011-L",
+          "price": 96.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-23T06:10:48.421Z",
+      "listingId": "buce-plant:7601058349256",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-24T06:15:43.191Z",
+      "price": 61.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "40282420805718",
+          "label": "Q011-S",
+          "price": 34.99,
+          "available": false
+        },
+        {
+          "id": "40282420838486",
+          "label": "Q011-M",
+          "price": 61.99,
+          "available": true
+        },
+        {
+          "id": "40282420871254",
+          "label": "Q011-L",
+          "price": 96.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-23T06:11:16.087Z",
       "listingId": "glass-aqua:6877295345750",
       "storeSlug": "glass-aqua"
     }
