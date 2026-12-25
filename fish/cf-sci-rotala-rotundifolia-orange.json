@@ -8,42 +8,42 @@
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Rotala Rotundifolia Orange Juice",
-      "lastCheckedAt": "2026-12-24T06:14:25.158Z"
+      "lastCheckedAt": "2026-12-25T06:08:18.276Z"
     },
     {
       "listingId": "daku-aquatics:8741039145178",
       "storeSlug": "daku-aquatics",
       "storeName": "Daku Aquatics",
       "commonName": "Rotala Rotundifolia 'Orange Juice'",
-      "lastCheckedAt": "2026-12-24T06:15:19.530Z"
+      "lastCheckedAt": "2026-12-25T06:09:29.412Z"
     },
     {
       "listingId": "buce-plant:1569210269777",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Rotala Rotundifolia Orange Juice",
-      "lastCheckedAt": "2026-12-24T06:15:21.772Z"
+      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
     },
     {
       "listingId": "glass-aqua:1567764185174",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Rotala Rotundifolia Orange Juice",
-      "lastCheckedAt": "2026-12-24T06:15:43.191Z"
+      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
     },
     {
       "listingId": "aqua-imports:151972",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Rotala ‘Orange Juice’ (Rotala rotundifolia ‘Orange Juice’)",
-      "lastCheckedAt": "2026-12-24T06:16:31.505Z"
+      "lastCheckedAt": "2026-12-25T06:11:04.767Z"
     },
     {
       "listingId": "nu-aqua-shop:10006360195388",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Rotala Orange Juice",
-      "lastCheckedAt": "2026-12-24T06:16:02.955Z"
+      "lastCheckedAt": "2026-12-25T06:10:26.669Z"
     }
   ],
   "events": [
@@ -447,6 +447,70 @@
       "confirmedSameUntil": "2026-12-23T06:11:16.087Z",
       "listingId": "glass-aqua:1567764185174",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-25T06:09:32.185Z",
+      "price": 7.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "15446257172561",
+          "label": "Bunch",
+          "price": 7.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "listingId": "buce-plant:1569210269777",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-25T06:10:00.631Z",
+      "price": 7.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "15404047663190",
+          "label": "Title",
+          "price": 7.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "listingId": "glass-aqua:1567764185174",
+      "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-25T06:10:26.669Z",
+      "price": 7.5,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "51627672305980",
+          "label": "Title",
+          "price": 7.5,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-24T06:16:02.955Z",
+      "listingId": "nu-aqua-shop:10006360195388",
+      "storeSlug": "nu-aqua-shop"
     }
   ]
 }

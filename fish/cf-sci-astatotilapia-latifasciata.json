@@ -8,14 +8,14 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Obliquidens Zebra Cichlid",
-      "lastCheckedAt": "2026-12-24T06:14:38.217Z"
+      "lastCheckedAt": "2026-12-25T06:08:35.133Z"
     },
     {
       "listingId": "imperial-tropicals:8397974372659",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Zebra Obliquidens (Astatotilapia latifasciata)",
-      "lastCheckedAt": "2026-12-24T06:15:02.566Z"
+      "lastCheckedAt": "2026-12-25T06:09:07.195Z"
     }
   ],
   "events": [
@@ -513,6 +513,33 @@
       "confirmedSameUntil": "2026-12-23T06:10:24.112Z",
       "listingId": "imperial-tropicals:8397974372659",
       "storeSlug": "imperial-tropicals"
+    },
+    {
+      "observedAt": "2026-12-25T06:08:35.133Z",
+      "price": 41.62,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "48715463459115",
+          "label": "Medium",
+          "price": 41.62,
+          "available": false
+        },
+        {
+          "id": "48715463491883",
+          "label": "Large",
+          "price": 60.1,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "listingId": "aquarium-fish:791802380407",
+      "storeSlug": "aquarium-fish"
     }
   ]
 }

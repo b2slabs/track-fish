@@ -8,28 +8,28 @@
       "storeSlug": "ck-fish-world",
       "storeName": "CK Fish World",
       "commonName": "Dragon Stone",
-      "lastCheckedAt": "2026-12-24T06:14:10.658Z"
+      "lastCheckedAt": "2026-12-25T06:07:59.791Z"
     },
     {
       "listingId": "buce-plant:7958052417",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Dragon Stone (Ohko)",
-      "lastCheckedAt": "2026-12-24T06:15:21.772Z"
+      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
     },
     {
       "listingId": "nu-aqua-shop:10221366182204",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Dragon Stone",
-      "lastCheckedAt": "2026-12-24T06:16:02.955Z"
+      "lastCheckedAt": "2026-12-25T06:10:26.669Z"
     },
     {
       "listingId": "flip-aquatics:295632601128",
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Dragon Stone (Ohko Stone)",
-      "lastCheckedAt": "2026-12-24T06:14:25.158Z"
+      "lastCheckedAt": "2026-12-25T06:08:18.276Z"
     }
   ],
   "events": [
@@ -130,6 +130,33 @@
       ],
       "listingId": "nu-aqua-shop:10221366182204",
       "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-25T06:09:32.185Z",
+      "price": 49.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "26039658753",
+          "label": "10LB Pack",
+          "price": 49.99,
+          "available": true
+        },
+        {
+          "id": "42816434733256",
+          "label": "16LB Pack",
+          "price": 79.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-24T06:15:21.772Z",
+      "listingId": "buce-plant:7958052417",
+      "storeSlug": "buce-plant"
     }
   ]
 }

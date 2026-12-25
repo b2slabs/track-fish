@@ -8,35 +8,35 @@
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Micro Sword",
-      "lastCheckedAt": "2026-12-24T06:14:25.158Z"
+      "lastCheckedAt": "2026-12-25T06:08:18.276Z"
     },
     {
       "listingId": "nu-aqua-shop:10006318154044",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Micro Sword",
-      "lastCheckedAt": "2026-12-24T06:16:02.955Z"
+      "lastCheckedAt": "2026-12-25T06:10:26.669Z"
     },
     {
       "listingId": "aquarium-fish:10106310132011",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Lilaeopsis brasiliensis - Tissue Culture",
-      "lastCheckedAt": "2026-12-24T06:14:38.217Z"
+      "lastCheckedAt": "2026-12-25T06:08:35.133Z"
     },
     {
       "listingId": "aquatic-arts:14651939488111+3593931292758+4736623494",
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Micro Sword (Lilaeopsis brasiliensis)",
-      "lastCheckedAt": "2026-12-24T06:13:22.434Z"
+      "lastCheckedAt": "2026-12-25T06:06:57.039Z"
     },
     {
       "listingId": "buce-plant:4373715615825+9520384525",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Micro Sword / Lilaeopsis Novaezelandiae",
-      "lastCheckedAt": "2026-12-24T06:15:21.772Z"
+      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
     }
   ],
   "events": [
@@ -944,6 +944,49 @@
       "confirmedSameUntil": "2026-12-23T06:09:53.446Z",
       "listingId": "aquarium-fish:10106310132011",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-25T06:08:35.133Z",
+      "price": 10.82,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "51386930463019",
+          "label": "Each",
+          "price": 10.82,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "listingId": "aquarium-fish:10106310132011",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-25T06:10:26.669Z",
+      "price": 5.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "51627490935100",
+          "label": "Title",
+          "price": 5.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-24T06:16:02.955Z",
+      "listingId": "nu-aqua-shop:10006318154044",
+      "storeSlug": "nu-aqua-shop"
     }
   ]
 }

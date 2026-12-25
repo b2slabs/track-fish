@@ -8,42 +8,42 @@
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Giant Kuhli Loach (Pangio myersi)",
-      "lastCheckedAt": "2026-12-24T06:13:22.434Z"
+      "lastCheckedAt": "2026-12-25T06:06:57.039Z"
     },
     {
       "listingId": "global-exoticquatics:8678209323200",
       "storeSlug": "global-exoticquatics",
       "storeName": "Global Exoticquatics",
       "commonName": "Giant Kuhli Loach",
-      "lastCheckedAt": "2026-12-24T06:15:56.719Z"
+      "lastCheckedAt": "2026-12-25T06:10:18.610Z"
     },
     {
       "listingId": "nu-aqua-shop:10418991497532",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Giant Kuhli Loach",
-      "lastCheckedAt": "2026-12-24T06:16:02.955Z"
+      "lastCheckedAt": "2026-12-25T06:10:26.669Z"
     },
     {
       "listingId": "aquarium-fish:2649186238545",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Super Kuhli Loach",
-      "lastCheckedAt": "2026-12-24T06:14:38.217Z"
+      "lastCheckedAt": "2026-12-25T06:08:35.133Z"
     },
     {
       "listingId": "dans-fish:10258447925546",
       "storeSlug": "dans-fish",
       "storeName": "Dan's Fish",
       "commonName": "Giant Kuhli Loach",
-      "lastCheckedAt": "2026-12-24T06:16:15.937Z"
+      "lastCheckedAt": "2026-12-25T06:10:44.349Z"
     },
     {
       "listingId": "aqua-imports:78843",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Giant Kuhli Loach (Pangio myersi)",
-      "lastCheckedAt": "2026-12-24T06:16:31.505Z"
+      "lastCheckedAt": "2026-12-25T06:11:04.767Z"
     }
   ],
   "events": [
@@ -1330,6 +1330,71 @@
       "confirmedSameUntil": "2026-12-23T06:09:53.446Z",
       "listingId": "aquarium-fish:2649186238545",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-25T06:08:35.133Z",
+      "price": 7.74,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "22052993990737",
+          "label": "Title",
+          "price": 7.74,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "listingId": "aquarium-fish:2649186238545",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-25T06:10:26.669Z",
+      "price": 5.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "53171726516540",
+          "label": "Title",
+          "price": 5.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-24T06:16:02.955Z",
+      "listingId": "nu-aqua-shop:10418991497532",
+      "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-25T06:11:04.767Z",
+      "price": 4.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "78843",
+          "label": "Default",
+          "price": 4.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-24T06:16:31.505Z",
+      "listingId": "aqua-imports:78843",
+      "storeSlug": "aqua-imports"
     }
   ]
 }

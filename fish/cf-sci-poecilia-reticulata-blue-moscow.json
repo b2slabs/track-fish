@@ -8,35 +8,35 @@
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Blue Moscow Guppy",
-      "lastCheckedAt": "2026-12-24T06:14:25.158Z"
+      "lastCheckedAt": "2026-12-25T06:08:18.276Z"
     },
     {
       "listingId": "imperial-tropicals:9845362164019",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Dark Blue Moscow Guppy (Poecilia reticulata)",
-      "lastCheckedAt": "2026-12-24T06:15:02.566Z"
+      "lastCheckedAt": "2026-12-25T06:09:07.195Z"
     },
     {
       "listingId": "nu-aqua-shop:10006355312956",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Blue Moscow Guppy-Male",
-      "lastCheckedAt": "2026-12-24T06:16:02.955Z"
+      "lastCheckedAt": "2026-12-25T06:10:26.669Z"
     },
     {
       "listingId": "aquarium-fish:6689639366737+8927910068523",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Male Blue Moscow Guppy",
-      "lastCheckedAt": "2026-12-24T06:14:38.217Z"
+      "lastCheckedAt": "2026-12-25T06:08:35.133Z"
     },
     {
       "listingId": "aqua-imports:221258",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Blue Moscow Guppy (Poecilia reticulata)",
-      "lastCheckedAt": "2026-12-24T06:16:31.505Z"
+      "lastCheckedAt": "2026-12-25T06:11:04.767Z"
     }
   ],
   "events": [
@@ -850,6 +850,55 @@
       "confirmedSameUntil": "2026-12-23T06:09:53.446Z",
       "listingId": "aquarium-fish:6689639366737+8927910068523",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-25T06:08:35.133Z",
+      "price": 7.74,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "47614008590635",
+          "label": "Male Blue Moscow Guppy",
+          "price": 7.74,
+          "available": true
+        },
+        {
+          "id": "39575095869521",
+          "label": "Blue Moscow Guppy (Pair)",
+          "price": 14.25,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "listingId": "aquarium-fish:6689639366737+8927910068523",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-25T06:10:26.669Z",
+      "price": 6.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "51627662770492",
+          "label": "Title",
+          "price": 6.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-24T06:16:02.955Z",
+      "listingId": "nu-aqua-shop:10006355312956",
+      "storeSlug": "nu-aqua-shop"
     }
   ]
 }

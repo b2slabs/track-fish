@@ -8,7 +8,7 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Ice Blue Cichlid",
-      "lastCheckedAt": "2026-12-24T06:14:38.217Z"
+      "lastCheckedAt": "2026-12-25T06:08:35.133Z"
     }
   ],
   "events": [
@@ -270,6 +270,39 @@
           "id": "47241434988843",
           "label": "X-Large (4\")",
           "price": 64.89,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "listingId": "aquarium-fish:4776129069137",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-25T06:08:35.133Z",
+      "price": 15.83,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "39746131460177",
+          "label": "Medium (2\")",
+          "price": 15.83,
+          "available": true
+        },
+        {
+          "id": "44877887209771",
+          "label": "Large (3\")",
+          "price": 28.15,
+          "available": true
+        },
+        {
+          "id": "47241434988843",
+          "label": "X-Large (4\")",
+          "price": 57.1,
           "available": false
         }
       ],

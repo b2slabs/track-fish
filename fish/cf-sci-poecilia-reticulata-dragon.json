@@ -8,21 +8,21 @@
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Dragon Mosaic Guppy (Poecilia reticulata), Tank-Bred",
-      "lastCheckedAt": "2026-12-24T06:13:22.434Z"
+      "lastCheckedAt": "2026-12-25T06:06:57.039Z"
     },
     {
       "listingId": "aquarium-fish:9492687257899",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Dragon Guppy (Pair)",
-      "lastCheckedAt": "2026-12-24T06:14:38.217Z"
+      "lastCheckedAt": "2026-12-25T06:08:35.133Z"
     },
     {
       "listingId": "nu-aqua-shop:10006356623676",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Dumbo Ear Dragon Guppy- Male",
-      "lastCheckedAt": "2026-12-24T06:16:02.955Z"
+      "lastCheckedAt": "2026-12-25T06:10:26.669Z"
     }
   ],
   "events": [
@@ -281,6 +281,49 @@
       "confirmedSameUntil": "2026-12-23T06:09:53.446Z",
       "listingId": "aquarium-fish:9492687257899",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-25T06:08:35.133Z",
+      "price": 14.25,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "49122880880939",
+          "label": "Title",
+          "price": 14.25,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "listingId": "aquarium-fish:9492687257899",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-25T06:10:26.669Z",
+      "price": 4.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "51627665588540",
+          "label": "Title",
+          "price": 4.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-24T06:16:02.955Z",
+      "listingId": "nu-aqua-shop:10006356623676",
+      "storeSlug": "nu-aqua-shop"
     }
   ]
 }

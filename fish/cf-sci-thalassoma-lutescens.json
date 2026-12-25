@@ -8,14 +8,14 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Sunset Wrasse",
-      "lastCheckedAt": "2026-12-24T06:14:38.217Z"
+      "lastCheckedAt": "2026-12-25T06:08:35.133Z"
     },
     {
       "listingId": "aqua-imports:156756",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Banana Wrasse (Thalassoma lutescens)",
-      "lastCheckedAt": "2026-12-24T06:16:31.505Z"
+      "lastCheckedAt": "2026-12-25T06:11:04.767Z"
     }
   ],
   "events": [
@@ -402,6 +402,39 @@
         "variants"
       ],
       "confirmedSameUntil": "2026-12-23T06:09:53.446Z",
+      "listingId": "aquarium-fish:10123414569259",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-25T06:08:35.133Z",
+      "price": 185.14,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "51419156021547",
+          "label": "Medium (3-6\")",
+          "price": 150.3,
+          "available": false
+        },
+        {
+          "id": "51419156054315",
+          "label": "Large (6-9\")",
+          "price": 185.14,
+          "available": true
+        },
+        {
+          "id": "51419156087083",
+          "label": "X-Large (9\"+)",
+          "price": 220.26,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
       "listingId": "aquarium-fish:10123414569259",
       "storeSlug": "aquarium-fish"
     }

@@ -8,21 +8,21 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Green Swordtail",
-      "lastCheckedAt": "2026-12-24T06:14:38.217Z"
+      "lastCheckedAt": "2026-12-25T06:08:35.133Z"
     },
     {
       "listingId": "imperial-tropicals:8397993935155",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Green Swordtail (Xiphophorus hellerii)",
-      "lastCheckedAt": "2026-12-24T06:15:02.566Z"
+      "lastCheckedAt": "2026-12-25T06:09:07.195Z"
     },
     {
       "listingId": "aqua-imports:119081+154425+68423",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Wild Type Green Swordtail (Xiphophorus hellerii)",
-      "lastCheckedAt": "2026-12-24T06:16:31.505Z"
+      "lastCheckedAt": "2026-12-25T06:11:04.767Z"
     },
     {
       "listingId": "aquarium-fish:10436233363755",
@@ -36,7 +36,7 @@
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Wild Type Green Swordtail",
-      "lastCheckedAt": "2026-12-24T06:16:02.955Z"
+      "lastCheckedAt": "2026-12-25T06:10:26.669Z"
     }
   ],
   "events": [
@@ -931,6 +931,55 @@
       "confirmedSameUntil": "2026-12-23T06:09:53.446Z",
       "listingId": "aquarium-fish:10436233363755+6318627398",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-25T06:08:35.133Z",
+      "price": 6.68,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "53921557053739",
+          "label": "Green Swordtail (4-Pack)",
+          "price": 26.74,
+          "available": true
+        },
+        {
+          "id": "20007227014",
+          "label": "Green Swordtail",
+          "price": 6.68,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "listingId": "aquarium-fish:10436233363755+6318627398",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-25T06:10:26.669Z",
+      "price": 7.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "52697854837052",
+          "label": "Title",
+          "price": 7.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-24T06:16:02.955Z",
+      "listingId": "nu-aqua-shop:10284271010108",
+      "storeSlug": "nu-aqua-shop"
     }
   ]
 }

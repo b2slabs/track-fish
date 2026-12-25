@@ -8,7 +8,7 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Unicorn Tang",
-      "lastCheckedAt": "2026-12-24T06:14:38.217Z"
+      "lastCheckedAt": "2026-12-25T06:08:35.133Z"
     }
   ],
   "events": [
@@ -177,6 +177,39 @@
         "variants"
       ],
       "confirmedSameUntil": "2026-12-23T06:09:53.446Z",
+      "listingId": "aquarium-fish:10072853610795",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-25T06:08:35.133Z",
+      "price": 82.62,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "51231388041515",
+          "label": "Small (1.5-3\")",
+          "price": 82.62,
+          "available": true
+        },
+        {
+          "id": "51231388107051",
+          "label": "Medium (3-4\")",
+          "price": 123.54,
+          "available": false
+        },
+        {
+          "id": "51231388172587",
+          "label": "Large (4-6\")",
+          "price": 185.5,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
       "listingId": "aquarium-fish:10072853610795",
       "storeSlug": "aquarium-fish"
     }

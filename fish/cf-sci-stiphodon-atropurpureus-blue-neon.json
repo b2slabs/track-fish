@@ -8,35 +8,35 @@
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Blue Neon Goby",
-      "lastCheckedAt": "2026-12-24T06:14:18.968Z"
+      "lastCheckedAt": "2026-12-25T06:08:10.319Z"
     },
     {
       "listingId": "imperial-tropicals:8398116684083",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Blue Neon Goby (Stiphodon atropurpureus)",
-      "lastCheckedAt": "2026-12-24T06:15:02.566Z"
+      "lastCheckedAt": "2026-12-25T06:09:07.195Z"
     },
     {
       "listingId": "nu-aqua-shop:10006314352956",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Blue Neon Goby",
-      "lastCheckedAt": "2026-12-24T06:16:02.955Z"
+      "lastCheckedAt": "2026-12-25T06:10:26.669Z"
     },
     {
       "listingId": "aquarium-fish:10404113744171+6652532870+8843640652",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Neon Blue Goby",
-      "lastCheckedAt": "2026-12-24T06:14:38.217Z"
+      "lastCheckedAt": "2026-12-25T06:08:35.133Z"
     },
     {
       "listingId": "dans-fish:10331419115818",
       "storeSlug": "dans-fish",
       "storeName": "Dan's Fish",
       "commonName": "Neon Blue Goby",
-      "lastCheckedAt": "2026-12-24T06:16:15.937Z"
+      "lastCheckedAt": "2026-12-25T06:10:44.349Z"
     },
     {
       "listingId": "aquarium-fish:10404113744171",
@@ -50,7 +50,7 @@
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Blue Neon Stiphodon Goby (Male)",
-      "lastCheckedAt": "2026-12-24T06:14:25.158Z"
+      "lastCheckedAt": "2026-12-25T06:08:18.276Z"
     }
   ],
   "events": [
@@ -1401,6 +1401,61 @@
       "confirmedSameUntil": "2026-12-23T06:09:53.446Z",
       "listingId": "aquarium-fish:10404113744171+6652532870+8843640652",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-25T06:08:35.133Z",
+      "price": 17.24,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "53621558411563",
+          "label": "Neon Blue Stiphodon Goby (Group of 3)",
+          "price": 41.53,
+          "available": true
+        },
+        {
+          "id": "32852891795537",
+          "label": "Neon Blue Goby",
+          "price": 54.2,
+          "available": true
+        },
+        {
+          "id": "21030719238",
+          "label": "Neon Blue Stiphodon Goby",
+          "price": 17.24,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "listingId": "aquarium-fish:10404113744171+6652532870+8843640652",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-25T06:10:26.669Z",
+      "price": 11.25,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "51627485888828",
+          "label": "Title",
+          "price": 11.25,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-24T06:16:02.955Z",
+      "listingId": "nu-aqua-shop:10006314352956",
+      "storeSlug": "nu-aqua-shop"
     }
   ]
 }

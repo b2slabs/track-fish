@@ -8,28 +8,28 @@
       "storeSlug": "ck-fish-world",
       "storeName": "CK Fish World",
       "commonName": "Platinum Halfbeak",
-      "lastCheckedAt": "2026-12-24T06:14:10.658Z"
+      "lastCheckedAt": "2026-12-25T06:07:59.791Z"
     },
     {
       "listingId": "nu-aqua-shop:10006359277884",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Platinum Halfbeak",
-      "lastCheckedAt": "2026-12-24T06:16:02.955Z"
+      "lastCheckedAt": "2026-12-25T06:10:26.669Z"
     },
     {
       "listingId": "aquarium-fish:6574367814+9211153350955",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Platinum Half Beak",
-      "lastCheckedAt": "2026-12-24T06:14:38.217Z"
+      "lastCheckedAt": "2026-12-25T06:08:35.133Z"
     },
     {
       "listingId": "dans-fish:10127085797674",
       "storeSlug": "dans-fish",
       "storeName": "Dan's Fish",
       "commonName": "Platinum Halfbeak",
-      "lastCheckedAt": "2026-12-24T06:16:15.937Z"
+      "lastCheckedAt": "2026-12-25T06:10:44.349Z"
     }
   ],
   "events": [
@@ -733,6 +733,55 @@
       "confirmedSameUntil": "2026-12-23T06:09:53.446Z",
       "listingId": "aquarium-fish:6574367814+9211153350955",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-25T06:08:35.133Z",
+      "price": 8.09,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "48489429172523",
+          "label": "Platinum Half Beak (Group of 4)",
+          "price": 24.9,
+          "available": true
+        },
+        {
+          "id": "51437516489003",
+          "label": "Platinum Half Beak",
+          "price": 8.09,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "listingId": "aquarium-fish:6574367814+9211153350955",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-25T06:10:26.669Z",
+      "price": 13.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "51627671388476",
+          "label": "Title",
+          "price": 13.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-24T06:16:02.955Z",
+      "listingId": "nu-aqua-shop:10006359277884",
+      "storeSlug": "nu-aqua-shop"
     }
   ]
 }

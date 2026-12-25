@@ -8,21 +8,21 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Veil Tail Angelfish",
-      "lastCheckedAt": "2026-12-24T06:14:38.217Z"
+      "lastCheckedAt": "2026-12-25T06:08:35.133Z"
     },
     {
       "listingId": "imperial-tropicals:8397983711539+8547955179827",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Assorted Veil-Tail Angelfish (Pterophyllum scalare)",
-      "lastCheckedAt": "2026-12-24T06:15:02.566Z"
+      "lastCheckedAt": "2026-12-25T06:09:07.195Z"
     },
     {
       "listingId": "aqua-imports:116271",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Veiltail Angelfish (Pterophyllum scalare)",
-      "lastCheckedAt": "2026-12-24T06:16:31.505Z"
+      "lastCheckedAt": "2026-12-25T06:11:04.767Z"
     }
   ],
   "events": [
@@ -716,6 +716,45 @@
       ],
       "listingId": "imperial-tropicals:8397983711539+8547955179827",
       "storeSlug": "imperial-tropicals"
+    },
+    {
+      "observedAt": "2026-12-25T06:08:35.133Z",
+      "price": 24.37,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "18968669126",
+          "label": "Medium",
+          "price": 24.37,
+          "available": true
+        },
+        {
+          "id": "8657526030455",
+          "label": "Jumbo",
+          "price": 56.05,
+          "available": false
+        },
+        {
+          "id": "49066594697515",
+          "label": "Small",
+          "price": 16.89,
+          "available": false
+        },
+        {
+          "id": "49066601382187",
+          "label": "Large",
+          "price": 32.46,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "listingId": "aquarium-fish:5993627846",
+      "storeSlug": "aquarium-fish"
     }
   ]
 }

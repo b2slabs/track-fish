@@ -8,56 +8,56 @@
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Black Ghost (Apteronotus albifrons)",
-      "lastCheckedAt": "2026-12-24T06:13:47.465Z"
+      "lastCheckedAt": "2026-12-25T06:07:29.947Z"
     },
     {
       "listingId": "aquahuna:4112860446763",
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "Black Ghost Knife",
-      "lastCheckedAt": "2026-12-24T06:14:00.036Z"
+      "lastCheckedAt": "2026-12-25T06:07:46.194Z"
     },
     {
       "listingId": "aquarium-fish:6657599558",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Black Ghost Knifefish",
-      "lastCheckedAt": "2026-12-24T06:14:38.217Z"
+      "lastCheckedAt": "2026-12-25T06:08:35.133Z"
     },
     {
       "listingId": "imperial-tropicals:8398108950835",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Black Ghost Knife (Apteronotus albifrons)",
-      "lastCheckedAt": "2026-12-24T06:15:02.566Z"
+      "lastCheckedAt": "2026-12-25T06:09:07.195Z"
     },
     {
       "listingId": "nu-aqua-shop:10283316314428",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Black Ghost Knifefish - 3-5\"",
-      "lastCheckedAt": "2026-12-24T06:16:02.955Z"
+      "lastCheckedAt": "2026-12-25T06:10:26.669Z"
     },
     {
       "listingId": "aquatic-arts:4189603922006",
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Black Ghost Knifefish (Apteronotus albifrons) - Tank-Bred!",
-      "lastCheckedAt": "2026-12-24T06:13:22.434Z"
+      "lastCheckedAt": "2026-12-25T06:06:57.039Z"
     },
     {
       "listingId": "ck-fish-world:8150019571927",
       "storeSlug": "ck-fish-world",
       "storeName": "CK Fish World",
       "commonName": "Black Ghost Knifefish",
-      "lastCheckedAt": "2026-12-24T06:14:10.658Z"
+      "lastCheckedAt": "2026-12-25T06:07:59.791Z"
     },
     {
       "listingId": "aqua-imports:104732+38969",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Black Ghost Knifefish (Apteronotus albifrons)",
-      "lastCheckedAt": "2026-12-24T06:16:31.505Z"
+      "lastCheckedAt": "2026-12-25T06:11:04.767Z"
     }
   ],
   "events": [
@@ -550,6 +550,67 @@
       "confirmedSameUntil": "2026-12-23T06:09:53.446Z",
       "listingId": "aquarium-fish:6657599558",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-25T06:08:35.133Z",
+      "price": 19.09,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "44884281688363",
+          "label": "Small (2\")",
+          "price": 16.54,
+          "available": false
+        },
+        {
+          "id": "44884281721131",
+          "label": "Medium (3-4\")",
+          "price": 19.09,
+          "available": true
+        },
+        {
+          "id": "44884281753899",
+          "label": "Large (4-5\")",
+          "price": 25.86,
+          "available": false
+        },
+        {
+          "id": "45968034005291",
+          "label": "X-Large (10\")",
+          "price": 82.62,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "listingId": "aquarium-fish:6657599558",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-25T06:10:26.669Z",
+      "price": 24.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "52695832396092",
+          "label": "Title",
+          "price": 24.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-24T06:16:02.955Z",
+      "listingId": "nu-aqua-shop:10283316314428",
+      "storeSlug": "nu-aqua-shop"
     }
   ]
 }

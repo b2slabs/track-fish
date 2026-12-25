@@ -8,21 +8,21 @@
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Giraffe Cichlid (Nimbochromis venustus)",
-      "lastCheckedAt": "2026-12-24T06:15:02.566Z"
+      "lastCheckedAt": "2026-12-25T06:09:07.195Z"
     },
     {
       "listingId": "aquarium-fish:5837290118",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Venustus Cichlid",
-      "lastCheckedAt": "2026-12-24T06:14:38.217Z"
+      "lastCheckedAt": "2026-12-25T06:08:35.133Z"
     },
     {
       "listingId": "aquahuna:4168269824043",
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "Venustus",
-      "lastCheckedAt": "2026-12-24T06:14:00.036Z"
+      "lastCheckedAt": "2026-12-25T06:07:46.194Z"
     },
     {
       "listingId": "imperial-tropicals:9931592532275",
@@ -43,7 +43,7 @@
       "storeSlug": "global-exoticquatics",
       "storeName": "Global Exoticquatics",
       "commonName": "Venustus",
-      "lastCheckedAt": "2026-12-24T06:15:56.719Z"
+      "lastCheckedAt": "2026-12-25T06:10:18.610Z"
     }
   ],
   "events": [
@@ -709,6 +709,39 @@
       ],
       "listingId": "global-exoticquatics:8241466638528+8269033275584",
       "storeSlug": "global-exoticquatics"
+    },
+    {
+      "observedAt": "2026-12-25T06:08:35.133Z",
+      "price": 24.37,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "39899484258385",
+          "label": "Medium",
+          "price": 24.37,
+          "available": true
+        },
+        {
+          "id": "39899484291153",
+          "label": "Large",
+          "price": 33.7,
+          "available": false
+        },
+        {
+          "id": "40210334482513",
+          "label": "Small",
+          "price": 9.58,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "listingId": "aquarium-fish:5837290118",
+      "storeSlug": "aquarium-fish"
     }
   ]
 }

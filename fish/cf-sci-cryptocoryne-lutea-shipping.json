@@ -8,56 +8,56 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Cryptocoryne lutea",
-      "lastCheckedAt": "2026-12-24T06:14:38.217Z"
+      "lastCheckedAt": "2026-12-25T06:08:35.133Z"
     },
     {
       "listingId": "daku-aquatics:8741034164442",
       "storeSlug": "daku-aquatics",
       "storeName": "Daku Aquatics",
       "commonName": "Cryptocoryne Lutea",
-      "lastCheckedAt": "2026-12-24T06:15:19.530Z"
+      "lastCheckedAt": "2026-12-25T06:09:29.412Z"
     },
     {
       "listingId": "glass-aqua:11476244615",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Cryptocoryne Lutea",
-      "lastCheckedAt": "2026-12-24T06:15:43.191Z"
+      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
     },
     {
       "listingId": "shrimpy-business:4805967085653",
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Cryptocoryne Lutea",
-      "lastCheckedAt": "2026-12-24T06:14:18.968Z"
+      "lastCheckedAt": "2026-12-25T06:08:10.319Z"
     },
     {
       "listingId": "flip-aquatics:6692634263654",
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Cryptocoryne Lutea",
-      "lastCheckedAt": "2026-12-24T06:14:25.158Z"
+      "lastCheckedAt": "2026-12-25T06:08:18.276Z"
     },
     {
       "listingId": "nu-aqua-shop:10006315139388",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Cryptocoryne Lutea",
-      "lastCheckedAt": "2026-12-24T06:16:02.955Z"
+      "lastCheckedAt": "2026-12-25T06:10:26.669Z"
     },
     {
       "listingId": "buce-plant:9360418445",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Cryptocoryne Lutea",
-      "lastCheckedAt": "2026-12-24T06:15:21.772Z"
+      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
     },
     {
       "listingId": "aqua-imports:59940",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Cryptocoryne lutea",
-      "lastCheckedAt": "2026-12-24T06:16:31.505Z"
+      "lastCheckedAt": "2026-12-25T06:11:04.767Z"
     }
   ],
   "events": [
@@ -1059,6 +1059,56 @@
       "confirmedSameUntil": "2026-12-23T06:09:53.446Z",
       "listingId": "aquarium-fish:4785537220689",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-25T06:08:35.133Z",
+      "price": 6.06,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "32898916712529",
+          "label": "Medium",
+          "price": 6.06,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "listingId": "aquarium-fish:4785537220689",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-25T06:10:26.669Z",
+      "price": 8.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "52888439554364",
+          "label": "Small",
+          "price": 4.99,
+          "available": false
+        },
+        {
+          "id": "52888439587132",
+          "label": "Large",
+          "price": 8.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-24T06:16:02.955Z",
+      "listingId": "nu-aqua-shop:10006315139388",
+      "storeSlug": "nu-aqua-shop"
     }
   ]
 }

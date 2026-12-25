@@ -8,63 +8,63 @@
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Blue eyed Bristlenose pleco (Ancistrus sp.)",
-      "lastCheckedAt": "2026-12-24T06:13:47.465Z"
+      "lastCheckedAt": "2026-12-25T06:07:29.947Z"
     },
     {
       "listingId": "aquarium-fish:6696583954513",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Lemon Blue Eye Bushynose Pleco",
-      "lastCheckedAt": "2026-12-24T06:14:38.217Z"
+      "lastCheckedAt": "2026-12-25T06:08:35.133Z"
     },
     {
       "listingId": "imperial-tropicals:8398041415987",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Blue Eye Lemon Bushynose (Ancistrus sp.)",
-      "lastCheckedAt": "2026-12-24T06:15:02.566Z"
+      "lastCheckedAt": "2026-12-25T06:09:07.195Z"
     },
     {
       "listingId": "buce-plant:7551649284296",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Blue Eye Lemon Bristlenose Pleco",
-      "lastCheckedAt": "2026-12-24T06:15:21.772Z"
+      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
     },
     {
       "listingId": "shrimpy-business:6730781098069",
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Blue Eye Lemon Bristlenose Pleco (Tank-Bred)",
-      "lastCheckedAt": "2026-12-24T06:14:18.968Z"
+      "lastCheckedAt": "2026-12-25T06:08:10.319Z"
     },
     {
       "listingId": "nu-aqua-shop:10006355280188",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Blue Eye Lemon Bristlenose Pleco",
-      "lastCheckedAt": "2026-12-24T06:16:02.955Z"
+      "lastCheckedAt": "2026-12-25T06:10:26.669Z"
     },
     {
       "listingId": "aquatic-arts:4594353832022+4752889030",
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "L144a Blue Eye Lemon Bristlenose Pleco (Ancistrus sp.) - Tank-bred!",
-      "lastCheckedAt": "2026-12-24T06:13:22.434Z"
+      "lastCheckedAt": "2026-12-25T06:06:57.039Z"
     },
     {
       "listingId": "dans-fish:10127074459946",
       "storeSlug": "dans-fish",
       "storeName": "Dan's Fish",
       "commonName": "Lemon Blue Eye Bushynose Pleco",
-      "lastCheckedAt": "2026-12-24T06:16:15.937Z"
+      "lastCheckedAt": "2026-12-25T06:10:44.349Z"
     },
     {
       "listingId": "aqua-imports:76016",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Blue Eye Lemon Bristlenose Pleco (Ancistrus sp.)",
-      "lastCheckedAt": "2026-12-24T06:16:31.505Z"
+      "lastCheckedAt": "2026-12-25T06:11:04.767Z"
     }
   ],
   "events": [
@@ -2415,6 +2415,61 @@
       "confirmedSameUntil": "2026-12-23T06:09:53.446Z",
       "listingId": "aquarium-fish:6696583954513",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-25T06:08:35.133Z",
+      "price": 31.14,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "39587212296273",
+          "label": "Small (1.5\")",
+          "price": 31.14,
+          "available": true
+        },
+        {
+          "id": "39587222028369",
+          "label": "Medium (3\")",
+          "price": 41.53,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "listingId": "aquarium-fish:6696583954513",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-25T06:10:26.669Z",
+      "price": 23.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "53099760189756",
+          "label": "S 1.5-2\"",
+          "price": 23.99,
+          "available": false
+        },
+        {
+          "id": "53099760222524",
+          "label": "XL 4-4.5",
+          "price": 99.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-24T06:16:02.955Z",
+      "listingId": "nu-aqua-shop:10006355280188",
+      "storeSlug": "nu-aqua-shop"
     }
   ]
 }

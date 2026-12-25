@@ -8,14 +8,14 @@
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "L183 Starlight AKA White Seam Bristlenose Pleco (Ancistrus dolichopterus) - Tank Bred",
-      "lastCheckedAt": "2026-12-24T06:13:22.434Z"
+      "lastCheckedAt": "2026-12-25T06:06:57.039Z"
     },
     {
       "listingId": "nu-aqua-shop:10006319989052",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "L183 Bluefin White Seam Bristlenose Pleco - L",
-      "lastCheckedAt": "2026-12-24T06:16:02.955Z"
+      "lastCheckedAt": "2026-12-25T06:10:26.669Z"
     }
   ],
   "events": [
@@ -936,6 +936,56 @@
       "confirmedSameUntil": "2026-12-21T12:15:09.995Z",
       "listingId": "aquatic-arts:4444462547030",
       "storeSlug": "aquatic-arts"
+    },
+    {
+      "observedAt": "2026-12-25T06:06:57.039Z",
+      "price": 39.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "31559593263190",
+          "label": "1 Juvenile",
+          "price": 39.99,
+          "available": true
+        },
+        {
+          "id": "31559593295958",
+          "label": "Group of 3 Juveniles",
+          "price": 110.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-24T06:13:22.434Z",
+      "listingId": "aquatic-arts:4444462547030",
+      "storeSlug": "aquatic-arts"
+    },
+    {
+      "observedAt": "2026-12-25T06:10:26.669Z",
+      "price": 35.76,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "51627493327164",
+          "label": "Title",
+          "price": 35.76,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-24T06:16:02.955Z",
+      "listingId": "nu-aqua-shop:10006319989052",
+      "storeSlug": "nu-aqua-shop"
     }
   ]
 }

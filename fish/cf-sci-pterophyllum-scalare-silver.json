@@ -8,28 +8,28 @@
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Silver Zebra Angel (Pterophyllum scalare)",
-      "lastCheckedAt": "2026-12-24T06:13:47.465Z"
+      "lastCheckedAt": "2026-12-25T06:07:29.947Z"
     },
     {
       "listingId": "aquarium-fish:5993637318",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Silver Angelfish",
-      "lastCheckedAt": "2026-12-24T06:14:38.217Z"
+      "lastCheckedAt": "2026-12-25T06:08:35.133Z"
     },
     {
       "listingId": "imperial-tropicals:8398157906227",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Silver Angelfish (Pterophyllum scalare)",
-      "lastCheckedAt": "2026-12-24T06:15:02.566Z"
+      "lastCheckedAt": "2026-12-25T06:09:07.195Z"
     },
     {
       "listingId": "nu-aqua-shop:10006360490300",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Silver Angelfish",
-      "lastCheckedAt": "2026-12-24T06:16:02.955Z"
+      "lastCheckedAt": "2026-12-25T06:10:26.669Z"
     }
   ],
   "events": [
@@ -554,6 +554,67 @@
       "confirmedSameUntil": "2026-12-23T06:10:24.112Z",
       "listingId": "imperial-tropicals:8398157906227",
       "storeSlug": "imperial-tropicals"
+    },
+    {
+      "observedAt": "2026-12-25T06:08:35.133Z",
+      "price": 18.91,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "18968727814",
+          "label": "Medium (1-1.5\")",
+          "price": 18.91,
+          "available": true
+        },
+        {
+          "id": "12635018461254",
+          "label": "Large (2\")",
+          "price": 32.46,
+          "available": true
+        },
+        {
+          "id": "12635018494022",
+          "label": "Jumbo (4\")",
+          "price": 61.77,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "listingId": "aquarium-fish:5993637318",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-25T06:10:26.669Z",
+      "price": 8.97,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "51634006196540",
+          "label": "Small",
+          "price": 8.97,
+          "available": false
+        },
+        {
+          "id": "51634006229308",
+          "label": "Large",
+          "price": 14.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-24T06:16:02.955Z",
+      "listingId": "nu-aqua-shop:10006360490300",
+      "storeSlug": "nu-aqua-shop"
     }
   ]
 }

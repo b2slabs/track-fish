@@ -8,35 +8,35 @@
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Gold Gourami (Trichopodus trichopterus 'Gold') - Tank Bred",
-      "lastCheckedAt": "2026-12-24T06:13:22.434Z"
+      "lastCheckedAt": "2026-12-25T06:06:57.039Z"
     },
     {
       "listingId": "ck-fish-world:8149531394263",
       "storeSlug": "ck-fish-world",
       "storeName": "CK Fish World",
       "commonName": "Gold Gourami",
-      "lastCheckedAt": "2026-12-24T06:14:10.658Z"
+      "lastCheckedAt": "2026-12-25T06:07:59.791Z"
     },
     {
       "listingId": "aquarium-fish:6573610758",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Gold Gourami",
-      "lastCheckedAt": "2026-12-24T06:14:38.217Z"
+      "lastCheckedAt": "2026-12-25T06:08:35.133Z"
     },
     {
       "listingId": "nu-aqua-shop:10392136515900",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Gold Gourami - 2\"",
-      "lastCheckedAt": "2026-12-24T06:16:02.955Z"
+      "lastCheckedAt": "2026-12-25T06:10:26.669Z"
     },
     {
       "listingId": "aqua-imports:154566",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Gold Gourami (Trichopodus trichopterus)",
-      "lastCheckedAt": "2026-12-24T06:16:31.505Z"
+      "lastCheckedAt": "2026-12-25T06:11:04.767Z"
     }
   ],
   "events": [
@@ -340,6 +340,55 @@
       "confirmedSameUntil": "2026-12-23T06:09:53.446Z",
       "listingId": "aquarium-fish:6573610758",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-25T06:08:35.133Z",
+      "price": 6.33,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "20796967366",
+          "label": "Medium",
+          "price": 6.33,
+          "available": true
+        },
+        {
+          "id": "12634774143046",
+          "label": "Large",
+          "price": 9.14,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "listingId": "aquarium-fish:6573610758",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-25T06:10:26.669Z",
+      "price": 5.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "53080948277564",
+          "label": "Title",
+          "price": 5.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-24T06:16:02.955Z",
+      "listingId": "nu-aqua-shop:10392136515900",
+      "storeSlug": "nu-aqua-shop"
     }
   ]
 }

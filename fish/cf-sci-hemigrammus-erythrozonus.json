@@ -8,56 +8,56 @@
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Glowlight Tetra (Hemigrammus erythrozonus), Tank-Bred",
-      "lastCheckedAt": "2026-12-24T06:13:22.434Z"
+      "lastCheckedAt": "2026-12-25T06:06:57.039Z"
     },
     {
       "listingId": "aquahuna:4592065085515",
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "Glowlight Tetra",
-      "lastCheckedAt": "2026-12-24T06:14:00.036Z"
+      "lastCheckedAt": "2026-12-25T06:07:46.194Z"
     },
     {
       "listingId": "ck-fish-world:8150006825175",
       "storeSlug": "ck-fish-world",
       "storeName": "CK Fish World",
       "commonName": "Glowlight Tetra",
-      "lastCheckedAt": "2026-12-24T06:14:10.658Z"
+      "lastCheckedAt": "2026-12-25T06:07:59.791Z"
     },
     {
       "listingId": "shrimpy-business:9910666101026",
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Glowlight Tetra",
-      "lastCheckedAt": "2026-12-24T06:14:18.968Z"
+      "lastCheckedAt": "2026-12-25T06:08:10.319Z"
     },
     {
       "listingId": "imperial-tropicals:8397984497971",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Glowlight Tetra (Hemigrammus erythrozonus)",
-      "lastCheckedAt": "2026-12-24T06:15:02.566Z"
+      "lastCheckedAt": "2026-12-25T06:09:07.195Z"
     },
     {
       "listingId": "nu-aqua-shop:10178944368956",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Glowlight Tetra",
-      "lastCheckedAt": "2026-12-24T06:16:02.955Z"
+      "lastCheckedAt": "2026-12-25T06:10:26.669Z"
     },
     {
       "listingId": "aquarium-fish:4866036294+9178614792491",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Glowlight Tetra",
-      "lastCheckedAt": "2026-12-24T06:14:38.217Z"
+      "lastCheckedAt": "2026-12-25T06:08:35.133Z"
     },
     {
       "listingId": "aqua-imports:63441",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Glowlight Tetra (Hemigrammus erythrozonus)",
-      "lastCheckedAt": "2026-12-24T06:16:31.505Z"
+      "lastCheckedAt": "2026-12-25T06:11:04.767Z"
     }
   ],
   "events": [
@@ -2771,6 +2771,81 @@
       "confirmedSameUntil": "2026-12-23T06:10:24.112Z",
       "listingId": "imperial-tropicals:8397984497971",
       "storeSlug": "imperial-tropicals"
+    },
+    {
+      "observedAt": "2026-12-25T06:08:35.133Z",
+      "price": 4.57,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "48411597570347",
+          "label": "Glowlight Tetra (School of 5)",
+          "price": 19.09,
+          "available": true
+        },
+        {
+          "id": "51437672956203",
+          "label": "Glowlight Tetra",
+          "price": 4.57,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "listingId": "aquarium-fish:4866036294+9178614792491",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-25T06:09:07.195Z",
+      "price": 8.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "45611746459955",
+          "label": "(3 Pack) 1-2\" Unsexed",
+          "price": 8.99,
+          "available": true
+        },
+        {
+          "id": "45611746492723",
+          "label": "(10 Pack) 1-2\" Unsexed",
+          "price": 26.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "listingId": "imperial-tropicals:8397984497971",
+      "storeSlug": "imperial-tropicals"
+    },
+    {
+      "observedAt": "2026-12-25T06:10:26.669Z",
+      "price": 3.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "52277548417340",
+          "label": "Title",
+          "price": 3.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-24T06:16:02.955Z",
+      "listingId": "nu-aqua-shop:10178944368956",
+      "storeSlug": "nu-aqua-shop"
     }
   ]
 }

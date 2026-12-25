@@ -8,56 +8,56 @@
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "Albino Bushy Nose Pleco (1/2 inch)",
-      "lastCheckedAt": "2026-12-24T06:14:00.036Z"
+      "lastCheckedAt": "2026-12-25T06:07:46.194Z"
     },
     {
       "listingId": "aquarium-fish:6652806982",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "L-144 Bushynose Albino Pleco",
-      "lastCheckedAt": "2026-12-24T06:14:38.217Z"
+      "lastCheckedAt": "2026-12-25T06:08:35.133Z"
     },
     {
       "listingId": "imperial-tropicals:8398001504563",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Albino Bushynose (Ancistrus sp.)",
-      "lastCheckedAt": "2026-12-24T06:15:02.566Z"
+      "lastCheckedAt": "2026-12-25T06:09:07.195Z"
     },
     {
       "listingId": "aquatic-arts:4737748678",
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Albino Bristlenose Pleco (Ancistrus cf. cirrhosus \"Albino\") - Tank-Bred!",
-      "lastCheckedAt": "2026-12-24T06:13:22.434Z"
+      "lastCheckedAt": "2026-12-25T06:06:57.039Z"
     },
     {
       "listingId": "monster-aquarium:7226888126673",
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Albino Bristlenose pleco (Ancistrus sp.)",
-      "lastCheckedAt": "2026-12-24T06:13:47.465Z"
+      "lastCheckedAt": "2026-12-25T06:07:29.947Z"
     },
     {
       "listingId": "flip-aquatics:6697542647910",
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Albino Bristlenose Pleco",
-      "lastCheckedAt": "2026-12-24T06:14:25.158Z"
+      "lastCheckedAt": "2026-12-25T06:08:18.276Z"
     },
     {
       "listingId": "dans-fish:10127115256106",
       "storeSlug": "dans-fish",
       "storeName": "Dan's Fish",
       "commonName": "Albino Bushynose Pleco",
-      "lastCheckedAt": "2026-12-24T06:16:15.937Z"
+      "lastCheckedAt": "2026-12-25T06:10:44.349Z"
     },
     {
       "listingId": "aqua-imports:42742",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Albino Bristlenose Pleco (Ancistrus sp.)",
-      "lastCheckedAt": "2026-12-24T06:16:31.505Z"
+      "lastCheckedAt": "2026-12-25T06:11:04.767Z"
     }
   ],
   "events": [
@@ -717,6 +717,79 @@
       "confirmedSameUntil": "2026-12-23T06:09:53.446Z",
       "listingId": "aquarium-fish:6652806982",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-25T06:08:35.133Z",
+      "price": 13.37,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "32267405131857",
+          "label": "Small (1\")",
+          "price": 13.37,
+          "available": true
+        },
+        {
+          "id": "32267405164625",
+          "label": "Medium (2\")",
+          "price": 38.1,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "listingId": "aquarium-fish:6652806982",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-25T06:09:07.195Z",
+      "price": 11.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "45611790172467",
+          "label": "1-2\" Unsexed",
+          "price": 11.99,
+          "available": true
+        },
+        {
+          "id": "45611790205235",
+          "label": "2-3\" Unsexed",
+          "price": 19.99,
+          "available": false
+        },
+        {
+          "id": "50450565562675",
+          "label": "3-4” Unsexed",
+          "price": 24.99,
+          "available": false
+        },
+        {
+          "id": "48814236172595",
+          "label": "3-4” Female",
+          "price": 29.99,
+          "available": false
+        },
+        {
+          "id": "45611790270771",
+          "label": "3-4\" Male",
+          "price": 34.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-24T06:15:02.566Z",
+      "listingId": "imperial-tropicals:8398001504563",
+      "storeSlug": "imperial-tropicals"
     }
   ]
 }

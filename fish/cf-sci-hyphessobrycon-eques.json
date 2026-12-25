@@ -8,42 +8,42 @@
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Serpae Tetra",
-      "lastCheckedAt": "2026-12-24T06:16:02.955Z"
+      "lastCheckedAt": "2026-12-25T06:10:26.669Z"
     },
     {
       "listingId": "ck-fish-world:8149530411223",
       "storeSlug": "ck-fish-world",
       "storeName": "CK Fish World",
       "commonName": "Serpae Tetra",
-      "lastCheckedAt": "2026-12-24T06:14:10.658Z"
+      "lastCheckedAt": "2026-12-25T06:07:59.791Z"
     },
     {
       "listingId": "aquahuna:4389481906251",
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "Serpae Tetra",
-      "lastCheckedAt": "2026-12-24T06:14:00.036Z"
+      "lastCheckedAt": "2026-12-25T06:07:46.194Z"
     },
     {
       "listingId": "aquarium-fish:4852705606+9179043823915",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Serpae Tetra",
-      "lastCheckedAt": "2026-12-24T06:14:38.217Z"
+      "lastCheckedAt": "2026-12-25T06:08:35.133Z"
     },
     {
       "listingId": "flip-aquatics:7484813934694",
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Serpae Tetra | Hyphessobrycon eques",
-      "lastCheckedAt": "2026-12-24T06:14:25.158Z"
+      "lastCheckedAt": "2026-12-25T06:08:18.276Z"
     },
     {
       "listingId": "aqua-imports:43967",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Super Serpae Tetra (Hyphessobrycon eques)",
-      "lastCheckedAt": "2026-12-24T06:16:31.505Z"
+      "lastCheckedAt": "2026-12-25T06:11:04.767Z"
     }
   ],
   "events": [
@@ -1045,6 +1045,67 @@
       "confirmedSameUntil": "2026-12-23T06:09:53.446Z",
       "listingId": "aquarium-fish:4852705606+9179043823915",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-25T06:08:35.133Z",
+      "price": 5.71,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "48414170841387",
+          "label": "Serpae Tetra (School of 6)",
+          "price": 25.86,
+          "available": true
+        },
+        {
+          "id": "32538705854545",
+          "label": "Small",
+          "price": 4.39,
+          "available": false
+        },
+        {
+          "id": "39357791076433",
+          "label": "Medium",
+          "price": 5.71,
+          "available": true
+        },
+        {
+          "id": "32538705887313",
+          "label": "Large",
+          "price": 6.59,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "listingId": "aquarium-fish:4852705606+9179043823915",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-25T06:10:26.669Z",
+      "price": 4.71,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "51627672502588",
+          "label": "Title",
+          "price": 4.71,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-24T06:16:02.955Z",
+      "listingId": "nu-aqua-shop:10006360391996",
+      "storeSlug": "nu-aqua-shop"
     }
   ]
 }

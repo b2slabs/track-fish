@@ -15,7 +15,7 @@
       "storeSlug": "wet-spot-tropical-fish",
       "storeName": "The Wet Spot Tropical Fish",
       "commonName": "Mesoheros festae",
-      "lastCheckedAt": "2026-12-24T06:16:24.612Z"
+      "lastCheckedAt": "2026-12-25T06:10:55.823Z"
     }
   ],
   "events": [
@@ -74,6 +74,46 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "wet-spot-tropical-fish:682182+682187+682189+682192",
+      "storeSlug": "wet-spot-tropical-fish"
+    },
+    {
+      "observedAt": "2026-12-25T06:10:55.823Z",
+      "price": 8.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "682182",
+          "label": "Default",
+          "price": 8.99,
+          "available": true
+        },
+        {
+          "id": "682187",
+          "label": "Default",
+          "price": 12.99,
+          "available": false
+        },
+        {
+          "id": "682189",
+          "label": "Default",
+          "price": 12.99,
+          "available": false
+        },
+        {
+          "id": "682192",
+          "label": "Default",
+          "price": 32.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-24T06:16:24.612Z",
       "listingId": "wet-spot-tropical-fish:682182+682187+682189+682192",
       "storeSlug": "wet-spot-tropical-fish"
     }

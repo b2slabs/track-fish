@@ -8,56 +8,56 @@
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "Diamond Tetra",
-      "lastCheckedAt": "2026-12-24T06:14:00.036Z"
+      "lastCheckedAt": "2026-12-25T06:07:46.194Z"
     },
     {
       "listingId": "global-exoticquatics:8322223866048",
       "storeSlug": "global-exoticquatics",
       "storeName": "Global Exoticquatics",
       "commonName": "Diamond Tetra",
-      "lastCheckedAt": "2026-12-24T06:15:56.719Z"
+      "lastCheckedAt": "2026-12-25T06:10:18.610Z"
     },
     {
       "listingId": "nu-aqua-shop:10006315434300",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Diamond Tetra",
-      "lastCheckedAt": "2026-12-24T06:16:02.955Z"
+      "lastCheckedAt": "2026-12-25T06:10:26.669Z"
     },
     {
       "listingId": "aquatic-arts:4868873977942",
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Diamond Tetra (Moenkhausia pittieri) - Tank-Bred!",
-      "lastCheckedAt": "2026-12-24T06:13:22.434Z"
+      "lastCheckedAt": "2026-12-25T06:06:57.039Z"
     },
     {
       "listingId": "aquarium-fish:4853009478",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Diamond Tetra",
-      "lastCheckedAt": "2026-12-24T06:14:38.217Z"
+      "lastCheckedAt": "2026-12-25T06:08:35.133Z"
     },
     {
       "listingId": "imperial-tropicals:8397986365747",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Diamond Tetra (Moenkhausia pittieri)",
-      "lastCheckedAt": "2026-12-24T06:15:02.566Z"
+      "lastCheckedAt": "2026-12-25T06:09:07.195Z"
     },
     {
       "listingId": "dans-fish:10127097561386",
       "storeSlug": "dans-fish",
       "storeName": "Dan's Fish",
       "commonName": "Diamond Tetra",
-      "lastCheckedAt": "2026-12-24T06:16:15.937Z"
+      "lastCheckedAt": "2026-12-25T06:10:44.349Z"
     },
     {
       "listingId": "aqua-imports:112589",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Diamond Tetra (Moenkhausia pittieri)",
-      "lastCheckedAt": "2026-12-24T06:16:31.505Z"
+      "lastCheckedAt": "2026-12-25T06:11:04.767Z"
     }
   ],
   "events": [
@@ -1744,6 +1744,107 @@
       "confirmedSameUntil": "2026-12-23T06:09:53.446Z",
       "listingId": "aquarium-fish:4853009478",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-25T06:08:35.133Z",
+      "price": 6.68,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "32601749979217",
+          "label": "Medium",
+          "price": 6.68,
+          "available": false
+        },
+        {
+          "id": "32601750011985",
+          "label": "Large",
+          "price": 8.62,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "listingId": "aquarium-fish:4853009478",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-25T06:09:07.195Z",
+      "price": 11.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "45611750195507",
+          "label": "(3 Pack) 1-2\" Unsexed",
+          "price": 11.99,
+          "available": true
+        },
+        {
+          "id": "50258203083059",
+          "label": "(10 Pack) 1-2\" Unsexed",
+          "price": 34.99,
+          "available": true
+        },
+        {
+          "id": "68148386431283",
+          "label": "(3 Pack) 0.5-1\" Unsexed Casuarito",
+          "price": 29.99,
+          "available": false
+        },
+        {
+          "id": "68148389380403",
+          "label": "(10 Pack) 0.5-1\" Unsexed Casuarito",
+          "price": 89.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-24T06:15:02.566Z",
+      "listingId": "imperial-tropicals:8397986365747",
+      "storeSlug": "imperial-tropicals"
+    },
+    {
+      "observedAt": "2026-12-25T06:10:26.669Z",
+      "price": 5.49,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "51718425805116",
+          "label": "Single",
+          "price": 5.49,
+          "available": false
+        },
+        {
+          "id": "51718425837884",
+          "label": "Group of 3",
+          "price": 14.82,
+          "available": false
+        },
+        {
+          "id": "51718425870652",
+          "label": "Group of 6",
+          "price": 26.35,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-24T06:16:02.955Z",
+      "listingId": "nu-aqua-shop:10006315434300",
+      "storeSlug": "nu-aqua-shop"
     }
   ]
 }

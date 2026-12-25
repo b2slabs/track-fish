@@ -8,7 +8,7 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Flame Angelfish",
-      "lastCheckedAt": "2026-12-24T06:14:38.217Z"
+      "lastCheckedAt": "2026-12-25T06:08:35.133Z"
     }
   ],
   "events": [
@@ -268,6 +268,39 @@
           "id": "50983894614315",
           "label": "Large (2.5-3.5\")",
           "price": 197.59,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "listingId": "aquarium-fish:10028929188139",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-25T06:08:35.133Z",
+      "price": 143.43,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "50983894483243",
+          "label": "Small (1-1.5\")",
+          "price": 143.43,
+          "available": true
+        },
+        {
+          "id": "50983894548779",
+          "label": "Medium (2-2.5\")",
+          "price": 154.26,
+          "available": true
+        },
+        {
+          "id": "50983894614315",
+          "label": "Large (2.5-3.5\")",
+          "price": 173.88,
           "available": true
         }
       ],

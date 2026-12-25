@@ -8,14 +8,14 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Skunk Tilefish",
-      "lastCheckedAt": "2026-12-24T06:14:38.217Z"
+      "lastCheckedAt": "2026-12-25T06:08:35.133Z"
     },
     {
       "listingId": "aqua-imports:147126",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Skunk Tilefish (Hoplolatilus marcosi)",
-      "lastCheckedAt": "2026-12-24T06:16:31.505Z"
+      "lastCheckedAt": "2026-12-25T06:11:04.767Z"
     }
   ],
   "events": [
@@ -264,6 +264,51 @@
         "variants"
       ],
       "confirmedSameUntil": "2026-12-23T06:09:53.446Z",
+      "listingId": "aquarium-fish:10034473369899",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-25T06:08:35.133Z",
+      "price": 159.8,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "51057398481195",
+          "label": "S",
+          "price": 135.25,
+          "available": false
+        },
+        {
+          "id": "51057398513963",
+          "label": "SM",
+          "price": 149.42,
+          "available": false
+        },
+        {
+          "id": "51057398546731",
+          "label": "M",
+          "price": 159.8,
+          "available": true
+        },
+        {
+          "id": "51057398579499",
+          "label": "ML",
+          "price": 173.88,
+          "available": true
+        },
+        {
+          "id": "51057398612267",
+          "label": "L",
+          "price": 194.03,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
       "listingId": "aquarium-fish:10034473369899",
       "storeSlug": "aquarium-fish"
     }
