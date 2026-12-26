@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Pogostemon Helferi Downoi Red",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:6613732622422",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Pogostemon Helferi Downoi Red",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     }
   ],
   "events": [
@@ -58,6 +58,28 @@
       ],
       "listingId": "glass-aqua:6613732622422",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 30,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "40704440172744",
+          "label": "Title",
+          "price": 30,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:6996636500168",
+      "storeSlug": "buce-plant"
     }
   ]
 }

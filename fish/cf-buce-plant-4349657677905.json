@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Bucephalandra Mix on Driftwood (Farmed)",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:5005900316758",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Bucephalandra Mixed Driftwood",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     }
   ],
   "events": [
@@ -64,6 +64,34 @@
       ],
       "listingId": "glass-aqua:5005900316758",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 45,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "31129877512273",
+          "label": "1 Pack",
+          "price": 45,
+          "available": false
+        },
+        {
+          "id": "31129877545041",
+          "label": "3 Pack",
+          "price": 123,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:4349657677905",
+      "storeSlug": "buce-plant"
     }
   ]
 }

@@ -8,21 +8,21 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Cryptocoryne Walkeri",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:11277468615",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Cryptocoryne Walkeri",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     },
     {
       "listingId": "aqua-imports:59961",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Cryptocoryne walkeri",
-      "lastCheckedAt": "2026-12-25T06:11:04.767Z"
+      "lastCheckedAt": "2026-12-26T06:01:56.740Z"
     }
   ],
   "events": [
@@ -161,6 +161,40 @@
       "confirmedSameUntil": "2026-12-09T15:16:43.300Z",
       "listingId": "glass-aqua:11277468615",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 11,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "35337824781",
+          "label": "Pot",
+          "price": 11,
+          "available": false
+        },
+        {
+          "id": "12423099547729",
+          "label": "3 Pot Package",
+          "price": 27,
+          "available": false
+        },
+        {
+          "id": "12423099580497",
+          "label": "5 Pot Package",
+          "price": 37,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:9540467213",
+      "storeSlug": "buce-plant"
     }
   ]
 }

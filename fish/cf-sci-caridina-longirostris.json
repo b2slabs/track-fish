@@ -8,21 +8,21 @@
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Short Nose Algae Shrimp (Caridina longirostris)",
-      "lastCheckedAt": "2026-12-25T06:06:57.039Z"
+      "lastCheckedAt": "2026-12-26T05:59:32.761Z"
     },
     {
       "listingId": "aqua-imports:181143",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Short Nose Shrimp (Caridina longirostris)",
-      "lastCheckedAt": "2026-12-25T06:11:04.767Z"
+      "lastCheckedAt": "2026-12-26T06:01:56.740Z"
     },
     {
       "listingId": "buce-plant:7552033095880",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Short Nose Shrimp",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     }
   ],
   "events": [
@@ -121,6 +121,40 @@
       ],
       "listingId": "aqua-imports:181143",
       "storeSlug": "aqua-imports"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 34,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "42693004656840",
+          "label": "5 Shrimp",
+          "price": 34,
+          "available": false
+        },
+        {
+          "id": "42693004689608",
+          "label": "10 Shrimp",
+          "price": 60,
+          "available": false
+        },
+        {
+          "id": "42693004722376",
+          "label": "20 Shrimp",
+          "price": 119,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:7552033095880",
+      "storeSlug": "buce-plant"
     }
   ]
 }

@@ -8,28 +8,28 @@
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Red-tailed red eye puffer (Carinotetraodon irrubesco)",
-      "lastCheckedAt": "2026-12-25T06:07:29.947Z"
+      "lastCheckedAt": "2026-12-26T05:59:51.623Z"
     },
     {
       "listingId": "nu-aqua-shop:10377547481404",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Red Eye Red Tailed Puffer",
-      "lastCheckedAt": "2026-12-25T06:10:26.669Z"
+      "lastCheckedAt": "2026-12-26T06:01:35.064Z"
     },
     {
       "listingId": "imperial-tropicals:8398138147123",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Red Eye Puffer (Carinotetraodon irrubesco)",
-      "lastCheckedAt": "2026-12-25T06:09:07.195Z"
+      "lastCheckedAt": "2026-12-26T06:00:49.128Z"
     },
     {
       "listingId": "aqua-imports:38627+92392",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Red Eye Puffer (Carinotetraodon lorteti)",
-      "lastCheckedAt": "2026-12-25T06:11:04.767Z"
+      "lastCheckedAt": "2026-12-26T06:01:56.740Z"
     }
   ],
   "events": [
@@ -393,6 +393,35 @@
       "confirmedSameUntil": "2026-12-24T06:16:02.955Z",
       "listingId": "nu-aqua-shop:10377547481404",
       "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:56.740Z",
+      "price": 17.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "92392",
+          "label": "Default",
+          "price": 24.99,
+          "available": false
+        },
+        {
+          "id": "38627",
+          "label": "Default",
+          "price": 17.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:11:04.767Z",
+      "listingId": "aqua-imports:38627+92392",
+      "storeSlug": "aqua-imports"
     }
   ]
 }

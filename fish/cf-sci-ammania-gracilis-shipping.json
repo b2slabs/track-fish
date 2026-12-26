@@ -8,28 +8,28 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Ammania gracilis",
-      "lastCheckedAt": "2026-12-25T06:08:35.133Z"
+      "lastCheckedAt": "2026-12-26T06:00:30.577Z"
     },
     {
       "listingId": "glass-aqua:490068049952",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Ammania Gracilis",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     },
     {
       "listingId": "buce-plant:9354765005",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Ammania Gracilis",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "aqua-imports:60028",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Ammannia gracilis",
-      "lastCheckedAt": "2026-12-25T06:11:04.767Z"
+      "lastCheckedAt": "2026-12-26T06:01:56.740Z"
     }
   ],
   "events": [
@@ -470,6 +470,46 @@
       ],
       "listingId": "aquarium-fish:8337232068907",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 11,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "34176500237",
+          "label": "Potted",
+          "price": 11,
+          "available": false
+        },
+        {
+          "id": "34290939597",
+          "label": "Ceramic Ring",
+          "price": 12,
+          "available": false
+        },
+        {
+          "id": "34176500301",
+          "label": "Lead Bunch",
+          "price": 11,
+          "available": true
+        },
+        {
+          "id": "12390925107281",
+          "label": "3 Bunches + 1 Free",
+          "price": 32,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:9354765005",
+      "storeSlug": "buce-plant"
     }
   ]
 }

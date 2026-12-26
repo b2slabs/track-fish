@@ -8,28 +8,28 @@
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Silver Zebra Angel (Pterophyllum scalare)",
-      "lastCheckedAt": "2026-12-25T06:07:29.947Z"
+      "lastCheckedAt": "2026-12-26T05:59:51.623Z"
     },
     {
       "listingId": "aquarium-fish:5993637318",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Silver Angelfish",
-      "lastCheckedAt": "2026-12-25T06:08:35.133Z"
+      "lastCheckedAt": "2026-12-26T06:00:30.577Z"
     },
     {
       "listingId": "imperial-tropicals:8398157906227",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Silver Angelfish (Pterophyllum scalare)",
-      "lastCheckedAt": "2026-12-25T06:09:07.195Z"
+      "lastCheckedAt": "2026-12-26T06:00:49.128Z"
     },
     {
       "listingId": "nu-aqua-shop:10006360490300",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Silver Angelfish",
-      "lastCheckedAt": "2026-12-25T06:10:26.669Z"
+      "lastCheckedAt": "2026-12-26T06:01:35.064Z"
     }
   ],
   "events": [
@@ -615,6 +615,46 @@
       "confirmedSameUntil": "2026-12-24T06:16:02.955Z",
       "listingId": "nu-aqua-shop:10006360490300",
       "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-26T06:00:49.128Z",
+      "price": 9.59,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "45612254855475",
+          "label": "1-2” Unsexed",
+          "price": 9.59,
+          "available": true
+        },
+        {
+          "id": "45612254888243",
+          "label": "2-3\" Unsexed",
+          "price": 19.99,
+          "available": true
+        },
+        {
+          "id": "53464417927475",
+          "label": "3-4\" Unsexed",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "id": "53464420188467",
+          "label": "4-5\" Unsexed",
+          "price": 39.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:07.195Z",
+      "listingId": "imperial-tropicals:8398157906227",
+      "storeSlug": "imperial-tropicals"
     }
   ]
 }

@@ -8,21 +8,21 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Pink Medaka Ricefish",
-      "lastCheckedAt": "2026-12-25T06:08:35.133Z"
+      "lastCheckedAt": "2026-12-26T06:00:30.577Z"
     },
     {
       "listingId": "buce-plant:7171610247368",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Oryzias Sp Pink Medaka Rice Fish",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "monster-aquarium:7464582578385",
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Medaka Pink rice fish (Oryzias Latipes)",
-      "lastCheckedAt": "2026-12-25T06:07:29.947Z"
+      "lastCheckedAt": "2026-12-26T05:59:51.623Z"
     }
   ],
   "events": [
@@ -200,6 +200,34 @@
       ],
       "listingId": "aquarium-fish:4182317695057",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 36,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "41317996331208",
+          "label": "6 Pack",
+          "price": 36,
+          "available": false
+        },
+        {
+          "id": "41317996363976",
+          "label": "12 Pack",
+          "price": 67,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:7171610247368",
+      "storeSlug": "buce-plant"
     }
   ]
 }

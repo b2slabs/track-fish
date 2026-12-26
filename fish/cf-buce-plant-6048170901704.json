@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Aquario Neo CO2 Extended Original Diffuser",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:4923045642326",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Aquario Neo CO2 Diffuser - Extended Original",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     }
   ],
   "events": [
@@ -82,6 +82,40 @@
       ],
       "listingId": "glass-aqua:4923045642326",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 23,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "37406944526536",
+          "label": "Small",
+          "price": 23,
+          "available": true
+        },
+        {
+          "id": "37406944559304",
+          "label": "Medium",
+          "price": 24,
+          "available": true
+        },
+        {
+          "id": "37406944592072",
+          "label": "Large",
+          "price": 26,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:6048170901704",
+      "storeSlug": "buce-plant"
     }
   ]
 }

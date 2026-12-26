@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Nesaea Triflora",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:4977432985686",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Nesaea Triflora",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     }
   ],
   "events": [
@@ -217,6 +217,34 @@
       "confirmedSameUntil": "2026-12-09T15:16:43.300Z",
       "listingId": "glass-aqua:4977432985686",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 12,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "37664019218632",
+          "label": "Lead Bunch",
+          "price": 12,
+          "available": true
+        },
+        {
+          "id": "37664019251400",
+          "label": "3 Bunches + 1 Free",
+          "price": 36,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:6113218592968",
+      "storeSlug": "buce-plant"
     }
   ]
 }

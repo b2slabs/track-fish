@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "UNS Reef System ATO",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:7503841984598",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "UNS Reef System ATO",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     }
   ],
   "events": [
@@ -557,6 +557,51 @@
       "confirmedSameUntil": "2026-12-24T06:15:43.191Z",
       "listingId": "glass-aqua:7503841984598",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 98,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "44482248966344",
+          "label": "R60",
+          "price": 98,
+          "available": true
+        },
+        {
+          "id": "44482248999112",
+          "label": "R90",
+          "price": 152,
+          "available": true
+        },
+        {
+          "id": "44482249031880",
+          "label": "R120",
+          "price": 171,
+          "available": true
+        },
+        {
+          "id": "44482249064648",
+          "label": "R150",
+          "price": 182,
+          "available": true
+        },
+        {
+          "id": "44482249097416",
+          "label": "R180",
+          "price": 200,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "listingId": "buce-plant:8171672666312",
+      "storeSlug": "buce-plant"
     }
   ]
 }

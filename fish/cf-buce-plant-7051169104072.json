@@ -8,7 +8,7 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "UNS Filter Tubing",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     }
   ],
   "events": [
@@ -47,6 +47,46 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "buce-plant:7051169104072",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 15,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "40943988834504",
+          "label": "1/2\" (12/16MM) 5FT",
+          "price": 15,
+          "available": true
+        },
+        {
+          "id": "40943988867272",
+          "label": "5/8\" (16/22MM) 5FT",
+          "price": 21,
+          "available": true
+        },
+        {
+          "id": "40943988900040",
+          "label": "1/2\" (12/16MM) 10FT",
+          "price": 26,
+          "available": true
+        },
+        {
+          "id": "40943988932808",
+          "label": "5/8\" (16/22MM) 10 FT",
+          "price": 37,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
       "listingId": "buce-plant:7051169104072",
       "storeSlug": "buce-plant"
     }

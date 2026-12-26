@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Ardisia Sp Pink Lips",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:4928722075734+4928747274326",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Ardisia Pink Lips",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     }
   ],
   "events": [
@@ -314,6 +314,46 @@
       "confirmedSameUntil": "2026-12-02T03:48:15.433Z",
       "listingId": "glass-aqua:4928722075734+4928747274326",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 79,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "32698737131601",
+          "label": "Ardisia Sp Pink Lips",
+          "price": 79,
+          "available": true
+        },
+        {
+          "id": "32698710425681",
+          "label": "Ardisia Sp Pink Line Type 2",
+          "price": 79,
+          "available": true
+        },
+        {
+          "id": "32698703544401",
+          "label": "Ardisia Sp Pink Line Type 1",
+          "price": 79,
+          "available": true
+        },
+        {
+          "id": "32698696007761",
+          "label": "Ardisia Sp Pink Line",
+          "price": 79,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:4711741653073+4711743520849+4711745257553+4711750205521",
+      "storeSlug": "buce-plant"
     }
   ]
 }

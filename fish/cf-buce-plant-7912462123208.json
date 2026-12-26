@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Sicce SCUBA Contactless Heater",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:7491583279190",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Sicce Scuba Contactless Heater",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     }
   ],
   "events": [
@@ -94,6 +94,46 @@
       ],
       "listingId": "glass-aqua:7491583279190",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 97,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "43705375523016",
+          "label": "200W",
+          "price": 97,
+          "available": true
+        },
+        {
+          "id": "43705375555784",
+          "label": "250W",
+          "price": 100,
+          "available": true
+        },
+        {
+          "id": "43705375588552",
+          "label": "300W",
+          "price": 104,
+          "available": true
+        },
+        {
+          "id": "43705375621320",
+          "label": "400W",
+          "price": 119,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:7912462123208",
+      "storeSlug": "buce-plant"
     }
   ]
 }

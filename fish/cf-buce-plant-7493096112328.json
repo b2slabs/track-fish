@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Fire Stone",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:6844731654230",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Fire Stone",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     }
   ],
   "events": [
@@ -70,6 +70,34 @@
       ],
       "listingId": "glass-aqua:6844731654230",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 97,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "42492065906888",
+          "label": "10 Pounds",
+          "price": 97,
+          "available": false
+        },
+        {
+          "id": "42492065939656",
+          "label": "18 Pounds",
+          "price": 168,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:7493096112328",
+      "storeSlug": "buce-plant"
     }
   ]
 }

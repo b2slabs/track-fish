@@ -8,14 +8,14 @@
       "storeSlug": "ck-fish-world",
       "storeName": "CK Fish World",
       "commonName": "Petrified Wood",
-      "lastCheckedAt": "2026-12-25T06:07:59.791Z"
+      "lastCheckedAt": "2026-12-26T06:00:09.206Z"
     },
     {
       "listingId": "buce-plant:466908184616",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Petrified Wood",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     }
   ],
   "events": [
@@ -86,6 +86,46 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "buce-plant:466908184616",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 36,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "43023901098184",
+          "label": "5LB",
+          "price": 36,
+          "available": true
+        },
+        {
+          "id": "3840295501864",
+          "label": "10LB",
+          "price": 67,
+          "available": true
+        },
+        {
+          "id": "3840295534632",
+          "label": "20LB",
+          "price": 111,
+          "available": true
+        },
+        {
+          "id": "3840295567400",
+          "label": "30LB",
+          "price": 148,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
       "listingId": "buce-plant:466908184616",
       "storeSlug": "buce-plant"
     }

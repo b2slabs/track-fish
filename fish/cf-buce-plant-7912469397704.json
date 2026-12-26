@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Sicce Syncra SDC Return Pump",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:7512873697366",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Sicce Syncra SDC Return Pump",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     }
   ],
   "events": [
@@ -148,6 +148,40 @@
       "confirmedSameUntil": "2026-12-19T05:21:44.392Z",
       "listingId": "glass-aqua:7512873697366",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 444,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "43705415663816",
+          "label": "SYNCRA 3.0",
+          "price": 444,
+          "available": true
+        },
+        {
+          "id": "43705415696584",
+          "label": "SYNCRA 6.0",
+          "price": 592,
+          "available": false
+        },
+        {
+          "id": "43705415729352",
+          "label": "SYNCRA 7.0",
+          "price": 710,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:7912469397704",
+      "storeSlug": "buce-plant"
     }
   ]
 }

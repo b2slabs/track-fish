@@ -8,14 +8,14 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Dragon's Tongue (Flame)",
-      "lastCheckedAt": "2026-12-25T06:08:35.133Z"
+      "lastCheckedAt": "2026-12-26T06:00:30.577Z"
     },
     {
       "listingId": "buce-plant:10014289741",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Hemigraphis Repanda / Dragon's Tongue",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     }
   ],
   "events": [
@@ -211,6 +211,28 @@
       ],
       "listingId": "aquarium-fish:9967336063275",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 15,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "37579936013",
+          "label": "Pot",
+          "price": 15,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:10014289741",
+      "storeSlug": "buce-plant"
     }
   ]
 }

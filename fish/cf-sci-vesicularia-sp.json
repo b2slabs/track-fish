@@ -8,21 +8,21 @@
       "storeSlug": "daku-aquatics",
       "storeName": "Daku Aquatics",
       "commonName": "Stringy Moss",
-      "lastCheckedAt": "2026-12-25T06:09:29.412Z"
+      "lastCheckedAt": "2026-12-26T06:01:02.021Z"
     },
     {
       "listingId": "glass-aqua:431550726176",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Mini Christmas Moss",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     },
     {
       "listingId": "buce-plant:14588018701+471934205992+5386434113",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Mini Christmas Moss",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     }
   ],
   "events": [
@@ -1535,6 +1535,58 @@
       "confirmedSameUntil": "2026-12-19T05:21:44.392Z",
       "listingId": "glass-aqua:431550726176",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 21,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "3861170651176",
+          "label": "Anchor Moss on Stainless Steel",
+          "price": 26,
+          "available": false
+        },
+        {
+          "id": "75984666637",
+          "label": "1 Pack",
+          "price": 21,
+          "available": true
+        },
+        {
+          "id": "75984699405",
+          "label": "3 Pack",
+          "price": 54,
+          "available": true
+        },
+        {
+          "id": "75984764941",
+          "label": "5 Pack",
+          "price": 74,
+          "available": true
+        },
+        {
+          "id": "16553885569",
+          "label": "Golfball",
+          "price": 12,
+          "available": false
+        },
+        {
+          "id": "252721168397",
+          "label": "Large Cup",
+          "price": 45,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:14588018701+471934205992+5386434113",
+      "storeSlug": "buce-plant"
     }
   ]
 }

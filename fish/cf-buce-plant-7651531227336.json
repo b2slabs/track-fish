@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Dark Blue Slate Stone",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:6932185940054",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Dark Blue Slate Stone",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     }
   ],
   "events": [
@@ -171,6 +171,46 @@
         "price",
         "variants"
       ],
+      "listingId": "buce-plant:7651531227336",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 27,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "43012990009544",
+          "label": "5LB",
+          "price": 27,
+          "available": true
+        },
+        {
+          "id": "43012990042312",
+          "label": "10LB",
+          "price": 49,
+          "available": true
+        },
+        {
+          "id": "43012990075080",
+          "label": "20LB",
+          "price": 89,
+          "available": true
+        },
+        {
+          "id": "43012990107848",
+          "label": "30LB",
+          "price": 126,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
       "listingId": "buce-plant:7651531227336",
       "storeSlug": "buce-plant"
     }

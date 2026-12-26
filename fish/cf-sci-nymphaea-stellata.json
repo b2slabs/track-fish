@@ -8,21 +8,21 @@
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Dwarf Aquarium Lily (Nymphaea stellata), Bulb",
-      "lastCheckedAt": "2026-12-25T06:06:57.039Z"
+      "lastCheckedAt": "2026-12-26T05:59:32.761Z"
     },
     {
       "listingId": "buce-plant:7076865999048",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Nymphaea Stellata",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:1346976088150",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Nymphaea Stellata",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     },
     {
       "listingId": "daku-aquatics:8803672457434",
@@ -36,21 +36,21 @@
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Dwarf Aquarium Lily (Bulb Only)",
-      "lastCheckedAt": "2026-12-25T06:08:10.319Z"
+      "lastCheckedAt": "2026-12-26T06:00:15.710Z"
     },
     {
       "listingId": "imperial-tropicals:8398042071347",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Dwarf Aquarium Lily (Nymphaea stellata)",
-      "lastCheckedAt": "2026-12-25T06:09:07.195Z"
+      "lastCheckedAt": "2026-12-26T06:00:49.128Z"
     },
     {
       "listingId": "nu-aqua-shop:10006315598140",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Dwarf Aquarium Lily",
-      "lastCheckedAt": "2026-12-25T06:10:26.669Z"
+      "lastCheckedAt": "2026-12-26T06:01:35.064Z"
     }
   ],
   "events": [
@@ -942,6 +942,56 @@
       "confirmedSameUntil": "2026-12-24T06:16:02.955Z",
       "listingId": "nu-aqua-shop:10006315598140",
       "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-26T06:00:49.128Z",
+      "price": 9.59,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "45611936547123",
+          "label": "1 Plant",
+          "price": 9.59,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:07.195Z",
+      "listingId": "imperial-tropicals:8398042071347",
+      "storeSlug": "imperial-tropicals"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 12,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "44726465069256",
+          "label": "Bunch",
+          "price": 12,
+          "available": false
+        },
+        {
+          "id": "44726465102024",
+          "label": "Bulb",
+          "price": 12,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:7076865999048",
+      "storeSlug": "buce-plant"
     }
   ]
 }

@@ -8,21 +8,21 @@
       "storeSlug": "ck-fish-world",
       "storeName": "CK Fish World",
       "commonName": "Spiderwood",
-      "lastCheckedAt": "2026-12-25T06:07:59.791Z"
+      "lastCheckedAt": "2026-12-26T06:00:09.206Z"
     },
     {
       "listingId": "buce-plant:10887124429",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Spiderwood",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "nu-aqua-shop:10006320709948",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Spiderwood",
-      "lastCheckedAt": "2026-12-25T06:10:26.669Z"
+      "lastCheckedAt": "2026-12-26T06:01:35.064Z"
     }
   ],
   "events": [
@@ -478,6 +478,94 @@
         "variants"
       ],
       "confirmedSameUntil": "2026-12-17T06:00:07.430Z",
+      "listingId": "buce-plant:10887124429",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 12,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "3836994322472",
+          "label": "Small / Single",
+          "price": 12,
+          "available": true
+        },
+        {
+          "id": "42807232659656",
+          "label": "Small / 3 Pack",
+          "price": 32,
+          "available": true
+        },
+        {
+          "id": "42807232692424",
+          "label": "Small / 5 Pack",
+          "price": 42,
+          "available": true
+        },
+        {
+          "id": "46109559117",
+          "label": "Medium / Single",
+          "price": 21,
+          "available": false
+        },
+        {
+          "id": "42807232725192",
+          "label": "Medium / 3 Pack",
+          "price": 54,
+          "available": false
+        },
+        {
+          "id": "42807232757960",
+          "label": "Medium / 5 Pack",
+          "price": 73,
+          "available": false
+        },
+        {
+          "id": "46109559245",
+          "label": "Large / Single",
+          "price": 29,
+          "available": true
+        },
+        {
+          "id": "42807232790728",
+          "label": "Large / 3 Pack",
+          "price": 73,
+          "available": true
+        },
+        {
+          "id": "42807232823496",
+          "label": "Large / 5 Pack",
+          "price": 100,
+          "available": true
+        },
+        {
+          "id": "42807232856264",
+          "label": "XL / Single",
+          "price": 45,
+          "available": false
+        },
+        {
+          "id": "42807232889032",
+          "label": "XL / 3 Pack",
+          "price": 114,
+          "available": false
+        },
+        {
+          "id": "42807232954568",
+          "label": "XL / 5 Pack",
+          "price": 156,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
       "listingId": "buce-plant:10887124429",
       "storeSlug": "buce-plant"
     }

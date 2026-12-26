@@ -8,7 +8,7 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Rhino Stone",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     }
   ],
   "events": [
@@ -47,6 +47,46 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "buce-plant:7493096505544",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 71,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "44029907796168",
+          "label": "5 Pounds",
+          "price": 39,
+          "available": false
+        },
+        {
+          "id": "42492066627784",
+          "label": "10 Pounds",
+          "price": 71,
+          "available": true
+        },
+        {
+          "id": "42492066660552",
+          "label": "20 Pounds",
+          "price": 119,
+          "available": false
+        },
+        {
+          "id": "42542623129800",
+          "label": "30 Pounds",
+          "price": 148,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
       "listingId": "buce-plant:7493096505544",
       "storeSlug": "buce-plant"
     }

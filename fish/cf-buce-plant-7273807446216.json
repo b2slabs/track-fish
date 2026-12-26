@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Bucephalandra on Bonsai Tree",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:6723474358358",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Bucephalandra Bonsai Tree",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     }
   ],
   "events": [
@@ -330,6 +330,46 @@
       "confirmedSameUntil": "2026-12-14T14:15:28.108Z",
       "listingId": "glass-aqua:6723474358358",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 60,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "41669932777672",
+          "label": "Extra Small",
+          "price": 60,
+          "available": true
+        },
+        {
+          "id": "41669932810440",
+          "label": "Small",
+          "price": 68,
+          "available": false
+        },
+        {
+          "id": "42143919079624",
+          "label": "Medium",
+          "price": 89,
+          "available": false
+        },
+        {
+          "id": "42277520998600",
+          "label": "Large",
+          "price": 111,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:7273807446216",
+      "storeSlug": "buce-plant"
     }
   ]
 }

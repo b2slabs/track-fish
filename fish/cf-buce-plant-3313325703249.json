@@ -8,7 +8,7 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "UNS Glass Stand",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     }
   ],
   "events": [
@@ -65,6 +65,64 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "buce-plant:3313325703249",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 555,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "42501744033992",
+          "label": "30C - Stand ONLY",
+          "price": 577,
+          "available": false
+        },
+        {
+          "id": "42555925692616",
+          "label": "35C - Stand ONLY",
+          "price": 658,
+          "available": false
+        },
+        {
+          "id": "42501744066760",
+          "label": "45U - Stand ONLY",
+          "price": 555,
+          "available": true
+        },
+        {
+          "id": "42501744099528",
+          "label": "60U - Stand ONLY",
+          "price": 636,
+          "available": false
+        },
+        {
+          "id": "42501744132296",
+          "label": "75P - Stand ONLY",
+          "price": 858,
+          "available": false
+        },
+        {
+          "id": "42501744165064",
+          "label": "90L - Stand ONLY",
+          "price": 784,
+          "available": false
+        },
+        {
+          "id": "42501744197832",
+          "label": "90P - Stand ONLY",
+          "price": 1006,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
       "listingId": "buce-plant:3313325703249",
       "storeSlug": "buce-plant"
     }

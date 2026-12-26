@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Twinstar Algae Inhibitor",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:1364818460758",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Twinstar Algae Inhibitor",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     }
   ],
   "events": [
@@ -94,6 +94,46 @@
       ],
       "listingId": "glass-aqua:1364818460758",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 136,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "40330911416520",
+          "label": "M3",
+          "price": 136,
+          "available": false
+        },
+        {
+          "id": "40330911449288",
+          "label": "M5",
+          "price": 163,
+          "available": false
+        },
+        {
+          "id": "40330911482056",
+          "label": "Nano",
+          "price": 148,
+          "available": false
+        },
+        {
+          "id": "40330911514824",
+          "label": "Nano +",
+          "price": 163,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:6876952264904",
+      "storeSlug": "buce-plant"
     }
   ]
 }

@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Ghost Wood",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:6656037552214",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Ghost Wood",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     }
   ],
   "events": [
@@ -744,6 +744,70 @@
       "confirmedSameUntil": "2026-12-14T14:15:28.108Z",
       "listingId": "glass-aqua:6656037552214",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 21,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "44546600239304",
+          "label": "Single / XS",
+          "price": 21,
+          "available": true
+        },
+        {
+          "id": "44546600272072",
+          "label": "Single / Small",
+          "price": 34,
+          "available": true
+        },
+        {
+          "id": "44546600304840",
+          "label": "Single / Medium",
+          "price": 42,
+          "available": true
+        },
+        {
+          "id": "44546600337608",
+          "label": "Single / Large",
+          "price": 77,
+          "available": true
+        },
+        {
+          "id": "44546600370376",
+          "label": "Single / XL",
+          "price": 134,
+          "available": true
+        },
+        {
+          "id": "44546600403144",
+          "label": "3 Pack / XS",
+          "price": 54,
+          "available": true
+        },
+        {
+          "id": "44546600435912",
+          "label": "3 Pack / Small",
+          "price": 74,
+          "available": true
+        },
+        {
+          "id": "44546600468680",
+          "label": "3 Pack / Medium",
+          "price": 104,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:7106552496328",
+      "storeSlug": "buce-plant"
     }
   ]
 }

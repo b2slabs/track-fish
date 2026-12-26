@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Homalomena Silver",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:4442971603030",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Homalomena Silver",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     }
   ],
   "events": [
@@ -58,6 +58,28 @@
       ],
       "listingId": "glass-aqua:4442971603030",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 27,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "200019673101",
+          "label": "Title",
+          "price": 27,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:29019439117",
+      "storeSlug": "buce-plant"
     }
   ]
 }

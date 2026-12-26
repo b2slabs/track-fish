@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Log Wood",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:6735070462038",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Log Wood",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     }
   ],
   "events": [
@@ -118,6 +118,58 @@
       ],
       "listingId": "glass-aqua:6735070462038",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 45,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "44432780886216",
+          "label": "3 Pack / Small",
+          "price": 45,
+          "available": true
+        },
+        {
+          "id": "44432780918984",
+          "label": "3 Pack / Medium",
+          "price": 60,
+          "available": true
+        },
+        {
+          "id": "44432780984520",
+          "label": "5 Pack / Small",
+          "price": 64,
+          "available": true
+        },
+        {
+          "id": "44432781017288",
+          "label": "5 Pack / Medium",
+          "price": 82,
+          "available": true
+        },
+        {
+          "id": "44432781082824",
+          "label": "10 Pack / Small",
+          "price": 101,
+          "available": true
+        },
+        {
+          "id": "44432781115592",
+          "label": "10 Pack / Medium",
+          "price": 134,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:7300456546504",
+      "storeSlug": "buce-plant"
     }
   ]
 }

@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Bucephalandra Red Blade",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:6569540943958",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Bucephalandra Red Blade",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     }
   ],
   "events": [
@@ -70,6 +70,40 @@
       ],
       "listingId": "glass-aqua:6569540943958",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 12,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "28011487233",
+          "label": "Plant (10+ Leaves)",
+          "price": 12,
+          "available": false
+        },
+        {
+          "id": "28011487297",
+          "label": "Mini Clump",
+          "price": 37,
+          "available": false
+        },
+        {
+          "id": "28521404941",
+          "label": "Clump (5 Mini Clumps)",
+          "price": 148,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:8337673281",
+      "storeSlug": "buce-plant"
     }
   ]
 }

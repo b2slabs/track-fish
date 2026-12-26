@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Dymax Clear Mix",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:6544902750294",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Dymax Clear Mix",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     }
   ],
   "events": [
@@ -70,6 +70,34 @@
       ],
       "listingId": "glass-aqua:6544902750294",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 14,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "38115167502536",
+          "label": "100ml",
+          "price": 14,
+          "available": false
+        },
+        {
+          "id": "38115167535304",
+          "label": "1Liter",
+          "price": 74,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:6269172941000",
+      "storeSlug": "buce-plant"
     }
   ]
 }

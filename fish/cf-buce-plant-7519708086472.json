@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "UNS Sigma - Aquarium Water Pump",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:6854647742550",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "UNS Sigma - Aquarium Water Pump",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     }
   ],
   "events": [
@@ -406,6 +406,46 @@
       "confirmedSameUntil": "2026-12-11T15:15:33.099Z",
       "listingId": "glass-aqua:6854647742550",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 20,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "42650143162568",
+          "label": "Sigma 5 (350)",
+          "price": 20,
+          "available": true
+        },
+        {
+          "id": "42650143195336",
+          "label": "Sigma 10",
+          "price": 30,
+          "available": true
+        },
+        {
+          "id": "42581942730952",
+          "label": "Sigma 15",
+          "price": 40,
+          "available": true
+        },
+        {
+          "id": "42581942763720",
+          "label": "Sigma 20",
+          "price": 45,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:7519708086472",
+      "storeSlug": "buce-plant"
     }
   ]
 }

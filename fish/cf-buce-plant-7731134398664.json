@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Chihiros New Doctor - Touch Control",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:7023884599382",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Chihiros New Doctor - Touch Control",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     }
   ],
   "events": [
@@ -70,6 +70,34 @@
       ],
       "listingId": "glass-aqua:7023884599382",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 49,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "43287776231624",
+          "label": "New Doctor - Touch Control",
+          "price": 120,
+          "available": false
+        },
+        {
+          "id": "43287781343432",
+          "label": "Replacement Reactor ONLY",
+          "price": 49,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:7731134398664",
+      "storeSlug": "buce-plant"
     }
   ]
 }

@@ -8,21 +8,21 @@
       "storeSlug": "ck-fish-world",
       "storeName": "CK Fish World",
       "commonName": "2HR Aquarist- APT Fix",
-      "lastCheckedAt": "2026-12-25T06:07:59.791Z"
+      "lastCheckedAt": "2026-12-26T06:00:09.206Z"
     },
     {
       "listingId": "buce-plant:8266545234120+8330014326984",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "2HR Aquarist - APT Dew",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:7778079866966+7778098217046+7780289544278+7950083326038+7950084898902",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "2HR Aquarist APT 3",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     }
   ],
   "events": [
@@ -968,6 +968,34 @@
       "confirmedSameUntil": "2026-12-11T15:15:33.099Z",
       "listingId": "glass-aqua:7778079866966+7778098217046+7780289544278+7950083326038+7950084898902",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 36,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "45138831507656",
+          "label": "2HR Aquarist - APT Dew",
+          "price": 52,
+          "available": false
+        },
+        {
+          "id": "44893132161224",
+          "label": "2HR Aquarist - APT Fix",
+          "price": 36,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:8266545234120+8330014326984",
+      "storeSlug": "buce-plant"
     }
   ]
 }

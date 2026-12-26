@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Lagoon Stone",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:6732711067734",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Lagoon Stone",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     }
   ],
   "events": [
@@ -82,6 +82,40 @@
       ],
       "listingId": "glass-aqua:6732711067734",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 37,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "41764835328200",
+          "label": "5LB",
+          "price": 37,
+          "available": false
+        },
+        {
+          "id": "41764835360968",
+          "label": "10LB",
+          "price": 67,
+          "available": false
+        },
+        {
+          "id": "41764835393736",
+          "label": "20LB",
+          "price": 119,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:7300443996360",
+      "storeSlug": "buce-plant"
     }
   ]
 }

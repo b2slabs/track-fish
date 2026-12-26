@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Aquario Neo Solution Complex - Liquid Fertilizer",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:7701121073238",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Aquario Neo Solution Complex Liquid Fertilizer",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     }
   ],
   "events": [
@@ -70,6 +70,34 @@
       ],
       "listingId": "glass-aqua:7701121073238",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 33,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "44802415689928",
+          "label": "300ml",
+          "price": 33,
+          "available": true
+        },
+        {
+          "id": "44835641524424",
+          "label": "1000ml",
+          "price": 66,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:8248959008968",
+      "storeSlug": "buce-plant"
     }
   ]
 }

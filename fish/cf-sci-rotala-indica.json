@@ -8,21 +8,21 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Ammannia sp 'Bonsai' - Tissue Culture",
-      "lastCheckedAt": "2026-12-25T06:08:35.133Z"
+      "lastCheckedAt": "2026-12-26T06:00:30.577Z"
     },
     {
       "listingId": "buce-plant:9027034765+9404127245",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Rotala Bonsai",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:1341601710166",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Rotala Bonsai",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     }
   ],
   "events": [
@@ -349,6 +349,40 @@
       ],
       "listingId": "aquarium-fish:10105516163371",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 11,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "31517455693",
+          "label": "Bunch",
+          "price": 11,
+          "available": true
+        },
+        {
+          "id": "31517277389",
+          "label": "5 Bunches",
+          "price": 39,
+          "available": true
+        },
+        {
+          "id": "34485273997",
+          "label": "Bunch",
+          "price": 15,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:9027034765+9404127245",
+      "storeSlug": "buce-plant"
     }
   ]
 }

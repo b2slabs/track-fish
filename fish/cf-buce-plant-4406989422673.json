@@ -8,14 +8,14 @@
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Echinodorus Reni",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     },
     {
       "listingId": "buce-plant:1569208959057+4406989422673",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Echinodorus Reni",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     }
   ],
   "events": [
@@ -428,6 +428,34 @@
       "confirmedSameUntil": "2026-12-23T06:11:16.087Z",
       "listingId": "glass-aqua:4417848967254",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 15,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "31469165183057",
+          "label": "Echinodorus Reni",
+          "price": 15,
+          "available": true
+        },
+        {
+          "id": "15446254321745",
+          "label": "Echinodorus Yeni",
+          "price": 11,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:1569208959057+4406989422673",
+      "storeSlug": "buce-plant"
     }
   ]
 }

@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "UNS Controsand - Monterey",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "nu-aqua-shop:10237104619836",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "UNS Controsand Monterey",
-      "lastCheckedAt": "2026-12-25T06:10:26.669Z"
+      "lastCheckedAt": "2026-12-26T06:01:35.064Z"
     }
   ],
   "events": [
@@ -70,6 +70,34 @@
       ],
       "listingId": "nu-aqua-shop:10237104619836",
       "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 45,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "42592762855624",
+          "label": "3L",
+          "price": 45,
+          "available": true
+        },
+        {
+          "id": "42592762888392",
+          "label": "8L",
+          "price": 74,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:7523826073800",
+      "storeSlug": "buce-plant"
     }
   ]
 }

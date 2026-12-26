@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Hygger - Submersible Titanium Pinpoint Aquarium Heater",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:7283427377238",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Hygger Submersible Titanium Pinpoint Aquarium Heater",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     }
   ],
   "events": [
@@ -94,6 +94,46 @@
       ],
       "listingId": "glass-aqua:7283427377238",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 68,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "43742677303496",
+          "label": "BUS-HG802-50W",
+          "price": 68,
+          "available": true
+        },
+        {
+          "id": "43742677336264",
+          "label": "BUS-HG802-100W",
+          "price": 74,
+          "available": false
+        },
+        {
+          "id": "43742677369032",
+          "label": "BUS-HG802-200W",
+          "price": 82,
+          "available": false
+        },
+        {
+          "id": "43742677401800",
+          "label": "BUS-HG902-500W",
+          "price": 123,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:7932391325896",
+      "storeSlug": "buce-plant"
     }
   ]
 }

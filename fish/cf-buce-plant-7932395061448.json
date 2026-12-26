@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Hygger - Digital Thermometer",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:7283273597014",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Hygger Digital Thermometer",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     }
   ],
   "events": [
@@ -70,6 +70,34 @@
       ],
       "listingId": "glass-aqua:7283273597014",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 23,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "43742681825480",
+          "label": "BUS-HG073-S",
+          "price": 23,
+          "available": true
+        },
+        {
+          "id": "43742681858248",
+          "label": "BUS-HG073-L",
+          "price": 26,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:7932395061448",
+      "storeSlug": "buce-plant"
     }
   ]
 }

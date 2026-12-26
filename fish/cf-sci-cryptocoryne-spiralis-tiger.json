@@ -8,28 +8,28 @@
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Cryptocoryne spiralis \"Tiger\"",
-      "lastCheckedAt": "2026-12-25T06:09:07.195Z"
+      "lastCheckedAt": "2026-12-26T06:00:49.128Z"
     },
     {
       "listingId": "daku-aquatics:8816780443866",
       "storeSlug": "daku-aquatics",
       "storeName": "Daku Aquatics",
       "commonName": "Cryptocoryne Spiralis Tiger",
-      "lastCheckedAt": "2026-12-25T06:09:29.412Z"
+      "lastCheckedAt": "2026-12-26T06:01:02.021Z"
     },
     {
       "listingId": "buce-plant:8212038484168",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Cryptocoryne Spiralis Tiger",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:7559803666518",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Cryptocoryne Spiralis Tiger",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     }
   ],
   "events": [
@@ -1463,6 +1463,72 @@
       "confirmedSameUntil": "2026-12-17T05:59:49.501Z",
       "listingId": "imperial-tropicals:9700274438451",
       "storeSlug": "imperial-tropicals"
+    },
+    {
+      "observedAt": "2026-12-26T06:00:49.128Z",
+      "price": 11.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "51328427983155",
+          "label": "1 Potted Plant",
+          "price": 11.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:07.195Z",
+      "listingId": "imperial-tropicals:9700274438451",
+      "storeSlug": "imperial-tropicals"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:02.021Z",
+      "price": 12.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "46305296056538",
+          "label": "Title",
+          "price": 12.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:29.412Z",
+      "listingId": "daku-aquatics:8816780443866",
+      "storeSlug": "daku-aquatics"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 26,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "44643486728392",
+          "label": "Title",
+          "price": 26,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:8212038484168",
+      "storeSlug": "buce-plant"
     }
   ]
 }

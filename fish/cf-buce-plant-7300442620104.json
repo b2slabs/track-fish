@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Black River Slate",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:6732247662678",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Black River Slate",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     }
   ],
   "events": [
@@ -250,6 +250,46 @@
       "confirmedSameUntil": "2026-12-15T19:42:01.957Z",
       "listingId": "glass-aqua:6732247662678",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 37,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "41764832805064",
+          "label": "5LB",
+          "price": 37,
+          "available": true
+        },
+        {
+          "id": "41764832837832",
+          "label": "10LB",
+          "price": 67,
+          "available": true
+        },
+        {
+          "id": "41764832870600",
+          "label": "20LB",
+          "price": 119,
+          "available": true
+        },
+        {
+          "id": "43023887761608",
+          "label": "30LB",
+          "price": 156,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:7300442620104",
+      "storeSlug": "buce-plant"
     }
   ]
 }

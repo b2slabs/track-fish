@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "UNS Bonsai 005",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:6877294133334",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "UNS Bonsai 005",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     }
   ],
   "events": [
@@ -94,6 +94,46 @@
       ],
       "listingId": "glass-aqua:6877294133334",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 163,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "42886296633544",
+          "label": "D005-XS",
+          "price": 163,
+          "available": true
+        },
+        {
+          "id": "42886296666312",
+          "label": "D005-S",
+          "price": 203,
+          "available": true
+        },
+        {
+          "id": "42886296699080",
+          "label": "D005-M",
+          "price": 243,
+          "available": true
+        },
+        {
+          "id": "42886296731848",
+          "label": "D005-L",
+          "price": 293,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:7601056055496",
+      "storeSlug": "buce-plant"
     }
   ]
 }

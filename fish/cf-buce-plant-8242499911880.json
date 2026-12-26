@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "UNS Controlock",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:7751133888598",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "UNS Controlock",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     }
   ],
   "events": [
@@ -778,6 +778,46 @@
       ],
       "listingId": "glass-aqua:7751133888598",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 30,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "44773659476168",
+          "label": "Red Brown",
+          "price": 30,
+          "available": true
+        },
+        {
+          "id": "44773659508936",
+          "label": "Grey",
+          "price": 30,
+          "available": true
+        },
+        {
+          "id": "44773659541704",
+          "label": "Light Brown",
+          "price": 30,
+          "available": true
+        },
+        {
+          "id": "44773659574472",
+          "label": "Brown",
+          "price": 30,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:8242499911880",
+      "storeSlug": "buce-plant"
     }
   ]
 }

@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Rasamala Root",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:10316756811862",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Rasamala Root",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     }
   ],
   "events": [
@@ -133,6 +133,46 @@
       ],
       "listingId": "glass-aqua:10316756811862",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 60,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "45221328093384",
+          "label": "XL",
+          "price": 60,
+          "available": true
+        },
+        {
+          "id": "45221328126152",
+          "label": "2XL",
+          "price": 80,
+          "available": true
+        },
+        {
+          "id": "45221358010568",
+          "label": "3XL",
+          "price": 98,
+          "available": true
+        },
+        {
+          "id": "45221358043336",
+          "label": "JUMBO",
+          "price": 136,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:8344379064520",
+      "storeSlug": "buce-plant"
     }
   ]
 }

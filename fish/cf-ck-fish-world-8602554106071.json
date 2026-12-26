@@ -8,28 +8,28 @@
       "storeSlug": "ck-fish-world",
       "storeName": "CK Fish World",
       "commonName": "Elephant Skin Stone",
-      "lastCheckedAt": "2026-12-25T06:07:59.791Z"
+      "lastCheckedAt": "2026-12-26T06:00:09.206Z"
     },
     {
       "listingId": "flip-aquatics:6746841710694",
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Elephant Skin Stone",
-      "lastCheckedAt": "2026-12-25T06:08:18.276Z"
+      "lastCheckedAt": "2026-12-26T06:00:20.588Z"
     },
     {
       "listingId": "buce-plant:3325608984657",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Elephant Skin Stone",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:515679092768",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Elephant Skin Stone",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     }
   ],
   "events": [
@@ -160,6 +160,46 @@
       ],
       "listingId": "glass-aqua:515679092768",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 37,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "42816435847368",
+          "label": "5LB Pack",
+          "price": 37,
+          "available": true
+        },
+        {
+          "id": "24280734269521",
+          "label": "10LB Pack",
+          "price": 67,
+          "available": true
+        },
+        {
+          "id": "24280734302289",
+          "label": "20LB Pack",
+          "price": 148,
+          "available": true
+        },
+        {
+          "id": "24280734335057",
+          "label": "30LB Pack",
+          "price": 222,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:3325608984657",
+      "storeSlug": "buce-plant"
     }
   ]
 }

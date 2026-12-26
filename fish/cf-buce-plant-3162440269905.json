@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Wolf Stone",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:3973075173462",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Wolf Stone",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     }
   ],
   "events": [
@@ -236,6 +236,40 @@
       "confirmedSameUntil": "2026-12-15T19:42:01.957Z",
       "listingId": "glass-aqua:3973075173462",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 67,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "23780009050193",
+          "label": "10LB PACK",
+          "price": 67,
+          "available": true
+        },
+        {
+          "id": "23780009115729",
+          "label": "20LB PACK",
+          "price": 126,
+          "available": true
+        },
+        {
+          "id": "23780009148497",
+          "label": "30LB PACK",
+          "price": 178,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:3162440269905",
+      "storeSlug": "buce-plant"
     }
   ]
 }

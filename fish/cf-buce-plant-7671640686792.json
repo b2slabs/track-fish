@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Patagonia Stone",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:7445023621206",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Patagonia Stone",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     }
   ],
   "events": [
@@ -95,6 +95,34 @@
         "price",
         "variants"
       ],
+      "listingId": "buce-plant:7671640686792",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 141,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "43067981103304",
+          "label": "10LB",
+          "price": 89,
+          "available": false
+        },
+        {
+          "id": "43067981136072",
+          "label": "20LB",
+          "price": 141,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
       "listingId": "buce-plant:7671640686792",
       "storeSlug": "buce-plant"
     }

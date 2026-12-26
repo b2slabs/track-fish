@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "White Elephant Skin Stone",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:6932174897238",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "White Elephant Skin Stone",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     }
   ],
   "events": [
@@ -174,6 +174,46 @@
       "confirmedSameUntil": "2026-12-15T19:42:01.957Z",
       "listingId": "glass-aqua:6932174897238",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 37,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "43012990533832",
+          "label": "5LB",
+          "price": 37,
+          "available": true
+        },
+        {
+          "id": "43012990566600",
+          "label": "10LB",
+          "price": 67,
+          "available": true
+        },
+        {
+          "id": "43012990599368",
+          "label": "20LB",
+          "price": 148,
+          "available": true
+        },
+        {
+          "id": "43012990632136",
+          "label": "30LB",
+          "price": 222,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:7651531620552",
+      "storeSlug": "buce-plant"
     }
   ]
 }

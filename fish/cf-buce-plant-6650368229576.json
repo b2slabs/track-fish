@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Dymax eZ Filter",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "nu-aqua-shop:10111786910012",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Dymax eZ Filter",
-      "lastCheckedAt": "2026-12-25T06:10:26.669Z"
+      "lastCheckedAt": "2026-12-26T06:01:35.064Z"
     }
   ],
   "events": [
@@ -110,6 +110,40 @@
       ],
       "listingId": "nu-aqua-shop:10111786910012",
       "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 48,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "39636491206856",
+          "label": "EF-20",
+          "price": 48,
+          "available": false
+        },
+        {
+          "id": "39636491239624",
+          "label": "EF-30",
+          "price": 67,
+          "available": false
+        },
+        {
+          "id": "39636491272392",
+          "label": "EF-40",
+          "price": 76,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:6650368229576",
+      "storeSlug": "buce-plant"
     }
   ]
 }

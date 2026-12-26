@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Persicaria Hydropiper",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:7585769521238",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Persicaria Hydropiper",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     }
   ],
   "events": [
@@ -1608,6 +1608,34 @@
       "confirmedSameUntil": "2026-12-23T06:11:16.087Z",
       "listingId": "glass-aqua:7585769521238",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 14,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "44728384717000",
+          "label": "Lead Bunch",
+          "price": 14,
+          "available": true
+        },
+        {
+          "id": "44728384749768",
+          "label": "Pot",
+          "price": 15,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:8226729754824",
+      "storeSlug": "buce-plant"
     }
   ]
 }

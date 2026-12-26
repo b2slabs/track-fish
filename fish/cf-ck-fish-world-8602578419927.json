@@ -8,14 +8,14 @@
       "storeSlug": "ck-fish-world",
       "storeName": "CK Fish World",
       "commonName": "Red Lava Rock",
-      "lastCheckedAt": "2026-12-25T06:07:59.791Z"
+      "lastCheckedAt": "2026-12-26T06:00:09.206Z"
     },
     {
       "listingId": "buce-plant:11027493581",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Red Lava Rock",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     }
   ],
   "events": [
@@ -74,6 +74,34 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "buce-plant:11027493581",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 33,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "48607684365",
+          "label": "10lb Pack",
+          "price": 33,
+          "available": false
+        },
+        {
+          "id": "48607684429",
+          "label": "18lb Pack",
+          "price": 49,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
       "listingId": "buce-plant:11027493581",
       "storeSlug": "buce-plant"
     }

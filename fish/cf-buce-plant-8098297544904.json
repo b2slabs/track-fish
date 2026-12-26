@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Madra Wood",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:7452394651734",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Madra Wood",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     }
   ],
   "events": [
@@ -148,6 +148,70 @@
       ],
       "listingId": "glass-aqua:7452394651734",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 15,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "44232979153096",
+          "label": "Small / Single",
+          "price": 15,
+          "available": false
+        },
+        {
+          "id": "44232979251400",
+          "label": "Small / 3 Pack",
+          "price": 40,
+          "available": false
+        },
+        {
+          "id": "44232979349704",
+          "label": "Small / 5 Pack",
+          "price": 60,
+          "available": false
+        },
+        {
+          "id": "44232979185864",
+          "label": "Medium / Single",
+          "price": 30,
+          "available": false
+        },
+        {
+          "id": "44232979284168",
+          "label": "Medium / 3 Pack",
+          "price": 74,
+          "available": false
+        },
+        {
+          "id": "44232979382472",
+          "label": "Medium / 5 Pack",
+          "price": 88,
+          "available": false
+        },
+        {
+          "id": "44232979218632",
+          "label": "Large / Single",
+          "price": 119,
+          "available": false
+        },
+        {
+          "id": "44232979316936",
+          "label": "Large / 3 Pack",
+          "price": 296,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:8098297544904",
+      "storeSlug": "buce-plant"
     }
   ]
 }

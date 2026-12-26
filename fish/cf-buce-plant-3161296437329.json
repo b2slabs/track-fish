@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Blue Mountain Seiryu Stone",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:3968593559638",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Blue Mountain Seiryu Stone",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     }
   ],
   "events": [
@@ -94,6 +94,46 @@
       ],
       "listingId": "glass-aqua:3968593559638",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 30,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "42816435978440",
+          "label": "5LB Pack",
+          "price": 30,
+          "available": true
+        },
+        {
+          "id": "23778067808337",
+          "label": "10LB Pack",
+          "price": 60,
+          "available": true
+        },
+        {
+          "id": "23778067873873",
+          "label": "20LB Pack",
+          "price": 111,
+          "available": true
+        },
+        {
+          "id": "23778067906641",
+          "label": "30LB Pack",
+          "price": 148,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:3161296437329",
+      "storeSlug": "buce-plant"
     }
   ]
 }

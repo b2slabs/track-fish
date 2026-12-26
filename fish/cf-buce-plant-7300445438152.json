@@ -8,7 +8,7 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Arbor Stone",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     }
   ],
   "events": [
@@ -41,6 +41,40 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "buce-plant:7300445438152",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 45,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "41764837818568",
+          "label": "5LB",
+          "price": 45,
+          "available": false
+        },
+        {
+          "id": "41764837851336",
+          "label": "10LB",
+          "price": 74,
+          "available": false
+        },
+        {
+          "id": "41764837884104",
+          "label": "20LB",
+          "price": 119,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
       "listingId": "buce-plant:7300445438152",
       "storeSlug": "buce-plant"
     }

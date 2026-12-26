@@ -8,21 +8,21 @@
       "storeSlug": "ck-fish-world",
       "storeName": "CK Fish World",
       "commonName": "UNS Twin Brush 60",
-      "lastCheckedAt": "2026-12-25T06:07:59.791Z"
+      "lastCheckedAt": "2026-12-26T06:00:09.206Z"
     },
     {
       "listingId": "buce-plant:7600787292360",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "UNS Twin Brush",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:6926474018902",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "UNS Twin Brush",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     }
   ],
   "events": [
@@ -97,6 +97,34 @@
       ],
       "listingId": "glass-aqua:6926474018902",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 18,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "42885158273224",
+          "label": "60",
+          "price": 18,
+          "available": true
+        },
+        {
+          "id": "42885158305992",
+          "label": "150",
+          "price": 20,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:7600787292360",
+      "storeSlug": "buce-plant"
     }
   ]
 }

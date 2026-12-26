@@ -8,21 +8,21 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Mighty Aquarium Filter HOB",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:6854647677014",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Mighty Aquarium Filter - HOB Filter",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     },
     {
       "listingId": "nu-aqua-shop:10441038692668",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Mighty Aquarium Filter XL",
-      "lastCheckedAt": "2026-12-25T06:10:26.669Z"
+      "lastCheckedAt": "2026-12-26T06:01:35.064Z"
     }
   ],
   "events": [
@@ -214,6 +214,51 @@
           "id": "43786038935752",
           "label": "XL MG20",
           "price": 39.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "listingId": "buce-plant:7519706185928",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 24,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "42581936046280",
+          "label": "XS MG02",
+          "price": 24,
+          "available": true
+        },
+        {
+          "id": "42581936079048",
+          "label": "S MG04",
+          "price": 29,
+          "available": false
+        },
+        {
+          "id": "42581936111816",
+          "label": "M MG08",
+          "price": 32,
+          "available": true
+        },
+        {
+          "id": "43786038902984",
+          "label": "L MG12",
+          "price": 42,
+          "available": true
+        },
+        {
+          "id": "43786038935752",
+          "label": "XL MG20",
+          "price": 60,
           "available": true
         }
       ],

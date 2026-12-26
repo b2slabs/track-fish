@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Bacopa Amplexicaulis",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "aqua-imports:60045",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Bacopa amplexicaulis",
-      "lastCheckedAt": "2026-12-25T06:11:04.767Z"
+      "lastCheckedAt": "2026-12-26T06:01:56.740Z"
     }
   ],
   "events": [
@@ -58,6 +58,28 @@
       ],
       "listingId": "aqua-imports:60045",
       "storeSlug": "aqua-imports"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 11,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "34291886925",
+          "label": "Lead Bunch",
+          "price": 11,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:9368755725",
+      "storeSlug": "buce-plant"
     }
   ]
 }

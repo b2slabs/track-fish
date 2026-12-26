@@ -8,14 +8,14 @@
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Aquario Neo Media - Quad",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     },
     {
       "listingId": "buce-plant:1351976484945+1351976550481",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Aquario Neo Media - Hard",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     }
   ],
   "events": [
@@ -184,6 +184,46 @@
         "available",
         "variants"
       ],
+      "listingId": "buce-plant:1351976484945+1351976550481",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 27,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "12384870367313",
+          "label": "Hard 1L",
+          "price": 27,
+          "available": true
+        },
+        {
+          "id": "12384870400081",
+          "label": "Hard 5L",
+          "price": 86,
+          "available": true
+        },
+        {
+          "id": "12384864469073",
+          "label": "Pure 1L",
+          "price": 27,
+          "available": false
+        },
+        {
+          "id": "12384864501841",
+          "label": "Pure 5L",
+          "price": 74,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
       "listingId": "buce-plant:1351976484945+1351976550481",
       "storeSlug": "buce-plant"
     }

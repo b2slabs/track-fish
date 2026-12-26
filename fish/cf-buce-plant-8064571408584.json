@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Hygger LED Light - Advanced Spectrum",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "nu-aqua-shop:10360198168892",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Hygger LED Lights - Advanced Spectrum",
-      "lastCheckedAt": "2026-12-25T06:10:26.669Z"
+      "lastCheckedAt": "2026-12-26T06:01:35.064Z"
     }
   ],
   "events": [
@@ -100,6 +100,58 @@
       ],
       "listingId": "nu-aqua-shop:10360198168892",
       "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 42,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "44119276781768",
+          "label": "HG978-14W",
+          "price": 42,
+          "available": true
+        },
+        {
+          "id": "44119276814536",
+          "label": "HG978-18W",
+          "price": 58,
+          "available": true
+        },
+        {
+          "id": "44119276847304",
+          "label": "HG978-22W",
+          "price": 73,
+          "available": true
+        },
+        {
+          "id": "44119276880072",
+          "label": "HG978-26W",
+          "price": 79,
+          "available": true
+        },
+        {
+          "id": "44119276912840",
+          "label": "HG978-36W",
+          "price": 88,
+          "available": true
+        },
+        {
+          "id": "44119276945608",
+          "label": "HG978-42W",
+          "price": 101,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:8064571408584",
+      "storeSlug": "buce-plant"
     }
   ]
 }

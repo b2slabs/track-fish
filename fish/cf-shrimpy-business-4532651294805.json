@@ -8,14 +8,14 @@
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Orange-Eye Royal Blue Tiger Shrimp",
-      "lastCheckedAt": "2026-12-25T06:08:10.319Z"
+      "lastCheckedAt": "2026-12-26T06:00:15.710Z"
     },
     {
       "listingId": "buce-plant:7551648891080",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Orange Eye Royal Blue Tiger Shrimp",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     }
   ],
   "events": [
@@ -80,6 +80,34 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "buce-plant:7551648891080",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 101,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "42691407118536",
+          "label": "5 Shrimp",
+          "price": 101,
+          "available": false
+        },
+        {
+          "id": "42691407151304",
+          "label": "10 Shrimp",
+          "price": 193,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
       "listingId": "buce-plant:7551648891080",
       "storeSlug": "buce-plant"
     }

@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Caledonia Stone",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:7435804803158",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Caledonia Stone",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     }
   ],
   "events": [
@@ -112,6 +112,40 @@
       "changedFields": [
         "variants"
       ],
+      "listingId": "buce-plant:7671638720712",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 54,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "43067975205064",
+          "label": "10LB",
+          "price": 54,
+          "available": false
+        },
+        {
+          "id": "43067975237832",
+          "label": "20LB",
+          "price": 89,
+          "available": false
+        },
+        {
+          "id": "43067975270600",
+          "label": "30LB",
+          "price": 119,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
       "listingId": "buce-plant:7671638720712",
       "storeSlug": "buce-plant"
     }

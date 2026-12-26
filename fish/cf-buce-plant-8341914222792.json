@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Jade Rhino Stone",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:8034665267286",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Jade Rhino Stone",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     }
   ],
   "events": [
@@ -70,6 +70,34 @@
       ],
       "listingId": "glass-aqua:8034665267286",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 71,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "45210763395272",
+          "label": "10LB PACK",
+          "price": 71,
+          "available": true
+        },
+        {
+          "id": "45210762772680",
+          "label": "30LB PACK",
+          "price": 156,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:8341914222792",
+      "storeSlug": "buce-plant"
     }
   ]
 }

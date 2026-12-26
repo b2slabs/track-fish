@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Jade Stone",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:7193231622230",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Jade Stone",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     }
   ],
   "events": [
@@ -82,6 +82,40 @@
       ],
       "listingId": "glass-aqua:7193231622230",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 97,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "42492066988232",
+          "label": "10 Pounds",
+          "price": 97,
+          "available": true
+        },
+        {
+          "id": "42492067021000",
+          "label": "20 Pounds",
+          "price": 178,
+          "available": true
+        },
+        {
+          "id": "42542644429000",
+          "label": "30 Pounds",
+          "price": 236,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:7493096603848",
+      "storeSlug": "buce-plant"
     }
   ]
 }

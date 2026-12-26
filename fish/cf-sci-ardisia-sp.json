@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Ardisia Sp Tricolor Type 2",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:4928655654998+4928673742934",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Ardisia Tricolor Type 2",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     }
   ],
   "events": [
@@ -156,6 +156,34 @@
       ],
       "listingId": "glass-aqua:4928655654998+4928673742934",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 79,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "32698660487249",
+          "label": "Ardisia Sp Tricolor Type 2",
+          "price": 79,
+          "available": true
+        },
+        {
+          "id": "32698607566929",
+          "label": "Ardisia Sp Tricolor Type 1",
+          "price": 79,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:4711716487249+4711733035089",
+      "storeSlug": "buce-plant"
     }
   ]
 }

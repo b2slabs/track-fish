@@ -8,14 +8,14 @@
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Snowball Shrimp (Neocaridina zhangjiajiensis), BREDBY: Aquatic Arts",
-      "lastCheckedAt": "2026-12-25T06:06:57.039Z"
+      "lastCheckedAt": "2026-12-26T05:59:32.761Z"
     },
     {
       "listingId": "buce-plant:7552033554632",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Snow Ball Shrimp",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     }
   ],
   "events": [
@@ -98,6 +98,40 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "buce-plant:7552033554632",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 18,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "42693005476040",
+          "label": "5 Shrimp",
+          "price": 18,
+          "available": false
+        },
+        {
+          "id": "42693005508808",
+          "label": "10 Shrimp",
+          "price": 33,
+          "available": false
+        },
+        {
+          "id": "42693005541576",
+          "label": "20 Shrimp",
+          "price": 63,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
       "listingId": "buce-plant:7552033554632",
       "storeSlug": "buce-plant"
     }

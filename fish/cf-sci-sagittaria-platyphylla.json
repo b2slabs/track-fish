@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Sagittaria Platyphylla",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "aqua-imports:59998",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Sagittaria ‘Chilensis’ (Sagittaria platyphylla)",
-      "lastCheckedAt": "2026-12-25T06:11:04.767Z"
+      "lastCheckedAt": "2026-12-26T06:01:56.740Z"
     }
   ],
   "events": [
@@ -58,6 +58,28 @@
       ],
       "listingId": "aqua-imports:59998",
       "storeSlug": "aqua-imports"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 11,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "44464984064200",
+          "label": "Title",
+          "price": 11,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:8167674544328",
+      "storeSlug": "buce-plant"
     }
   ]
 }

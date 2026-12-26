@@ -8,14 +8,14 @@
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Black Forest Spider Wood",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     },
     {
       "listingId": "buce-plant:4489456484433",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Black Forest Spiderwood",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     }
   ],
   "events": [
@@ -973,6 +973,76 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "buce-plant:4489456484433",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 12,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "44116006961352",
+          "label": "Single / Nano",
+          "price": 10,
+          "available": false
+        },
+        {
+          "id": "31816846737489",
+          "label": "Single / Small",
+          "price": 12,
+          "available": true
+        },
+        {
+          "id": "42807196975304",
+          "label": "Single / Medium",
+          "price": 16,
+          "available": true
+        },
+        {
+          "id": "44116006994120",
+          "label": "3 Pack / Nano",
+          "price": 27,
+          "available": false
+        },
+        {
+          "id": "31816846770257",
+          "label": "3 Pack / Small",
+          "price": 34,
+          "available": true
+        },
+        {
+          "id": "42807197008072",
+          "label": "3 Pack / Medium",
+          "price": 46,
+          "available": true
+        },
+        {
+          "id": "44116007026888",
+          "label": "5 Pack / Nano",
+          "price": 43,
+          "available": false
+        },
+        {
+          "id": "31816846803025",
+          "label": "5 Pack / Small",
+          "price": 55,
+          "available": true
+        },
+        {
+          "id": "42807197040840",
+          "label": "5 Pack / Medium",
+          "price": 74,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
       "listingId": "buce-plant:4489456484433",
       "storeSlug": "buce-plant"
     }

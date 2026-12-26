@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Selaginella Indonesia",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:4962605727830",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Selaginella Indonesia",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     }
   ],
   "events": [
@@ -70,6 +70,40 @@
       ],
       "listingId": "glass-aqua:4962605727830",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 12,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "31870376607825",
+          "label": "3 Pot Package",
+          "price": 33,
+          "available": true
+        },
+        {
+          "id": "31870376640593",
+          "label": "5 Pot Package",
+          "price": 42,
+          "available": true
+        },
+        {
+          "id": "31870376673361",
+          "label": "Pot",
+          "price": 12,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:4504031330385",
+      "storeSlug": "buce-plant"
     }
   ]
 }

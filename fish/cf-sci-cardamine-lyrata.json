@@ -8,21 +8,21 @@
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Cardamine (Cardamine lyrata)",
-      "lastCheckedAt": "2026-12-25T06:11:04.767Z"
+      "lastCheckedAt": "2026-12-26T06:01:56.740Z"
     },
     {
       "listingId": "buce-plant:10011881869+9369748941",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Cardamine Lyrata",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:11277468871",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Cardamine Lyrata",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     }
   ],
   "events": [
@@ -291,6 +291,40 @@
       ],
       "listingId": "glass-aqua:11277468871",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 12,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "42794349297864",
+          "label": "Lead Bunch",
+          "price": 12,
+          "available": true
+        },
+        {
+          "id": "44551968227528",
+          "label": "Pot",
+          "price": 12,
+          "available": false
+        },
+        {
+          "id": "34296743309",
+          "label": "Cardamine Lyrata Vietnam UNS Tissue Culture",
+          "price": 15,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:10011881869+9369748941",
+      "storeSlug": "buce-plant"
     }
   ]
 }

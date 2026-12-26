@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Marsh Stone",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:6848171901014",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Marsh Stone",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     }
   ],
   "events": [
@@ -184,6 +184,52 @@
       "confirmedSameUntil": "2026-12-14T14:15:28.108Z",
       "listingId": "glass-aqua:6848171901014",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 54,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "42541407699144",
+          "label": "5 Pounds",
+          "price": 54,
+          "available": true
+        },
+        {
+          "id": "42541407731912",
+          "label": "10 Pounds",
+          "price": 82,
+          "available": false
+        },
+        {
+          "id": "42541407764680",
+          "label": "15 Pounds",
+          "price": 111,
+          "available": false
+        },
+        {
+          "id": "44685776519368",
+          "label": "20 Pounds",
+          "price": 139,
+          "available": true
+        },
+        {
+          "id": "42580711047368",
+          "label": "30 Pounds",
+          "price": 200,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:7507191660744",
+      "storeSlug": "buce-plant"
     }
   ]
 }

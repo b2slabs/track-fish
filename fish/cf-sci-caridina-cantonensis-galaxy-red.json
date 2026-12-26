@@ -8,28 +8,28 @@
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "Red Galaxy Shrimp Mix",
-      "lastCheckedAt": "2026-12-25T06:07:46.194Z"
+      "lastCheckedAt": "2026-12-26T06:00:01.138Z"
     },
     {
       "listingId": "buce-plant:7552032637128",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Red Galaxy Pinto Shrimp",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "aquatic-arts:6658566619222",
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Red Galaxy Pinto Shrimp (Caridina cantonensis, A Grade), Tank-Bred",
-      "lastCheckedAt": "2026-12-25T06:06:57.039Z"
+      "lastCheckedAt": "2026-12-26T05:59:32.761Z"
     },
     {
       "listingId": "shrimpy-business:6651164491861",
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Red Galaxy Pinto Shrimp",
-      "lastCheckedAt": "2026-12-25T06:08:10.319Z"
+      "lastCheckedAt": "2026-12-26T06:00:15.710Z"
     }
   ],
   "events": [
@@ -830,6 +830,34 @@
       "confirmedSameUntil": "2026-12-21T12:16:13.533Z",
       "listingId": "shrimpy-business:6651164491861",
       "storeSlug": "shrimpy-business"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 48,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "42693003903176",
+          "label": "5 Shrimp",
+          "price": 48,
+          "available": false
+        },
+        {
+          "id": "42693003935944",
+          "label": "10 Shrimp",
+          "price": 89,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:7552032637128",
+      "storeSlug": "buce-plant"
     }
   ]
 }

@@ -8,14 +8,14 @@
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Sicce UV-C Clarifier",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     },
     {
       "listingId": "buce-plant:8214817013960+8214838837448",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Sicce UV-C Clarifier (Pond)",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     }
   ],
   "events": [
@@ -244,6 +244,46 @@
       "changedFields": [
         "variants"
       ],
+      "listingId": "buce-plant:8214817013960+8214838837448",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 222,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "44655824568520",
+          "label": "Sicce UV-C Clarifier (Pond)",
+          "price": 267,
+          "available": true
+        },
+        {
+          "id": "44655824240840",
+          "label": "7W",
+          "price": 222,
+          "available": true
+        },
+        {
+          "id": "44655824273608",
+          "label": "9W",
+          "price": 237,
+          "available": true
+        },
+        {
+          "id": "44655824306376",
+          "label": "13W",
+          "price": 252,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
       "listingId": "buce-plant:8214817013960+8214838837448",
       "storeSlug": "buce-plant"
     }

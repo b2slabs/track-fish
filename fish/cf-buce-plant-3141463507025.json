@@ -8,14 +8,14 @@
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "ONF Flat ONE Plus Pendant LED Light",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     },
     {
       "listingId": "buce-plant:3141463507025+4656671883345",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "ONF Flat ONE+ LED Light (Blue/White) - Pendant",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     }
   ],
   "events": [
@@ -228,6 +228,46 @@
       ],
       "listingId": "glass-aqua:3484482863190",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 621,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "32476493414481",
+          "label": "24\" Pendant",
+          "price": 621,
+          "available": true
+        },
+        {
+          "id": "32476493447249",
+          "label": "36\" Pendant",
+          "price": 777,
+          "available": true
+        },
+        {
+          "id": "23727824568401",
+          "label": "24\"",
+          "price": 621,
+          "available": false
+        },
+        {
+          "id": "23727843180625",
+          "label": "36\"",
+          "price": 777,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:3141463507025+4656671883345",
+      "storeSlug": "buce-plant"
     }
   ]
 }

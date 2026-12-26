@@ -8,7 +8,7 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "ONF Aditya Plant Light",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     }
   ],
   "events": [
@@ -35,6 +35,34 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "buce-plant:7321860931784",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 126,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "41834724229320",
+          "label": "Black",
+          "price": 126,
+          "available": false
+        },
+        {
+          "id": "41834724262088",
+          "label": "White",
+          "price": 126,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
       "listingId": "buce-plant:7321860931784",
       "storeSlug": "buce-plant"
     }

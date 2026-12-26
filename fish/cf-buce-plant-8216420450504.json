@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Mopani Wood",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:7569588846678",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Mopani Wood",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     }
   ],
   "events": [
@@ -1448,6 +1448,70 @@
       ],
       "listingId": "glass-aqua:7569588846678",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 20,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "44663766941896",
+          "label": "Small / Single",
+          "price": 20,
+          "available": true
+        },
+        {
+          "id": "44704132137160",
+          "label": "Small / 3 Pack",
+          "price": 49,
+          "available": true
+        },
+        {
+          "id": "44704132169928",
+          "label": "Small / 5 Pack",
+          "price": 71,
+          "available": true
+        },
+        {
+          "id": "44663766974664",
+          "label": "Medium / Single",
+          "price": 33,
+          "available": true
+        },
+        {
+          "id": "44704132202696",
+          "label": "Medium / 3 Pack",
+          "price": 83,
+          "available": true
+        },
+        {
+          "id": "44704132235464",
+          "label": "Medium / 5 Pack",
+          "price": 122,
+          "available": true
+        },
+        {
+          "id": "44663767007432",
+          "label": "Large / Single",
+          "price": 97,
+          "available": true
+        },
+        {
+          "id": "44704132268232",
+          "label": "Large / 3 Pack",
+          "price": 237,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:8216420450504",
+      "storeSlug": "buce-plant"
     }
   ]
 }

@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "River Driftwood",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:8021629304918",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "River Driftwood",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     }
   ],
   "events": [
@@ -118,6 +118,58 @@
       ],
       "listingId": "glass-aqua:8021629304918",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 11,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "45212147417288",
+          "label": "Extra Small",
+          "price": 11,
+          "available": true
+        },
+        {
+          "id": "45212142502088",
+          "label": "Small",
+          "price": 15,
+          "available": true
+        },
+        {
+          "id": "45212142534856",
+          "label": "Medium",
+          "price": 20,
+          "available": true
+        },
+        {
+          "id": "45212142567624",
+          "label": "Large",
+          "price": 26,
+          "available": true
+        },
+        {
+          "id": "45212147450056",
+          "label": "Extra Large",
+          "price": 34,
+          "available": true
+        },
+        {
+          "id": "45212147482824",
+          "label": "2XL",
+          "price": 55,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:8342603432136",
+      "storeSlug": "buce-plant"
     }
   ]
 }

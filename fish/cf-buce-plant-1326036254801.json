@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "SL-Aqua Bio Protector Z1",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:4625469046870",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "SL Aqua Z1 Bio Protector",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     }
   ],
   "events": [
@@ -126,6 +126,34 @@
       "confirmedSameUntil": "2026-11-28T17:26:47.603Z",
       "listingId": "glass-aqua:4625469046870",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 111,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "12225133609041",
+          "label": "10g",
+          "price": 36,
+          "available": false
+        },
+        {
+          "id": "41802972266696",
+          "label": "100g",
+          "price": 111,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:1326036254801",
+      "storeSlug": "buce-plant"
     }
   ]
 }

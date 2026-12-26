@@ -8,21 +8,21 @@
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Bucephalandra Red Mini (Farmed)",
-      "lastCheckedAt": "2026-12-25T06:08:10.319Z"
+      "lastCheckedAt": "2026-12-26T06:00:15.710Z"
     },
     {
       "listingId": "glass-aqua:11277475527",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Bucephalandra Red Mini",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     },
     {
       "listingId": "buce-plant:10013025101+1334953345105+1344125894737+5647904449+7590140801",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Bucephalandra Red Cherry",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     }
   ],
   "events": [
@@ -1222,6 +1222,76 @@
       "confirmedSameUntil": "2026-12-23T06:11:16.087Z",
       "listingId": "glass-aqua:11277475527",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 12,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "17369603329",
+          "label": "Plant (10+ Leaves)",
+          "price": 12,
+          "available": true
+        },
+        {
+          "id": "28493237965",
+          "label": "Mini Clump (3-5 Plants)",
+          "price": 33,
+          "available": true
+        },
+        {
+          "id": "12255367659601",
+          "label": "Pot",
+          "price": 30,
+          "available": true
+        },
+        {
+          "id": "12311174381649",
+          "label": "Pot",
+          "price": 30,
+          "available": true
+        },
+        {
+          "id": "12425818046545",
+          "label": "3 Pack",
+          "price": 54,
+          "available": false
+        },
+        {
+          "id": "37569044621",
+          "label": "1 Small Cup",
+          "price": 20,
+          "available": true
+        },
+        {
+          "id": "43599350989",
+          "label": "1 Cup",
+          "price": 42,
+          "available": false
+        },
+        {
+          "id": "24187132929",
+          "label": "Plant (6-10 Leaves)",
+          "price": 12,
+          "available": true
+        },
+        {
+          "id": "24187132993",
+          "label": "Mini Clump (3-5 Plants)",
+          "price": 37,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:10013025101+1334953345105+1344125894737+5647904449+7590140801",
+      "storeSlug": "buce-plant"
     }
   ]
 }

@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Ancient Stone",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:7322189693014",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Ancient Stone",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     }
   ],
   "events": [
@@ -250,6 +250,46 @@
       "confirmedSameUntil": "2026-12-15T19:42:01.957Z",
       "listingId": "glass-aqua:7322189693014",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 48,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "43012991320264",
+          "label": "5LB",
+          "price": 48,
+          "available": true
+        },
+        {
+          "id": "43012991353032",
+          "label": "10LB",
+          "price": 97,
+          "available": true
+        },
+        {
+          "id": "43012991385800",
+          "label": "20LB",
+          "price": 160,
+          "available": true
+        },
+        {
+          "id": "43012991418568",
+          "label": "30LB",
+          "price": 200,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:7651532046536",
+      "storeSlug": "buce-plant"
     }
   ]
 }

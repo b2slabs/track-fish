@@ -8,14 +8,14 @@
       "storeSlug": "ck-fish-world",
       "storeName": "CK Fish World",
       "commonName": "UNS Controbase",
-      "lastCheckedAt": "2026-12-25T06:07:59.791Z"
+      "lastCheckedAt": "2026-12-26T06:00:09.206Z"
     },
     {
       "listingId": "buce-plant:8154661585096",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "UNS Controbase",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     }
   ],
   "events": [
@@ -68,6 +68,34 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "buce-plant:8154661585096",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 52,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "44425803169992",
+          "label": "2L",
+          "price": 52,
+          "available": false
+        },
+        {
+          "id": "44425803202760",
+          "label": "8L",
+          "price": 134,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
       "listingId": "buce-plant:8154661585096",
       "storeSlug": "buce-plant"
     }

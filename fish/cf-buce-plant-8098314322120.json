@@ -8,7 +8,7 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Jungle Vine Wood",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     }
   ],
   "events": [
@@ -47,6 +47,46 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "buce-plant:8098314322120",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 15,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "44233036857544",
+          "label": "Small",
+          "price": 15,
+          "available": false
+        },
+        {
+          "id": "44233036890312",
+          "label": "Medium",
+          "price": 30,
+          "available": false
+        },
+        {
+          "id": "44233036923080",
+          "label": "Large",
+          "price": 45,
+          "available": false
+        },
+        {
+          "id": "44233036955848",
+          "label": "Show Piece",
+          "price": 67,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
       "listingId": "buce-plant:8098314322120",
       "storeSlug": "buce-plant"
     }

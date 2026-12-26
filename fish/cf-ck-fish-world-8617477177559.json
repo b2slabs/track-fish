@@ -8,28 +8,28 @@
       "storeSlug": "ck-fish-world",
       "storeName": "CK Fish World",
       "commonName": "Dragon Wood (1 lb)",
-      "lastCheckedAt": "2026-12-25T06:07:59.791Z"
+      "lastCheckedAt": "2026-12-26T06:00:09.206Z"
     },
     {
       "listingId": "buce-plant:6808879202504",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Dragon Wood",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "glass-aqua:6571424317526",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Dragon Wood",
-      "lastCheckedAt": "2026-12-25T06:10:00.631Z"
+      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
     },
     {
       "listingId": "nu-aqua-shop:10006315499836",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Dragon Wood",
-      "lastCheckedAt": "2026-12-25T06:10:26.669Z"
+      "lastCheckedAt": "2026-12-26T06:01:35.064Z"
     }
   ],
   "events": [
@@ -311,6 +311,146 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "nu-aqua-shop:10006315499836",
+      "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 14,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "40070690373832",
+          "label": "Single / XS",
+          "price": 11,
+          "available": false
+        },
+        {
+          "id": "42804967702728",
+          "label": "Single / Small",
+          "price": 14,
+          "available": true
+        },
+        {
+          "id": "42804967735496",
+          "label": "Single / Medium",
+          "price": 27,
+          "available": true
+        },
+        {
+          "id": "42804967768264",
+          "label": "Single / Large",
+          "price": 33,
+          "available": false
+        },
+        {
+          "id": "42804967801032",
+          "label": "Single / XL",
+          "price": 54,
+          "available": true
+        },
+        {
+          "id": "40070690406600",
+          "label": "3 Pack / XS",
+          "price": 20,
+          "available": false
+        },
+        {
+          "id": "42804967833800",
+          "label": "3 Pack / Small",
+          "price": 34,
+          "available": true
+        },
+        {
+          "id": "42804967866568",
+          "label": "3 Pack / Medium",
+          "price": 68,
+          "available": true
+        },
+        {
+          "id": "42804967899336",
+          "label": "3 Pack / Large",
+          "price": 85,
+          "available": false
+        },
+        {
+          "id": "42804967932104",
+          "label": "3 Pack / XL",
+          "price": 136,
+          "available": true
+        },
+        {
+          "id": "40070690439368",
+          "label": "5 Pack / XS",
+          "price": 27,
+          "available": false
+        },
+        {
+          "id": "42804967964872",
+          "label": "5 Pack / Small",
+          "price": 48,
+          "available": true
+        },
+        {
+          "id": "42804967997640",
+          "label": "5 Pack / Medium",
+          "price": 94,
+          "available": true
+        },
+        {
+          "id": "42804968030408",
+          "label": "5 Pack / Large",
+          "price": 114,
+          "available": false
+        },
+        {
+          "id": "42804968063176",
+          "label": "5 Pack / XL",
+          "price": 187,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:6808879202504",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:35.064Z",
+      "price": 24.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "53148474802492",
+          "label": "Small",
+          "price": 17.99,
+          "available": false
+        },
+        {
+          "id": "53148474835260",
+          "label": "Medium",
+          "price": 24.99,
+          "available": true
+        },
+        {
+          "id": "53148474868028",
+          "label": "XL",
+          "price": 321.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:10:26.669Z",
       "listingId": "nu-aqua-shop:10006315499836",
       "storeSlug": "nu-aqua-shop"
     }

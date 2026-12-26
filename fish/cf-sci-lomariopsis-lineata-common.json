@@ -8,35 +8,35 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Subwassertang",
-      "lastCheckedAt": "2026-12-25T06:09:32.185Z"
+      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
     },
     {
       "listingId": "ck-fish-world:8733719298263",
       "storeSlug": "ck-fish-world",
       "storeName": "CK Fish World",
       "commonName": "Subwassertang (Golfball)",
-      "lastCheckedAt": "2026-12-25T06:07:59.791Z"
+      "lastCheckedAt": "2026-12-26T06:00:09.206Z"
     },
     {
       "listingId": "shrimpy-business:9893161894178",
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Subwassertang",
-      "lastCheckedAt": "2026-12-25T06:08:10.319Z"
+      "lastCheckedAt": "2026-12-26T06:00:15.710Z"
     },
     {
       "listingId": "flip-aquatics:11309337476",
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Subwassertang",
-      "lastCheckedAt": "2026-12-25T06:08:18.276Z"
+      "lastCheckedAt": "2026-12-26T06:00:20.588Z"
     },
     {
       "listingId": "daku-aquatics:8741028036826",
       "storeSlug": "daku-aquatics",
       "storeName": "Daku Aquatics",
       "commonName": "Subwassertang",
-      "lastCheckedAt": "2026-12-25T06:09:29.412Z"
+      "lastCheckedAt": "2026-12-26T06:01:02.021Z"
     }
   ],
   "events": [
@@ -2856,6 +2856,55 @@
       "confirmedSameUntil": "2026-12-24T06:15:19.530Z",
       "listingId": "daku-aquatics:8741028036826",
       "storeSlug": "daku-aquatics"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:02.021Z",
+      "price": 9.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "46043827011802",
+          "label": "Title",
+          "price": 9.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "listingId": "daku-aquatics:8741028036826",
+      "storeSlug": "daku-aquatics"
+    },
+    {
+      "observedAt": "2026-12-26T06:01:03.774Z",
+      "price": 24,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "3918380204072",
+          "label": "Cup",
+          "price": 14,
+          "available": false
+        },
+        {
+          "id": "44939881218248",
+          "label": "Dome",
+          "price": 24,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:488028045352",
+      "storeSlug": "buce-plant"
     }
   ]
 }
