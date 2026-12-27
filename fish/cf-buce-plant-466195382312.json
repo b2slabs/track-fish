@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Icelandic Lava Stone",
-      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
+      "lastCheckedAt": "2026-12-27T05:54:52.055Z"
     },
     {
       "listingId": "glass-aqua:1338574504022",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Icelandic Lava Stone",
-      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
+      "lastCheckedAt": "2026-12-27T05:55:19.979Z"
     }
   ],
   "events": [
@@ -208,6 +208,45 @@
         "variants"
       ],
       "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:466195382312",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-27T05:54:52.055Z",
+      "price": 17.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "42816435192008",
+          "label": "4LB Pack",
+          "price": 17.99,
+          "available": true
+        },
+        {
+          "id": "42816435224776",
+          "label": "7LB Pack",
+          "price": 30.99,
+          "available": true
+        },
+        {
+          "id": "42816435257544",
+          "label": "13LB Pack",
+          "price": 57.99,
+          "available": true
+        },
+        {
+          "id": "42816435290312",
+          "label": "21LB Pack",
+          "price": 92.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
       "listingId": "buce-plant:466195382312",
       "storeSlug": "buce-plant"
     }

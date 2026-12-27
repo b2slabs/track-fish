@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Amazon Wood",
-      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
+      "lastCheckedAt": "2026-12-27T05:54:52.055Z"
     },
     {
       "listingId": "glass-aqua:1563147239510",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Amazon Wood",
-      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
+      "lastCheckedAt": "2026-12-27T05:55:19.979Z"
     }
   ],
   "events": [
@@ -638,6 +638,75 @@
         "variants"
       ],
       "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:1385768714321",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-27T05:54:52.055Z",
+      "price": 23.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "42807195631816",
+          "label": "Single / Large",
+          "price": 23.99,
+          "available": true
+        },
+        {
+          "id": "42807195664584",
+          "label": "3 Pack / Small",
+          "price": 26.99,
+          "available": true
+        },
+        {
+          "id": "42807195697352",
+          "label": "3 Pack / Medium",
+          "price": 41.99,
+          "available": false
+        },
+        {
+          "id": "42807195730120",
+          "label": "3 Pack / Large",
+          "price": 57.99,
+          "available": false
+        },
+        {
+          "id": "42807195762888",
+          "label": "5 Pack / Small",
+          "price": 35.99,
+          "available": true
+        },
+        {
+          "id": "42807195795656",
+          "label": "5 Pack / Medium",
+          "price": 55.99,
+          "available": false
+        },
+        {
+          "id": "42807195828424",
+          "label": "5 Pack / Large",
+          "price": 83.99,
+          "available": false
+        },
+        {
+          "id": "42807195861192",
+          "label": "10 Pack / Small",
+          "price": 62.99,
+          "available": true
+        },
+        {
+          "id": "42807195893960",
+          "label": "10 Pack / Medium",
+          "price": 97.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
       "listingId": "buce-plant:1385768714321",
       "storeSlug": "buce-plant"
     }

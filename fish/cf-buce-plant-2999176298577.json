@@ -8,7 +8,7 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "SL-Aqua Black MORE TM-1 Nutrient Solution",
-      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
+      "lastCheckedAt": "2026-12-27T05:54:52.055Z"
     }
   ],
   "events": [
@@ -115,6 +115,33 @@
       "changedFields": [
         "price",
         "available",
+        "variants"
+      ],
+      "listingId": "buce-plant:2999176298577",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-27T05:54:52.055Z",
+      "price": 16.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "23109292785745",
+          "label": "250ML",
+          "price": 16.99,
+          "available": false
+        },
+        {
+          "id": "23109292818513",
+          "label": "500ML",
+          "price": 29.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
         "variants"
       ],
       "listingId": "buce-plant:2999176298577",

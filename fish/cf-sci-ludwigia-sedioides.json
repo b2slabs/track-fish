@@ -8,21 +8,21 @@
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Mosaic Plant (Ludwigia sedioides)",
-      "lastCheckedAt": "2026-12-26T06:01:56.740Z"
+      "lastCheckedAt": "2026-12-27T05:56:22.335Z"
     },
     {
       "listingId": "buce-plant:9364163469",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Ludwigia Sedioides",
-      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
+      "lastCheckedAt": "2026-12-27T05:54:52.055Z"
     },
     {
       "listingId": "glass-aqua:3524346052694",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Ludwigia Sedioides",
-      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
+      "lastCheckedAt": "2026-12-27T05:55:19.979Z"
     }
   ],
   "events": [
@@ -438,6 +438,27 @@
       "confirmedSameUntil": "2026-12-25T06:10:00.631Z",
       "listingId": "glass-aqua:3524346052694",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-27T05:54:52.055Z",
+      "price": 12.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "34248075213",
+          "label": "Loose (4-5 stems)",
+          "price": 12.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "listingId": "buce-plant:9364163469",
+      "storeSlug": "buce-plant"
     }
   ]
 }

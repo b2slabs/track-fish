@@ -8,21 +8,21 @@
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Fissidens Fontanus Mat",
-      "lastCheckedAt": "2026-12-26T06:00:20.588Z"
+      "lastCheckedAt": "2026-12-27T05:53:38.406Z"
     },
     {
       "listingId": "glass-aqua:1997782253654",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Fissidens Fontanus",
-      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
+      "lastCheckedAt": "2026-12-27T05:55:19.979Z"
     },
     {
       "listingId": "buce-plant:1381586600017+29054828557",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Fissidens Fontanus",
-      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
+      "lastCheckedAt": "2026-12-27T05:54:52.055Z"
     }
   ],
   "events": [
@@ -715,6 +715,75 @@
       "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
       "listingId": "buce-plant:1381586600017+29054828557",
       "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-27T05:54:52.055Z",
+      "price": 11.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "12614211502161",
+          "label": "1 Pack",
+          "price": 14.99,
+          "available": false
+        },
+        {
+          "id": "12614211534929",
+          "label": "3 Pack",
+          "price": 34.99,
+          "available": false
+        },
+        {
+          "id": "12614211567697",
+          "label": "5 Pack",
+          "price": 42.99,
+          "available": false
+        },
+        {
+          "id": "200693645325",
+          "label": "One Golfball",
+          "price": 11.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "listingId": "buce-plant:1381586600017+29054828557",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-27T05:55:19.979Z",
+      "price": 11.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "42393734611030",
+          "label": "Loose (Small)",
+          "price": 11.99,
+          "available": false
+        },
+        {
+          "id": "42393734643798",
+          "label": "Stainless Steel Mesh",
+          "price": 14.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-26T06:01:19.881Z",
+      "listingId": "glass-aqua:1997782253654",
+      "storeSlug": "glass-aqua"
     }
   ]
 }

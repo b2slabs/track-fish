@@ -8,14 +8,14 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Coral Beauty Angelfish",
-      "lastCheckedAt": "2026-12-26T06:00:30.577Z"
+      "lastCheckedAt": "2026-12-27T05:53:55.345Z"
     },
     {
       "listingId": "aqua-imports:190498",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Coral Beauty Angelfish (Centropyge bispinosus)",
-      "lastCheckedAt": "2026-12-26T06:01:56.740Z"
+      "lastCheckedAt": "2026-12-27T05:56:22.335Z"
     }
   ],
   "events": [
@@ -308,6 +308,28 @@
       ],
       "listingId": "aquarium-fish:10028322455851",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-27T05:56:22.335Z",
+      "price": 49.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "190498",
+          "label": "Default",
+          "price": 49.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-26T06:01:56.740Z",
+      "listingId": "aqua-imports:190498",
+      "storeSlug": "aqua-imports"
     }
   ]
 }

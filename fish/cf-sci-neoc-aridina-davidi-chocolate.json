@@ -8,14 +8,14 @@
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "Chocolate Shrimp",
-      "lastCheckedAt": "2026-12-26T06:00:01.138Z"
+      "lastCheckedAt": "2026-12-27T05:53:06.420Z"
     },
     {
       "listingId": "buce-plant:9228810125",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Chocolate Shrimp (Black Rose)",
-      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
+      "lastCheckedAt": "2026-12-27T05:54:52.055Z"
     }
   ],
   "events": [
@@ -90,6 +90,33 @@
         "variants"
       ],
       "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:9228810125",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-27T05:54:52.055Z",
+      "price": 39.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "33318177997",
+          "label": "10 Shrimp",
+          "price": 39.99,
+          "available": false
+        },
+        {
+          "id": "33318178125",
+          "label": "20 Shrimp",
+          "price": 69.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
       "listingId": "buce-plant:9228810125",
       "storeSlug": "buce-plant"
     }

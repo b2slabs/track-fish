@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Black Lava Rock Cave",
-      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
+      "lastCheckedAt": "2026-12-27T05:54:52.055Z"
     },
     {
       "listingId": "glass-aqua:6732712312918",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Black Lava Rock Cave",
-      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
+      "lastCheckedAt": "2026-12-27T05:55:19.979Z"
     }
   ],
   "events": [
@@ -209,6 +209,45 @@
         "variants"
       ],
       "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:7300446617800",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-27T05:54:52.055Z",
+      "price": 15.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "45211435925704",
+          "label": "Small",
+          "price": 15.99,
+          "available": true
+        },
+        {
+          "id": "45211435958472",
+          "label": "Medium",
+          "price": 23.99,
+          "available": true
+        },
+        {
+          "id": "45211435991240",
+          "label": "Large",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "id": "45211436024008",
+          "label": "XL",
+          "price": 36.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
       "listingId": "buce-plant:7300446617800",
       "storeSlug": "buce-plant"
     }

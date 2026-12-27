@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Pacific Driftwood Stump",
-      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
+      "lastCheckedAt": "2026-12-27T05:54:52.055Z"
     },
     {
       "listingId": "glass-aqua:7723423662166",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Pacific Driftwood Stump",
-      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
+      "lastCheckedAt": "2026-12-27T05:55:19.979Z"
     }
   ],
   "events": [
@@ -752,6 +752,45 @@
         "variants"
       ],
       "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:6208250347720",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-27T05:54:52.055Z",
+      "price": 11.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "37950538776776",
+          "label": "Small",
+          "price": 11.99,
+          "available": true
+        },
+        {
+          "id": "37950538809544",
+          "label": "Medium",
+          "price": 17.99,
+          "available": true
+        },
+        {
+          "id": "37950538842312",
+          "label": "Large",
+          "price": 30.99,
+          "available": true
+        },
+        {
+          "id": "45041759322312",
+          "label": "XL",
+          "price": 51.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
       "listingId": "buce-plant:6208250347720",
       "storeSlug": "buce-plant"
     }

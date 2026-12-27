@@ -8,21 +8,21 @@
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Tiger Lotus",
-      "lastCheckedAt": "2026-12-26T06:01:19.881Z"
+      "lastCheckedAt": "2026-12-27T05:55:19.979Z"
     },
     {
       "listingId": "shrimpy-business:6651842101333",
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Tiger Lotus (Plant with Bulb)",
-      "lastCheckedAt": "2026-12-26T06:00:15.710Z"
+      "lastCheckedAt": "2026-12-27T05:53:30.495Z"
     },
     {
       "listingId": "buce-plant:8011809063112+9540942541",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Nymphaea Tiger Lotus",
-      "lastCheckedAt": "2026-12-26T06:01:03.774Z"
+      "lastCheckedAt": "2026-12-27T05:54:52.055Z"
     }
   ],
   "events": [
@@ -550,6 +550,39 @@
         "variants"
       ],
       "confirmedSameUntil": "2026-12-25T06:09:32.185Z",
+      "listingId": "buce-plant:8011809063112+9540942541",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-27T05:54:52.055Z",
+      "price": 9.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "43952771367112",
+          "label": "Nymphaea Zenkeri Tiger Lotus",
+          "price": 12.99,
+          "available": false
+        },
+        {
+          "id": "35341426893",
+          "label": "Lead Bunch",
+          "price": 9.99,
+          "available": true
+        },
+        {
+          "id": "12396676055121",
+          "label": "3 Bunches + 1 Free",
+          "price": 29.97,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
       "listingId": "buce-plant:8011809063112+9540942541",
       "storeSlug": "buce-plant"
     }

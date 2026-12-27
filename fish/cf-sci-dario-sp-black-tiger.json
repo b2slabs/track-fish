@@ -8,42 +8,42 @@
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "Black Tiger Dario / Badis",
-      "lastCheckedAt": "2026-12-26T06:00:01.138Z"
+      "lastCheckedAt": "2026-12-27T05:53:06.420Z"
     },
     {
       "listingId": "aquarium-fish:4547809935441",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Black Tiger Dario",
-      "lastCheckedAt": "2026-12-26T06:00:30.577Z"
+      "lastCheckedAt": "2026-12-27T05:53:55.345Z"
     },
     {
       "listingId": "aquatic-arts:11738387084",
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Black Tiger Badis (Dario sp. 'Myanmar')",
-      "lastCheckedAt": "2026-12-26T05:59:32.761Z"
+      "lastCheckedAt": "2026-12-27T05:52:17.155Z"
     },
     {
       "listingId": "nu-aqua-shop:10006313894204",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Black Tiger Badis",
-      "lastCheckedAt": "2026-12-26T06:01:35.064Z"
+      "lastCheckedAt": "2026-12-27T05:55:45.288Z"
     },
     {
       "listingId": "dans-fish:10127108112682",
       "storeSlug": "dans-fish",
       "storeName": "Dan's Fish",
       "commonName": "Black Tiger Dario",
-      "lastCheckedAt": "2026-12-26T06:01:45.070Z"
+      "lastCheckedAt": "2026-12-27T05:56:02.513Z"
     },
     {
       "listingId": "aqua-imports:73419",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Black Tiger Badis (Dario sp. ‘Myanmar’)",
-      "lastCheckedAt": "2026-12-26T06:01:56.740Z"
+      "lastCheckedAt": "2026-12-27T05:56:22.335Z"
     }
   ],
   "events": [
@@ -794,6 +794,45 @@
       "confirmedSameUntil": "2026-12-24T06:16:02.955Z",
       "listingId": "nu-aqua-shop:10006313894204",
       "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-27T05:52:17.155Z",
+      "price": 29.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "47143768268",
+          "label": "Group of 3",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "id": "47143563276",
+          "label": "Group of 6",
+          "price": 49.99,
+          "available": true
+        },
+        {
+          "id": "47143781900",
+          "label": "Group of 9",
+          "price": 71.99,
+          "available": true
+        },
+        {
+          "id": "47143563340",
+          "label": "Group of 12",
+          "price": 92.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-26T05:59:32.761Z",
+      "listingId": "aquatic-arts:11738387084",
+      "storeSlug": "aquatic-arts"
     }
   ]
 }
