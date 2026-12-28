@@ -8,14 +8,14 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Green Bulb Anemone",
-      "lastCheckedAt": "2026-12-27T05:53:55.345Z"
+      "lastCheckedAt": "2026-12-28T06:45:01.313Z"
     },
     {
       "listingId": "aqua-imports:134626",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Green Bubble Tip Anemone (Entacmaea quadricolor)",
-      "lastCheckedAt": "2026-12-27T05:56:22.335Z"
+      "lastCheckedAt": "2026-12-28T06:47:01.899Z"
     }
   ],
   "events": [
@@ -271,6 +271,40 @@
         "price",
         "variants"
       ],
+      "listingId": "aquarium-fish:10102686384427",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-28T06:45:01.313Z",
+      "price": 42.85,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "51354233962795",
+          "label": "Small (2-3\")",
+          "price": 28.59,
+          "available": false
+        },
+        {
+          "id": "51354233995563",
+          "label": "Medium (3-4\")",
+          "price": 42.85,
+          "available": true
+        },
+        {
+          "id": "51354234028331",
+          "label": "Large (4-5\")",
+          "price": 66.7,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-27T05:53:55.345Z",
       "listingId": "aquarium-fish:10102686384427",
       "storeSlug": "aquarium-fish"
     }

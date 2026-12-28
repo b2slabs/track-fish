@@ -8,28 +8,28 @@
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Willow Moss",
-      "lastCheckedAt": "2026-12-27T05:55:19.979Z"
+      "lastCheckedAt": "2026-12-28T06:46:10.591Z"
     },
     {
       "listingId": "aquarium-fish:4668003614801",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Willow Moss",
-      "lastCheckedAt": "2026-12-27T05:53:55.345Z"
+      "lastCheckedAt": "2026-12-28T06:45:01.313Z"
     },
     {
       "listingId": "buce-plant:485991383080+9413505741",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Willow Moss",
-      "lastCheckedAt": "2026-12-27T05:54:52.055Z"
+      "lastCheckedAt": "2026-12-28T06:45:47.281Z"
     },
     {
       "listingId": "flip-aquatics:6692641833062",
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Willow Moss | Fontinalis antipyretica",
-      "lastCheckedAt": "2026-12-27T05:53:38.406Z"
+      "lastCheckedAt": "2026-12-28T06:44:47.439Z"
     },
     {
       "listingId": "buce-plant:485991383080",
@@ -917,6 +917,61 @@
       ],
       "listingId": "buce-plant:485991383080+9413505741",
       "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-28T06:45:47.281Z",
+      "price": 7.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "3911132545064",
+          "label": "Stainless Steel Mesh",
+          "price": 12.99,
+          "available": false
+        },
+        {
+          "id": "34569156749",
+          "label": "Golfball",
+          "price": 7.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "listingId": "buce-plant:485991383080+9413505741",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-28T06:46:10.591Z",
+      "price": 14.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "51156929380438",
+          "label": "Loose (Small)",
+          "price": 11.99,
+          "available": false
+        },
+        {
+          "id": "51156929413206",
+          "label": "Stainless Steel Mesh",
+          "price": 14.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-27T05:55:19.979Z",
+      "listingId": "glass-aqua:7681356005462",
+      "storeSlug": "glass-aqua"
     }
   ]
 }

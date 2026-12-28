@@ -8,21 +8,21 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Ammannia sp 'Bonsai' - Tissue Culture",
-      "lastCheckedAt": "2026-12-27T05:53:55.345Z"
+      "lastCheckedAt": "2026-12-28T06:45:01.313Z"
     },
     {
       "listingId": "buce-plant:9027034765+9404127245",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Rotala Bonsai",
-      "lastCheckedAt": "2026-12-27T05:54:52.055Z"
+      "lastCheckedAt": "2026-12-28T06:45:47.281Z"
     },
     {
       "listingId": "glass-aqua:1341601710166",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Rotala Bonsai",
-      "lastCheckedAt": "2026-12-27T05:55:19.979Z"
+      "lastCheckedAt": "2026-12-28T06:46:10.591Z"
     }
   ],
   "events": [
@@ -416,6 +416,67 @@
       ],
       "listingId": "buce-plant:9027034765+9404127245",
       "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-28T06:45:47.281Z",
+      "price": 6.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "31517455693",
+          "label": "Bunch",
+          "price": 6.99,
+          "available": true
+        },
+        {
+          "id": "31517277389",
+          "label": "5 Bunches",
+          "price": 25.99,
+          "available": false
+        },
+        {
+          "id": "34485273997",
+          "label": "Bunch",
+          "price": 9.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "listingId": "buce-plant:9027034765+9404127245",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-28T06:46:10.591Z",
+      "price": 9.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "12367868231766",
+          "label": "TISSUE CULTURE",
+          "price": 12.99,
+          "available": false
+        },
+        {
+          "id": "29419704418390",
+          "label": "BUNCH",
+          "price": 9.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-27T05:55:19.979Z",
+      "listingId": "glass-aqua:1341601710166",
+      "storeSlug": "glass-aqua"
     }
   ]
 }

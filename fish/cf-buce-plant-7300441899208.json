@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Grey River Slate",
-      "lastCheckedAt": "2026-12-27T05:54:52.055Z"
+      "lastCheckedAt": "2026-12-28T06:45:47.281Z"
     },
     {
       "listingId": "glass-aqua:6732672008278",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Grey River Slate",
-      "lastCheckedAt": "2026-12-27T05:55:19.979Z"
+      "lastCheckedAt": "2026-12-28T06:46:10.591Z"
     }
   ],
   "events": [
@@ -293,6 +293,85 @@
       ],
       "listingId": "buce-plant:7300441899208",
       "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-28T06:45:47.281Z",
+      "price": 44.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "41764831658184",
+          "label": "5LB",
+          "price": 24.99,
+          "available": false
+        },
+        {
+          "id": "41764831690952",
+          "label": "10LB",
+          "price": 44.99,
+          "available": true
+        },
+        {
+          "id": "41764831723720",
+          "label": "20LB",
+          "price": 89.99,
+          "available": true
+        },
+        {
+          "id": "43023888318664",
+          "label": "30LB",
+          "price": 134.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "listingId": "buce-plant:7300441899208",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-28T06:46:10.591Z",
+      "price": 44.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "39781013553238",
+          "label": "5LB",
+          "price": 24.99,
+          "available": false
+        },
+        {
+          "id": "39781013586006",
+          "label": "10LB",
+          "price": 44.99,
+          "available": true
+        },
+        {
+          "id": "39781013618774",
+          "label": "20LB",
+          "price": 79.99,
+          "available": true
+        },
+        {
+          "id": "40416847167574",
+          "label": "30LB",
+          "price": 104.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-27T05:55:19.979Z",
+      "listingId": "glass-aqua:6732672008278",
+      "storeSlug": "glass-aqua"
     }
   ]
 }

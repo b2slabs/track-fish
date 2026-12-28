@@ -15,63 +15,63 @@
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Java Moss",
-      "lastCheckedAt": "2026-12-27T05:55:45.288Z"
+      "lastCheckedAt": "2026-12-28T06:46:31.695Z"
     },
     {
       "listingId": "aqua-imports:60141",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Java Moss (Taxiphyllum barbieri)",
-      "lastCheckedAt": "2026-12-27T05:56:22.335Z"
+      "lastCheckedAt": "2026-12-28T06:47:01.899Z"
     },
     {
       "listingId": "ck-fish-world:8733720871127",
       "storeSlug": "ck-fish-world",
       "storeName": "CK Fish World",
       "commonName": "Java Moss (Golfball)",
-      "lastCheckedAt": "2026-12-27T05:53:20.278Z"
+      "lastCheckedAt": "2026-12-28T06:44:32.371Z"
     },
     {
       "listingId": "shrimpy-business:4793724469333",
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Java Moss",
-      "lastCheckedAt": "2026-12-27T05:53:30.495Z"
+      "lastCheckedAt": "2026-12-28T06:44:40.915Z"
     },
     {
       "listingId": "flip-aquatics:11309147268",
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Java Moss",
-      "lastCheckedAt": "2026-12-27T05:53:38.406Z"
+      "lastCheckedAt": "2026-12-28T06:44:47.439Z"
     },
     {
       "listingId": "aquarium-fish:6260768070",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Java Moss",
-      "lastCheckedAt": "2026-12-27T05:53:55.345Z"
+      "lastCheckedAt": "2026-12-28T06:45:01.313Z"
     },
     {
       "listingId": "imperial-tropicals:8398016938291",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Java Moss (Taxiphyllum barbieri)",
-      "lastCheckedAt": "2026-12-27T05:54:27.175Z"
+      "lastCheckedAt": "2026-12-28T06:45:27.074Z"
     },
     {
       "listingId": "buce-plant:8561682125",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Java Moss",
-      "lastCheckedAt": "2026-12-27T05:54:52.055Z"
+      "lastCheckedAt": "2026-12-28T06:45:47.281Z"
     },
     {
       "listingId": "glass-aqua:11277467015",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Java Moss",
-      "lastCheckedAt": "2026-12-27T05:55:19.979Z"
+      "lastCheckedAt": "2026-12-28T06:46:10.591Z"
     }
   ],
   "events": [
@@ -928,6 +928,89 @@
       "confirmedSameUntil": "2026-12-26T06:01:35.064Z",
       "listingId": "nu-aqua-shop:10006317728060",
       "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-28T06:45:01.313Z",
+      "price": 10.82,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "19810236422",
+          "label": "Title",
+          "price": 10.82,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-27T05:53:55.345Z",
+      "listingId": "aquarium-fish:6260768070",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-28T06:45:47.281Z",
+      "price": 7.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "29214685453",
+          "label": "Golfball",
+          "price": 7.99,
+          "available": false
+        },
+        {
+          "id": "29214797261",
+          "label": "Large Cup",
+          "price": 13.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "listingId": "buce-plant:8561682125",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-28T06:46:10.591Z",
+      "price": 6.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "52738848711",
+          "label": "Loose (Small)",
+          "price": 6.99,
+          "available": false
+        },
+        {
+          "id": "5260830965792",
+          "label": "Loose (Large)",
+          "price": 10.99,
+          "available": false
+        },
+        {
+          "id": "42570011836502",
+          "label": "Stainless Steel Mesh",
+          "price": 12.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-27T05:55:19.979Z",
+      "listingId": "glass-aqua:11277467015",
+      "storeSlug": "glass-aqua"
     }
   ]
 }

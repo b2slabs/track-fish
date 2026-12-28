@@ -8,14 +8,14 @@
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Blue Dolphin Cichlid (Cyrtocara Moorii)",
-      "lastCheckedAt": "2026-12-27T05:52:50.048Z"
+      "lastCheckedAt": "2026-12-28T06:44:08.028Z"
     },
     {
       "listingId": "imperial-tropicals:8397970309427",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Blue Dolphin (Cyrtocara moorii)",
-      "lastCheckedAt": "2026-12-27T05:54:27.175Z"
+      "lastCheckedAt": "2026-12-28T06:45:27.074Z"
     }
   ],
   "events": [
@@ -813,6 +813,64 @@
         "price",
         "variants"
       ],
+      "listingId": "imperial-tropicals:8397970309427",
+      "storeSlug": "imperial-tropicals"
+    },
+    {
+      "observedAt": "2026-12-28T06:45:27.074Z",
+      "price": 14.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "45611708023091",
+          "label": "1-2\" Unsexed",
+          "price": 9.99,
+          "available": false
+        },
+        {
+          "id": "45611708088627",
+          "label": "2-3” Unsexed",
+          "price": 14.99,
+          "available": true
+        },
+        {
+          "id": "45611708121395",
+          "label": "3-4\" Unsexed",
+          "price": 19.99,
+          "available": true
+        },
+        {
+          "id": "46470443893043",
+          "label": "3-4\" Male",
+          "price": 34.99,
+          "available": false
+        },
+        {
+          "id": "45611708154163",
+          "label": "4-5\" Male",
+          "price": 44.99,
+          "available": false
+        },
+        {
+          "id": "45611708186931",
+          "label": "4-5\" Breeder Pack (1 Male, 3 Female)",
+          "price": 79.99,
+          "available": false
+        },
+        {
+          "id": "45611708219699",
+          "label": "5-6” Male",
+          "price": 64.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-27T05:54:27.175Z",
       "listingId": "imperial-tropicals:8397970309427",
       "storeSlug": "imperial-tropicals"
     }

@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Ceratopteris Cornuta",
-      "lastCheckedAt": "2026-12-27T05:54:52.055Z"
+      "lastCheckedAt": "2026-12-28T06:45:47.281Z"
     },
     {
       "listingId": "glass-aqua:6711749214294",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Ceratopteris Cornuta",
-      "lastCheckedAt": "2026-12-27T05:55:19.979Z"
+      "lastCheckedAt": "2026-12-28T06:46:10.591Z"
     }
   ],
   "events": [
@@ -405,6 +405,49 @@
       ],
       "listingId": "buce-plant:7251941130440",
       "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-28T06:45:47.281Z",
+      "price": 8.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "41590383739080",
+          "label": "Title",
+          "price": 8.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "listingId": "buce-plant:7251941130440",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-28T06:46:10.591Z",
+      "price": 8.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "39729201807446",
+          "label": "Title",
+          "price": 8.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-27T05:55:19.979Z",
+      "listingId": "glass-aqua:6711749214294",
+      "storeSlug": "glass-aqua"
     }
   ]
 }
