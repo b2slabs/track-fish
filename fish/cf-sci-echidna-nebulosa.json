@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:sci:echidna-nebulosa",
-  "commonName": "Snowflake Moray Eel (Echidna nebulosa)",
+  "commonName": "Snowflake Moray Eel",
   "scientificName": "Echidna nebulosa",
   "listings": [
     {
@@ -8,7 +8,7 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Snowflake Moray Eel",
-      "lastCheckedAt": "2026-12-28T06:45:01.313Z"
+      "lastCheckedAt": "2026-12-29T07:16:27.797Z"
     },
     {
       "listingId": "aqua-imports:89354",
@@ -395,6 +395,39 @@
         "variants"
       ],
       "confirmedSameUntil": "2026-12-27T05:53:55.345Z",
+      "listingId": "aquarium-fish:9974120644907",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-29T07:16:27.797Z",
+      "price": 35.1,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "50528190136619",
+          "label": "Small (4-6\")",
+          "price": 35.1,
+          "available": true
+        },
+        {
+          "id": "51313611473195",
+          "label": "Medium (6-9\")",
+          "price": 56.93,
+          "available": true
+        },
+        {
+          "id": "50528190267691",
+          "label": "Large (9\"+)",
+          "price": 92.39,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
       "listingId": "aquarium-fish:9974120644907",
       "storeSlug": "aquarium-fish"
     }

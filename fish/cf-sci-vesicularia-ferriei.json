@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:sci:vesicularia-ferriei",
-  "commonName": "Weeping Moss (Vesicularia ferriei)",
+  "commonName": "Weeping Moss",
   "scientificName": "Vesicularia ferriei",
   "listings": [
     {
@@ -8,7 +8,7 @@
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Weeping Moss (Vesicularia ferriei 'Weeping Moss')",
-      "lastCheckedAt": "2026-12-28T06:45:27.074Z"
+      "lastCheckedAt": "2026-12-29T07:16:57.806Z"
     },
     {
       "listingId": "aqua-imports:85637",
@@ -22,35 +22,35 @@
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "Weeping Moss",
-      "lastCheckedAt": "2026-12-28T06:44:21.267Z"
+      "lastCheckedAt": "2026-12-29T07:15:41.144Z"
     },
     {
       "listingId": "flip-aquatics:6692633411686",
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Weeping Moss",
-      "lastCheckedAt": "2026-12-28T06:44:47.439Z"
+      "lastCheckedAt": "2026-12-29T07:16:11.734Z"
     },
     {
       "listingId": "glass-aqua:10412190040150+4829948215382",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Weeping Moss",
-      "lastCheckedAt": "2026-12-28T06:46:10.591Z"
+      "lastCheckedAt": "2026-12-29T07:17:48.447Z"
     },
     {
       "listingId": "aquatics-for-fun:8412178153664",
       "storeSlug": "aquatics-for-fun",
       "storeName": "AquaticsForFun",
       "commonName": "Weeping Moss",
-      "lastCheckedAt": "2026-12-28T06:46:30.107Z"
+      "lastCheckedAt": "2026-12-29T07:18:11.033Z"
     },
     {
       "listingId": "nu-aqua-shop:10299600372028",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Weeping Moss",
-      "lastCheckedAt": "2026-12-28T06:46:31.695Z"
+      "lastCheckedAt": "2026-12-29T07:18:12.905Z"
     },
     {
       "listingId": "daku-aquatics:9174246916314",
@@ -71,7 +71,7 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Weeping Moss",
-      "lastCheckedAt": "2026-12-28T06:45:47.281Z"
+      "lastCheckedAt": "2026-12-29T07:17:21.605Z"
     }
   ],
   "events": [
@@ -2279,6 +2279,80 @@
       ],
       "listingId": "buce-plant:4654037925969+8354318483656",
       "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-29T07:17:21.605Z",
+      "price": 7.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "45255178944712",
+          "label": "Weeping Moss Dome",
+          "price": 18.99,
+          "available": false
+        },
+        {
+          "id": "32465309499473",
+          "label": "Golfball",
+          "price": 7.99,
+          "available": false
+        },
+        {
+          "id": "32465309532241",
+          "label": "Large Cup",
+          "price": 28.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-28T06:45:47.281Z",
+      "listingId": "buce-plant:4654037925969+8354318483656",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-29T07:17:48.447Z",
+      "price": 14.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "51096945623126",
+          "label": "Weeping Moss Dome",
+          "price": 18.99,
+          "available": false
+        },
+        {
+          "id": "33091361800278",
+          "label": "Loose (Small)",
+          "price": 7.99,
+          "available": false
+        },
+        {
+          "id": "33091361833046",
+          "label": "Loose (Large)",
+          "price": 28.99,
+          "available": false
+        },
+        {
+          "id": "42396032925782",
+          "label": "Stainless Steel Mesh",
+          "price": 14.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-28T06:46:10.591Z",
+      "listingId": "glass-aqua:10412190040150+4829948215382",
+      "storeSlug": "glass-aqua"
     }
   ]
 }

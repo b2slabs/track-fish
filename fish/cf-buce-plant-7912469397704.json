@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Sicce Syncra SDC Return Pump",
-      "lastCheckedAt": "2026-12-28T06:45:47.281Z"
+      "lastCheckedAt": "2026-12-29T07:17:21.605Z"
     },
     {
       "listingId": "glass-aqua:7512873697366",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Sicce Syncra SDC Return Pump",
-      "lastCheckedAt": "2026-12-28T06:46:10.591Z"
+      "lastCheckedAt": "2026-12-29T07:17:48.447Z"
     }
   ],
   "events": [
@@ -215,6 +215,72 @@
       ],
       "listingId": "buce-plant:7912469397704",
       "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-29T07:17:21.605Z",
+      "price": 299.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "43705415663816",
+          "label": "SYNCRA 3.0",
+          "price": 299.99,
+          "available": true
+        },
+        {
+          "id": "43705415696584",
+          "label": "SYNCRA 6.0",
+          "price": 399.99,
+          "available": true
+        },
+        {
+          "id": "43705415729352",
+          "label": "SYNCRA 7.0",
+          "price": 479.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-28T06:45:47.281Z",
+      "listingId": "buce-plant:7912469397704",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-29T07:17:48.447Z",
+      "price": 299.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "42131633864790",
+          "label": "Syncra 3.0",
+          "price": 299.99,
+          "available": true
+        },
+        {
+          "id": "42131633897558",
+          "label": "Syncra 6.0",
+          "price": 399.99,
+          "available": true
+        },
+        {
+          "id": "42131633930326",
+          "label": "Syncra 7.0",
+          "price": 479.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-28T06:46:10.591Z",
+      "listingId": "glass-aqua:7512873697366",
+      "storeSlug": "glass-aqua"
     }
   ]
 }

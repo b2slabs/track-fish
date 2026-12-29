@@ -8,14 +8,14 @@
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Rotala Macrandra 'Green'",
-      "lastCheckedAt": "2026-12-28T06:46:10.591Z"
+      "lastCheckedAt": "2026-12-29T07:17:48.447Z"
     },
     {
       "listingId": "buce-plant:1317160157265+8346119897288",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Rotala Macrandra Green",
-      "lastCheckedAt": "2026-12-28T06:45:47.281Z"
+      "lastCheckedAt": "2026-12-29T07:17:21.605Z"
     }
   ],
   "events": [
@@ -328,6 +328,35 @@
       ],
       "listingId": "buce-plant:1317160157265+8346119897288",
       "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-29T07:17:48.447Z",
+      "price": 6.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "52051220529238",
+          "label": "Bunch",
+          "price": 6.99,
+          "available": true
+        },
+        {
+          "id": "52051220562006",
+          "label": "UNS Tissue Culture",
+          "price": 11.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-28T06:46:10.591Z",
+      "listingId": "glass-aqua:10333049520214",
+      "storeSlug": "glass-aqua"
     }
   ]
 }

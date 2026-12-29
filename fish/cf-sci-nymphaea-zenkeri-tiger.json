@@ -8,21 +8,21 @@
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Tiger Lotus",
-      "lastCheckedAt": "2026-12-28T06:46:10.591Z"
+      "lastCheckedAt": "2026-12-29T07:17:48.447Z"
     },
     {
       "listingId": "shrimpy-business:6651842101333",
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Tiger Lotus (Plant with Bulb)",
-      "lastCheckedAt": "2026-12-28T06:44:40.915Z"
+      "lastCheckedAt": "2026-12-29T07:16:04.072Z"
     },
     {
       "listingId": "buce-plant:8011809063112+9540942541",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Nymphaea Tiger Lotus",
-      "lastCheckedAt": "2026-12-28T06:45:47.281Z"
+      "lastCheckedAt": "2026-12-29T07:17:21.605Z"
     }
   ],
   "events": [
@@ -585,6 +585,62 @@
       ],
       "listingId": "buce-plant:8011809063112+9540942541",
       "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-29T07:17:21.605Z",
+      "price": 9.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "43952771367112",
+          "label": "Nymphaea Zenkeri Tiger Lotus",
+          "price": 12.99,
+          "available": false
+        },
+        {
+          "id": "35341426893",
+          "label": "Lead Bunch",
+          "price": 9.99,
+          "available": false
+        },
+        {
+          "id": "12396676055121",
+          "label": "3 Bunches + 1 Free",
+          "price": 29.97,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-28T06:45:47.281Z",
+      "listingId": "buce-plant:8011809063112+9540942541",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-29T07:17:48.447Z",
+      "price": 6.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "19473453154390",
+          "label": "Title",
+          "price": 6.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-28T06:46:10.591Z",
+      "listingId": "glass-aqua:1942756065366",
+      "storeSlug": "glass-aqua"
     }
   ]
 }

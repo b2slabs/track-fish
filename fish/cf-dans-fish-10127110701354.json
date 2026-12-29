@@ -8,7 +8,7 @@
       "storeSlug": "dans-fish",
       "storeName": "Dan's Fish",
       "commonName": "White Cheeked Goby",
-      "lastCheckedAt": "2026-12-28T06:46:45.507Z"
+      "lastCheckedAt": "2026-12-29T07:18:29.200Z"
     }
   ],
   "events": [
@@ -41,6 +41,41 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "dans-fish:10127110701354",
+      "storeSlug": "dans-fish"
+    },
+    {
+      "observedAt": "2026-12-29T07:18:29.200Z",
+      "price": 19.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "51533912015146",
+          "label": "Unsexed",
+          "price": 19.99,
+          "available": true
+        },
+        {
+          "id": "51533912047914",
+          "label": "Male",
+          "price": 29.99,
+          "available": false
+        },
+        {
+          "id": "51533912080682",
+          "label": "Female",
+          "price": 19.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-28T06:46:45.507Z",
       "listingId": "dans-fish:10127110701354",
       "storeSlug": "dans-fish"
     }

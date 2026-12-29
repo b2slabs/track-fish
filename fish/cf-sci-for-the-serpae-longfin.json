@@ -8,21 +8,21 @@
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "Longfin Serpae Tetra",
-      "lastCheckedAt": "2026-12-28T06:44:21.267Z"
+      "lastCheckedAt": "2026-12-29T07:15:41.144Z"
     },
     {
       "listingId": "imperial-tropicals:8397986922803",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Longfin Serpae Tetra (Megalamphodus eques)",
-      "lastCheckedAt": "2026-12-28T06:45:27.074Z"
+      "lastCheckedAt": "2026-12-29T07:16:57.806Z"
     },
     {
       "listingId": "aquatic-arts:15676836741487",
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Longfin Serpae Tetra (Megalamphodus eques)",
-      "lastCheckedAt": "2026-12-28T06:43:41.190Z"
+      "lastCheckedAt": "2026-12-29T07:14:54.545Z"
     }
   ],
   "events": [
@@ -301,6 +301,61 @@
       ],
       "listingId": "aquatic-arts:15676836741487",
       "storeSlug": "aquatic-arts"
+    },
+    {
+      "observedAt": "2026-12-29T07:14:54.545Z",
+      "price": 23.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "68953398018415",
+          "label": "School of 3 (Tank-Bred)",
+          "price": 23.99,
+          "available": false
+        },
+        {
+          "id": "68953398051183",
+          "label": "School of 6 (Tank-Bred)",
+          "price": 38.99,
+          "available": false
+        },
+        {
+          "id": "68968782987631",
+          "label": "School of 9 (Tank-Bred)",
+          "price": 52.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "listingId": "aquatic-arts:15676836741487",
+      "storeSlug": "aquatic-arts"
+    },
+    {
+      "observedAt": "2026-12-29T07:15:41.144Z",
+      "price": 3.75,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "31447030792267",
+          "label": "Title",
+          "price": 3.75,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-28T06:44:21.267Z",
+      "listingId": "aquahuna:4389484068939",
+      "storeSlug": "aquahuna"
     }
   ]
 }

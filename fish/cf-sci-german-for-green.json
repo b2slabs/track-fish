@@ -8,14 +8,14 @@
       "storeSlug": "aquatic-arts",
       "storeName": "Aquatic Arts",
       "commonName": "Repashy Soilent Green",
-      "lastCheckedAt": "2026-12-28T06:43:41.190Z"
+      "lastCheckedAt": "2026-12-29T07:14:54.545Z"
     },
     {
       "listingId": "wet-spot-tropical-fish:688202",
       "storeSlug": "wet-spot-tropical-fish",
       "storeName": "The Wet Spot Tropical Fish",
       "commonName": "Repashy Soilent Green",
-      "lastCheckedAt": "2026-12-28T06:46:54.709Z"
+      "lastCheckedAt": "2026-12-29T07:18:39.889Z"
     }
   ],
   "events": [
@@ -86,6 +86,34 @@
       "confirmedSameUntil": "2026-12-08T11:02:49.985Z",
       "listingId": "wet-spot-tropical-fish:688202",
       "storeSlug": "wet-spot-tropical-fish"
+    },
+    {
+      "observedAt": "2026-12-29T07:14:54.545Z",
+      "price": 18.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "39690383491158",
+          "label": "3oz",
+          "price": 18.99,
+          "available": true
+        },
+        {
+          "id": "39690383523926",
+          "label": "6oz",
+          "price": 16.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-28T06:43:41.190Z",
+      "listingId": "aquatic-arts:6698680025174",
+      "storeSlug": "aquatic-arts"
     }
   ]
 }

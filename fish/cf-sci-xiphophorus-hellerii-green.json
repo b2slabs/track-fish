@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:sci:xiphophorus-hellerii:green",
-  "commonName": "Wild Type Green Swordtail (Xiphophorus hellerii)",
+  "commonName": "Wild Type Green Swordtail",
   "scientificName": "Xiphophorus hellerii",
   "listings": [
     {
@@ -8,14 +8,14 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Green Swordtail",
-      "lastCheckedAt": "2026-12-28T06:45:01.313Z"
+      "lastCheckedAt": "2026-12-29T07:16:27.797Z"
     },
     {
       "listingId": "imperial-tropicals:8397993935155",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Green Swordtail (Xiphophorus hellerii)",
-      "lastCheckedAt": "2026-12-28T06:45:27.074Z"
+      "lastCheckedAt": "2026-12-29T07:16:57.806Z"
     },
     {
       "listingId": "aqua-imports:119081+154425+68423",
@@ -36,7 +36,7 @@
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Wild Type Green Swordtail",
-      "lastCheckedAt": "2026-12-28T06:46:31.695Z"
+      "lastCheckedAt": "2026-12-29T07:18:12.905Z"
     }
   ],
   "events": [
@@ -980,6 +980,45 @@
       "confirmedSameUntil": "2026-12-24T06:16:02.955Z",
       "listingId": "nu-aqua-shop:10284271010108",
       "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-29T07:16:57.806Z",
+      "price": 3.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "45611770118451",
+          "label": "1-2\" Female",
+          "price": 3.99,
+          "available": true
+        },
+        {
+          "id": "45611770085683",
+          "label": "1-2\" Male",
+          "price": 3.99,
+          "available": false
+        },
+        {
+          "id": "45611770151219",
+          "label": "1-2” Trio (1 Male, 2 Female)",
+          "price": 9.99,
+          "available": false
+        },
+        {
+          "id": "45611770183987",
+          "label": "(10 Pack) 1-2\" Mixed Sex",
+          "price": 29.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-28T06:45:27.074Z",
+      "listingId": "imperial-tropicals:8397993935155",
+      "storeSlug": "imperial-tropicals"
     }
   ]
 }

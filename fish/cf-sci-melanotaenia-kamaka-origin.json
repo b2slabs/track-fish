@@ -8,28 +8,28 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Kamaka Rainbowfish",
-      "lastCheckedAt": "2026-12-28T06:45:01.313Z"
+      "lastCheckedAt": "2026-12-29T07:16:27.797Z"
     },
     {
       "listingId": "global-exoticquatics:8514127331520",
       "storeSlug": "global-exoticquatics",
       "storeName": "Global Exoticquatics",
       "commonName": "Kamaka Rainbow Fish",
-      "lastCheckedAt": "2026-12-28T06:46:25.048Z"
+      "lastCheckedAt": "2026-12-29T07:18:05.212Z"
     },
     {
       "listingId": "imperial-tropicals:8398048919859",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Kamaka Rainbowfish (Melanotaenia kamaka)",
-      "lastCheckedAt": "2026-12-28T06:45:27.074Z"
+      "lastCheckedAt": "2026-12-29T07:16:57.806Z"
     },
     {
       "listingId": "dans-fish:10127178137898",
       "storeSlug": "dans-fish",
       "storeName": "Dan's Fish",
       "commonName": "Kamaka Rainbowfish",
-      "lastCheckedAt": "2026-12-28T06:46:45.507Z"
+      "lastCheckedAt": "2026-12-29T07:18:29.200Z"
     }
   ],
   "events": [
@@ -749,6 +749,70 @@
         "variants"
       ],
       "confirmedSameUntil": "2026-12-27T05:54:27.175Z",
+      "listingId": "imperial-tropicals:8398048919859",
+      "storeSlug": "imperial-tropicals"
+    },
+    {
+      "observedAt": "2026-12-29T07:16:57.806Z",
+      "price": 24.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "49580637356339",
+          "label": "1-2” Unsexed",
+          "price": 14.99,
+          "available": false
+        },
+        {
+          "id": "53793412317491",
+          "label": "1-2” Female",
+          "price": 17.99,
+          "available": false
+        },
+        {
+          "id": "53793412579635",
+          "label": "1-2” Male",
+          "price": 19.99,
+          "available": false
+        },
+        {
+          "id": "53793413169459",
+          "label": "1-2” Pair (1 Male, 1 Female)",
+          "price": 34.99,
+          "available": false
+        },
+        {
+          "id": "48395130110259",
+          "label": "2-3” Female",
+          "price": 24.99,
+          "available": true
+        },
+        {
+          "id": "48395128766771",
+          "label": "2-3” Male",
+          "price": 29.99,
+          "available": false
+        },
+        {
+          "id": "48395133092147",
+          "label": "2-3” Pair (1 Male, 1 Female)",
+          "price": 49.99,
+          "available": false
+        },
+        {
+          "id": "48395134828851",
+          "label": "2-3” Trio (1 Male, 2 Female)",
+          "price": 69.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
       "listingId": "imperial-tropicals:8398048919859",
       "storeSlug": "imperial-tropicals"
     }
