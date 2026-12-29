@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:sci:aponogeton-longiplumulosus-common",
-  "commonName": "Aponogeton Longiplumulosus",
+  "commonName": "Aponogeton longiplumolosus",
   "scientificName": "Aponogeton longiplumulosus common",
   "listings": [
     {
@@ -8,28 +8,28 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Aponogeton Longiplumulosus",
-      "lastCheckedAt": "2026-12-29T07:17:21.605Z"
+      "lastCheckedAt": "2026-12-29T09:55:29.102Z"
     },
     {
       "listingId": "glass-aqua:7611713781846",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Aponogeton Longiplumulosus",
-      "lastCheckedAt": "2026-12-29T07:17:48.447Z"
+      "lastCheckedAt": "2026-12-29T09:55:58.185Z"
     },
     {
       "listingId": "flip-aquatics:6692633378918",
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Aponogeton Longiplumulosus",
-      "lastCheckedAt": "2026-12-29T07:16:11.734Z"
+      "lastCheckedAt": "2026-12-29T09:54:12.111Z"
     },
     {
       "listingId": "aqua-imports:59929",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Aponogeton longiplumolosus",
-      "lastCheckedAt": "2026-12-28T06:47:01.899Z"
+      "lastCheckedAt": "2026-12-29T09:57:03.247Z"
     }
   ],
   "events": [
@@ -560,6 +560,64 @@
       ],
       "listingId": "buce-plant:407577722920",
       "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-29T09:55:29.102Z",
+      "price": 9.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "3590479675432",
+          "label": "Bulb",
+          "price": 9.99,
+          "available": false
+        },
+        {
+          "id": "3725315997736",
+          "label": "Plant",
+          "price": 14.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-29T07:17:21.605Z",
+      "listingId": "buce-plant:407577722920",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-29T09:55:58.185Z",
+      "price": 8.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "42556994388054",
+          "label": "Sprouted Bulb",
+          "price": 14.99,
+          "available": false
+        },
+        {
+          "id": "42556994420822",
+          "label": "Bulb",
+          "price": 8.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-29T07:17:48.447Z",
+      "listingId": "glass-aqua:7611713781846",
+      "storeSlug": "glass-aqua"
     }
   ]
 }
