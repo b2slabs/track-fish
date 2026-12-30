@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:sci:scatophagus-tetracanthus:tiger",
-  "commonName": "African Tiger Scat",
+  "commonName": "African Tiger Scat (Scatophagus tetracanthus)",
   "scientificName": "Scatophagus tetracanthus",
   "listings": [
     {
@@ -8,21 +8,21 @@
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Tiger Scats (Scatophagus tetracanthus)",
-      "lastCheckedAt": "2026-12-30T06:36:53.023Z"
+      "lastCheckedAt": "2026-12-30T09:44:00.572Z"
     },
     {
       "listingId": "aquarium-fish:9844868809003",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "African Tiger Scat",
-      "lastCheckedAt": "2026-12-30T06:37:58.916Z"
+      "lastCheckedAt": "2026-12-30T09:44:51.740Z"
     },
     {
       "listingId": "aqua-imports:39528",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "African Tiger Scat (Scatophagus tetracanthus)",
-      "lastCheckedAt": "2026-12-29T09:57:03.247Z"
+      "lastCheckedAt": "2026-12-30T09:46:47.282Z"
     }
   ],
   "events": [
@@ -200,6 +200,28 @@
       ],
       "listingId": "aquarium-fish:9844868809003",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-30T09:46:47.282Z",
+      "price": 69.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "39528",
+          "label": "Default",
+          "price": 69.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-29T09:57:03.247Z",
+      "listingId": "aqua-imports:39528",
+      "storeSlug": "aqua-imports"
     }
   ]
 }

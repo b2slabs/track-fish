@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:flip-aquatics:11309420676",
-  "commonName": "Trident Java Fern",
+  "commonName": "Java Fern ‘Trident’ (Microsorum pteropus var. ‘Trident’)",
   "scientificName": null,
   "listings": [
     {
@@ -8,14 +8,14 @@
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Trident Java Fern",
-      "lastCheckedAt": "2026-12-30T06:37:41.773Z"
+      "lastCheckedAt": "2026-12-30T09:44:38.507Z"
     },
     {
       "listingId": "aqua-imports:60017",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Java Fern ‘Trident’ (Microsorum pteropus var. ‘Trident’)",
-      "lastCheckedAt": "2026-12-29T09:57:03.247Z"
+      "lastCheckedAt": "2026-12-30T09:46:47.282Z"
     }
   ],
   "events": [
@@ -168,6 +168,28 @@
       "confirmedSameUntil": "2026-12-11T15:14:18.290Z",
       "listingId": "flip-aquatics:11309420676",
       "storeSlug": "flip-aquatics"
+    },
+    {
+      "observedAt": "2026-12-30T09:46:47.282Z",
+      "price": 8.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "60017",
+          "label": "Default",
+          "price": 8.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-29T09:57:03.247Z",
+      "listingId": "aqua-imports:60017",
+      "storeSlug": "aqua-imports"
     }
   ]
 }

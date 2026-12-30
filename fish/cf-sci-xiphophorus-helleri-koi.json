@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:sci:xiphophorus-helleri:koi",
-  "commonName": "Koi Swordtails",
+  "commonName": "Sanke Koi Swordtail (Xiphophorus helleri)",
   "scientificName": "Xiphophorus helleri",
   "listings": [
     {
@@ -15,35 +15,35 @@
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "Koi Swordtail",
-      "lastCheckedAt": "2026-12-30T06:37:09.563Z"
+      "lastCheckedAt": "2026-12-30T09:44:13.187Z"
     },
     {
       "listingId": "nu-aqua-shop:10006357934396",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Koi Swordtails",
-      "lastCheckedAt": "2026-12-30T06:39:51.164Z"
+      "lastCheckedAt": "2026-12-30T09:46:17.892Z"
     },
     {
       "listingId": "shrimpy-business:9751495901474+9797207982370",
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Sanke Koi Swordtail",
-      "lastCheckedAt": "2026-12-30T06:37:33.740Z"
+      "lastCheckedAt": "2026-12-30T09:44:32.279Z"
     },
     {
       "listingId": "flip-aquatics:7741803724902",
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Sanke Koi Swordtail | Xiphophorus Helleri",
-      "lastCheckedAt": "2026-12-30T06:37:41.773Z"
+      "lastCheckedAt": "2026-12-30T09:44:38.507Z"
     },
     {
       "listingId": "aqua-imports:118437+57425",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Sanke Koi Swordtail (Xiphophorus helleri)",
-      "lastCheckedAt": "2026-12-29T09:57:03.247Z"
+      "lastCheckedAt": "2026-12-30T09:46:47.282Z"
     }
   ],
   "events": [
@@ -1356,6 +1356,34 @@
         "variants"
       ],
       "confirmedSameUntil": "2026-12-26T06:01:56.740Z",
+      "listingId": "aqua-imports:118437+57425",
+      "storeSlug": "aqua-imports"
+    },
+    {
+      "observedAt": "2026-12-30T09:46:47.282Z",
+      "price": 5.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "118437",
+          "label": "Default",
+          "price": 5.99,
+          "available": true
+        },
+        {
+          "id": "57425",
+          "label": "Default",
+          "price": 6.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-29T09:57:03.247Z",
       "listingId": "aqua-imports:118437+57425",
       "storeSlug": "aqua-imports"
     }
