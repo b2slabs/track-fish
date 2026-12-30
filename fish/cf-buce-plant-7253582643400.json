@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Echinodorus Red Phoenix",
-      "lastCheckedAt": "2026-12-29T09:55:29.102Z"
+      "lastCheckedAt": "2026-12-30T06:38:56.823Z"
     },
     {
       "listingId": "glass-aqua:7737439387734",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Echinodorus Red Phoenix",
-      "lastCheckedAt": "2026-12-29T09:55:58.185Z"
+      "lastCheckedAt": "2026-12-30T06:39:25.682Z"
     }
   ],
   "events": [
@@ -483,6 +483,50 @@
       ],
       "listingId": "buce-plant:7253582643400",
       "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-30T06:38:56.823Z",
+      "price": 7.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "41595398389960",
+          "label": "Title",
+          "price": 7.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-29T09:55:29.102Z",
+      "listingId": "buce-plant:7253582643400",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-30T06:39:25.682Z",
+      "price": 7.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "43751419347030",
+          "label": "Title",
+          "price": 7.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-29T09:55:58.185Z",
+      "listingId": "glass-aqua:7737439387734",
+      "storeSlug": "glass-aqua"
     }
   ]
 }

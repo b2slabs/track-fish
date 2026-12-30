@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:sci:amphilophus-citrinellus",
-  "commonName": "Midas Cichlid (Amphilophus citrinellus)",
+  "commonName": "Paratheraps sp. catemaco",
   "scientificName": "Amphilophus citrinellus",
   "listings": [
     {
@@ -8,14 +8,14 @@
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "Persimmon Parrot (Grade A)",
-      "lastCheckedAt": "2026-12-29T09:53:39.185Z"
+      "lastCheckedAt": "2026-12-30T06:37:09.563Z"
     },
     {
-      "listingId": "imperial-tropicals:8397982433587",
+      "listingId": "imperial-tropicals:8397982433587+8398182252851",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
-      "commonName": "Midas Cichlid (Amphilophus citrinellus)",
-      "lastCheckedAt": "2026-12-29T09:55:02.867Z"
+      "commonName": "Paratheraps sp. catemaco",
+      "lastCheckedAt": "2026-12-30T06:38:31.289Z"
     }
   ],
   "events": [
@@ -38,6 +38,38 @@
       ],
       "listingId": "aquahuna:1845832220715",
       "storeSlug": "aquahuna"
+    },
+    {
+      "observedAt": "2026-11-20T06:27:43.785Z",
+      "price": 24.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "45612298535219",
+          "label": "2-3\" Unsexed",
+          "price": 24.99,
+          "available": false
+        },
+        {
+          "id": "45612298567987",
+          "label": "3-4\" Unsexed",
+          "price": 34.99,
+          "available": false
+        },
+        {
+          "id": "45612298600755",
+          "label": "5-6\" Unsexed",
+          "price": 54.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "first-observed"
+      ],
+      "listingId": "imperial-tropicals:8397982433587+8398182252851",
+      "storeSlug": "imperial-tropicals"
     },
     {
       "observedAt": "2026-11-20T06:27:43.785Z",
@@ -68,7 +100,59 @@
       "changedFields": [
         "first-observed"
       ],
-      "listingId": "imperial-tropicals:8397982433587",
+      "listingId": "imperial-tropicals:8397982433587+8398182252851",
+      "storeSlug": "imperial-tropicals"
+    },
+    {
+      "observedAt": "2026-12-30T06:38:31.289Z",
+      "price": 8.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "45612298535219",
+          "label": "2-3\" Unsexed",
+          "price": 24.99,
+          "available": false
+        },
+        {
+          "id": "45612298567987",
+          "label": "3-4\" Unsexed",
+          "price": 34.99,
+          "available": false
+        },
+        {
+          "id": "45612298600755",
+          "label": "5-6\" Unsexed",
+          "price": 54.99,
+          "available": false
+        },
+        {
+          "id": "45611741643059",
+          "label": "1-2\" Unsexed",
+          "price": 8.99,
+          "available": true
+        },
+        {
+          "id": "45611741675827",
+          "label": "2-3” Unsexed",
+          "price": 14.99,
+          "available": true
+        },
+        {
+          "id": "45611741708595",
+          "label": "3-4” Unsexed",
+          "price": 16.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "listingId": "imperial-tropicals:8397982433587+8398182252851",
       "storeSlug": "imperial-tropicals"
     }
   ]

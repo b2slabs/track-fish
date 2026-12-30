@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:sci:distichodus-sexfasciatus",
-  "commonName": "Six Banded Distichodus (Distichodus sexfasciatus)",
+  "commonName": "Six Banded Distichidus (Distichidus Sexfasciatus)",
   "scientificName": "Distichodus sexfasciatus",
   "listings": [
     {
@@ -15,7 +15,7 @@
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Six Banded Distichidus (Distichidus Sexfasciatus)",
-      "lastCheckedAt": "2026-12-29T09:53:22.326Z"
+      "lastCheckedAt": "2026-12-30T06:36:53.023Z"
     },
     {
       "listingId": "aqua-imports:71967",
@@ -224,6 +224,52 @@
         "variants"
       ],
       "confirmedSameUntil": "2026-11-27T18:43:36.325Z",
+      "listingId": "monster-aquarium:7070349197521",
+      "storeSlug": "monster-aquarium"
+    },
+    {
+      "observedAt": "2026-12-30T06:36:53.023Z",
+      "price": 95.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "41127947501777",
+          "label": "1.5-2.5”",
+          "price": 19.99,
+          "available": false
+        },
+        {
+          "id": "43559758364881",
+          "label": "3-3.5”",
+          "price": 53.99,
+          "available": false
+        },
+        {
+          "id": "43604494745809",
+          "label": "4-5”",
+          "price": 95.99,
+          "available": true
+        },
+        {
+          "id": "41363341115601",
+          "label": "6-7”",
+          "price": 149.99,
+          "available": false
+        },
+        {
+          "id": "43604491141329",
+          "label": "5-6”",
+          "price": 19.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-29T09:53:22.326Z",
       "listingId": "monster-aquarium:7070349197521",
       "storeSlug": "monster-aquarium"
     }

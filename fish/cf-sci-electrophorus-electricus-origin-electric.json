@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:sci:electrophorus-electricus-origin:electric",
-  "commonName": "Electric Eel (Electrophorus varii)",
+  "commonName": "Electric Eel",
   "scientificName": "Electrophorus electricus",
   "listings": [
     {
@@ -8,14 +8,14 @@
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Electric Eel (Electrophorus electricus)",
-      "lastCheckedAt": "2026-12-29T09:53:22.326Z"
+      "lastCheckedAt": "2026-12-30T06:36:53.023Z"
     },
     {
       "listingId": "aquarium-fish:6658924806",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Electric Eel",
-      "lastCheckedAt": "2026-12-29T09:54:29.693Z"
+      "lastCheckedAt": "2026-12-30T06:37:58.916Z"
     },
     {
       "listingId": "aqua-imports:40110",
@@ -255,6 +255,45 @@
       ],
       "listingId": "aquarium-fish:6658924806",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-30T06:36:53.023Z",
+      "price": 35,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "41302706553041",
+          "label": "3-4”",
+          "price": 35,
+          "available": false
+        },
+        {
+          "id": "41303034069201",
+          "label": "6-7”",
+          "price": 75,
+          "available": false
+        },
+        {
+          "id": "41172622409937",
+          "label": "7-8”",
+          "price": 95,
+          "available": false
+        },
+        {
+          "id": "41172601864401",
+          "label": "11-12”",
+          "price": 200,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-29T09:53:22.326Z",
+      "listingId": "monster-aquarium:7086027931857",
+      "storeSlug": "monster-aquarium"
     }
   ]
 }

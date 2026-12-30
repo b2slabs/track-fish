@@ -15,21 +15,21 @@
       "storeSlug": "ck-fish-world",
       "storeName": "CK Fish World",
       "commonName": "Seachem Prime",
-      "lastCheckedAt": "2026-12-29T09:53:53.363Z"
+      "lastCheckedAt": "2026-12-30T06:37:23.314Z"
     },
     {
       "listingId": "glass-aqua:11346852999",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Seachem Prime",
-      "lastCheckedAt": "2026-12-29T09:55:58.185Z"
+      "lastCheckedAt": "2026-12-30T06:39:25.682Z"
     },
     {
       "listingId": "nu-aqua-shop:10452930232636",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Seachem Prime",
-      "lastCheckedAt": "2026-12-29T09:56:24.664Z"
+      "lastCheckedAt": "2026-12-30T06:39:51.164Z"
     }
   ],
   "events": [
@@ -146,6 +146,34 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "nu-aqua-shop:10452930232636",
+      "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-30T06:39:51.164Z",
+      "price": 10.66,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "53986055356732",
+          "label": "50ml",
+          "price": 4.26,
+          "available": false
+        },
+        {
+          "id": "53986055389500",
+          "label": "250ml",
+          "price": 10.66,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-29T09:56:24.664Z",
       "listingId": "nu-aqua-shop:10452930232636",
       "storeSlug": "nu-aqua-shop"
     }

@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:sci:trichopsis-vittata",
-  "commonName": "Croaking Gourami (Trichopsis vittata)",
+  "commonName": "Croaking Gourami",
   "scientificName": "Trichopsis vittata",
   "listings": [
     {
@@ -15,14 +15,14 @@
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Croaking Gourami-L",
-      "lastCheckedAt": "2026-12-29T09:56:24.664Z"
+      "lastCheckedAt": "2026-12-30T06:39:51.164Z"
     },
     {
       "listingId": "dans-fish:10127125872938",
       "storeSlug": "dans-fish",
       "storeName": "Dan's Fish",
       "commonName": "Croaking Gourami",
-      "lastCheckedAt": "2026-12-29T09:56:42.566Z"
+      "lastCheckedAt": "2026-12-30T06:40:08.726Z"
     },
     {
       "listingId": "aqua-imports:95594",
@@ -36,7 +36,7 @@
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Croaking Gourami | Trichopsis Vittata",
-      "lastCheckedAt": "2026-12-29T09:54:12.111Z"
+      "lastCheckedAt": "2026-12-30T06:37:41.773Z"
     }
   ],
   "events": [
@@ -316,6 +316,28 @@
       "confirmedSameUntil": "2026-12-24T06:16:02.955Z",
       "listingId": "nu-aqua-shop:10006356492604",
       "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-30T06:37:41.773Z",
+      "price": 8.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "68167990509670",
+          "label": "Imported / 1 Fish",
+          "price": 8.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-29T09:54:12.111Z",
+      "listingId": "flip-aquatics:15538325651558",
+      "storeSlug": "flip-aquatics"
     }
   ]
 }

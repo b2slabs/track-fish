@@ -1,6 +1,6 @@
 {
   "canonicalFishId": "cf:sci:taxiphyllum-barbieri",
-  "commonName": "Java Moss (Taxiphyllum barbieri)",
+  "commonName": "Java Moss",
   "scientificName": "Taxiphyllum barbieri",
   "listings": [
     {
@@ -15,7 +15,7 @@
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Java Moss",
-      "lastCheckedAt": "2026-12-29T09:56:24.664Z"
+      "lastCheckedAt": "2026-12-30T06:39:51.164Z"
     },
     {
       "listingId": "aqua-imports:60141",
@@ -29,49 +29,49 @@
       "storeSlug": "ck-fish-world",
       "storeName": "CK Fish World",
       "commonName": "Java Moss (Golfball)",
-      "lastCheckedAt": "2026-12-29T09:53:53.363Z"
+      "lastCheckedAt": "2026-12-30T06:37:23.314Z"
     },
     {
       "listingId": "shrimpy-business:4793724469333",
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Java Moss",
-      "lastCheckedAt": "2026-12-29T09:54:03.971Z"
+      "lastCheckedAt": "2026-12-30T06:37:33.740Z"
     },
     {
       "listingId": "flip-aquatics:11309147268",
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Java Moss",
-      "lastCheckedAt": "2026-12-29T09:54:12.111Z"
+      "lastCheckedAt": "2026-12-30T06:37:41.773Z"
     },
     {
       "listingId": "aquarium-fish:6260768070",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Java Moss",
-      "lastCheckedAt": "2026-12-29T09:54:29.693Z"
+      "lastCheckedAt": "2026-12-30T06:37:58.916Z"
     },
     {
       "listingId": "imperial-tropicals:8398016938291",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Java Moss (Taxiphyllum barbieri)",
-      "lastCheckedAt": "2026-12-29T09:55:02.867Z"
+      "lastCheckedAt": "2026-12-30T06:38:31.289Z"
     },
     {
       "listingId": "buce-plant:8561682125",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Java Moss",
-      "lastCheckedAt": "2026-12-29T09:55:29.102Z"
+      "lastCheckedAt": "2026-12-30T06:38:56.823Z"
     },
     {
       "listingId": "glass-aqua:11277467015",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Java Moss",
-      "lastCheckedAt": "2026-12-29T09:55:58.185Z"
+      "lastCheckedAt": "2026-12-30T06:39:25.682Z"
     }
   ],
   "events": [
@@ -1009,6 +1009,68 @@
         "variants"
       ],
       "confirmedSameUntil": "2026-12-27T05:55:19.979Z",
+      "listingId": "glass-aqua:11277467015",
+      "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-30T06:38:56.823Z",
+      "price": 7.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "29214685453",
+          "label": "Golfball",
+          "price": 7.99,
+          "available": true
+        },
+        {
+          "id": "29214797261",
+          "label": "Large Cup",
+          "price": 13.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-29T09:55:29.102Z",
+      "listingId": "buce-plant:8561682125",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-30T06:39:25.682Z",
+      "price": 6.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "52738848711",
+          "label": "Loose (Small)",
+          "price": 6.99,
+          "available": true
+        },
+        {
+          "id": "5260830965792",
+          "label": "Loose (Large)",
+          "price": 10.99,
+          "available": true
+        },
+        {
+          "id": "42570011836502",
+          "label": "Stainless Steel Mesh",
+          "price": 12.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-29T09:55:58.185Z",
       "listingId": "glass-aqua:11277467015",
       "storeSlug": "glass-aqua"
     }

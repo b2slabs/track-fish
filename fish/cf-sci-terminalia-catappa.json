@@ -8,7 +8,7 @@
       "storeSlug": "daku-aquatics",
       "storeName": "Daku Aquatics",
       "commonName": "Catappa Bark",
-      "lastCheckedAt": "2026-12-29T09:55:26.273Z"
+      "lastCheckedAt": "2026-12-30T06:38:54.101Z"
     },
     {
       "listingId": "aquatic-arts:14814013063535+6584989712470+6584989843542",
@@ -43,14 +43,14 @@
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Indian Almond Leaves (Terminalia catappa)",
-      "lastCheckedAt": "2026-12-29T09:55:02.867Z"
+      "lastCheckedAt": "2026-12-30T06:38:31.289Z"
     },
     {
       "listingId": "shrimpy-business:4704249217109",
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "10 Indian Almond Leaves",
-      "lastCheckedAt": "2026-12-29T09:54:03.971Z"
+      "lastCheckedAt": "2026-12-30T06:37:33.740Z"
     }
   ],
   "events": [
@@ -591,6 +591,39 @@
       "confirmedSameUntil": "2026-12-09T15:16:25.676Z",
       "listingId": "daku-aquatics:8835052994778",
       "storeSlug": "daku-aquatics"
+    },
+    {
+      "observedAt": "2026-12-30T06:38:31.289Z",
+      "price": 5.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "45611751735603",
+          "label": "10 Leaves",
+          "price": 5.99,
+          "available": true
+        },
+        {
+          "id": "45611751768371",
+          "label": "25 Leaves",
+          "price": 12.99,
+          "available": false
+        },
+        {
+          "id": "45611751801139",
+          "label": "50 Leaves",
+          "price": 21.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-29T09:55:02.867Z",
+      "listingId": "imperial-tropicals:8397987381555",
+      "storeSlug": "imperial-tropicals"
     }
   ]
 }
