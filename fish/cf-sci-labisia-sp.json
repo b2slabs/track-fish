@@ -8,14 +8,14 @@
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Labisia Musim",
-      "lastCheckedAt": "2026-12-30T09:45:57.787Z"
+      "lastCheckedAt": "2026-12-31T06:31:33.633Z"
     },
     {
       "listingId": "buce-plant:4711751581777+6132009566408+8156773712072",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Labisia Musim",
-      "lastCheckedAt": "2026-12-30T09:45:35.881Z"
+      "lastCheckedAt": "2026-12-31T06:31:05.277Z"
     }
   ],
   "events": [
@@ -196,6 +196,40 @@
         "price",
         "variants"
       ],
+      "listingId": "buce-plant:4711751581777+6132009566408+8156773712072",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-31T06:31:05.277Z",
+      "price": 47.69,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "44429303611592",
+          "label": "Labisia Jangkang",
+          "price": 52.99,
+          "available": false
+        },
+        {
+          "id": "37722248741064",
+          "label": "Labisia Musim",
+          "price": 52.99,
+          "available": false
+        },
+        {
+          "id": "32698743488593",
+          "label": "Labisia Sp Turtle Back",
+          "price": 47.69,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-30T09:45:35.881Z",
       "listingId": "buce-plant:4711751581777+6132009566408+8156773712072",
       "storeSlug": "buce-plant"
     }

@@ -8,28 +8,28 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Long-Fin Rosy Barb",
-      "lastCheckedAt": "2026-12-30T09:44:51.740Z"
+      "lastCheckedAt": "2026-12-31T06:30:07.900Z"
     },
     {
       "listingId": "imperial-tropicals:9638247203123",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Longfin Rosy Barb (Pethia conchonius)",
-      "lastCheckedAt": "2026-12-30T09:45:16.455Z"
+      "lastCheckedAt": "2026-12-31T06:30:40.198Z"
     },
     {
       "listingId": "dans-fish:10127109882154",
       "storeSlug": "dans-fish",
       "storeName": "Dan's Fish",
       "commonName": "Long Fin Rosy Barb",
-      "lastCheckedAt": "2026-12-30T09:46:31.086Z"
+      "lastCheckedAt": "2026-12-31T06:32:16.252Z"
     },
     {
       "listingId": "aqua-imports:222385",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Longfin Rosy Barb (Puntius conchonius)",
-      "lastCheckedAt": "2026-12-30T09:46:47.282Z"
+      "lastCheckedAt": "2026-12-31T06:32:36.529Z"
     }
   ],
   "events": [
@@ -916,6 +916,40 @@
       ],
       "listingId": "aquarium-fish:6018766790",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-31T06:30:40.198Z",
+      "price": 14.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "51050534142259",
+          "label": "1-2\" Unsexed",
+          "price": 4.99,
+          "available": false
+        },
+        {
+          "id": "51050534175027",
+          "label": "(6 Pack) 1-2\" Unsexed",
+          "price": 26.99,
+          "available": true
+        },
+        {
+          "id": "67612004319539",
+          "label": "1-2\" Pair (1 Male, 1 Female)",
+          "price": 14.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-30T09:45:16.455Z",
+      "listingId": "imperial-tropicals:9638247203123",
+      "storeSlug": "imperial-tropicals"
     }
   ]
 }

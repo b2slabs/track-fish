@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Spiderwood on Slate",
-      "lastCheckedAt": "2026-12-30T09:45:35.881Z"
+      "lastCheckedAt": "2026-12-31T06:31:05.277Z"
     },
     {
       "listingId": "nu-aqua-shop:10175525650748",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Spider Wood On Slate",
-      "lastCheckedAt": "2026-12-30T09:46:17.892Z"
+      "lastCheckedAt": "2026-12-31T06:31:59.169Z"
     }
   ],
   "events": [
@@ -518,6 +518,75 @@
         "price",
         "variants"
       ],
+      "listingId": "buce-plant:7501271040200",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-31T06:31:05.277Z",
+      "price": 9.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "42519201448136",
+          "label": "S / Single",
+          "price": 9.99,
+          "available": true
+        },
+        {
+          "id": "42807228760264",
+          "label": "S / 3 Pack",
+          "price": 25.99,
+          "available": true
+        },
+        {
+          "id": "42807228793032",
+          "label": "S / 5 Pack",
+          "price": 37.99,
+          "available": true
+        },
+        {
+          "id": "42519201480904",
+          "label": "M / Single",
+          "price": 12.99,
+          "available": true
+        },
+        {
+          "id": "42807228825800",
+          "label": "M / 3 Pack",
+          "price": 33.99,
+          "available": true
+        },
+        {
+          "id": "42807228858568",
+          "label": "M / 5 Pack",
+          "price": 48.99,
+          "available": true
+        },
+        {
+          "id": "42519201513672",
+          "label": "L / Single",
+          "price": 19.99,
+          "available": false
+        },
+        {
+          "id": "42807228891336",
+          "label": "L / 3 Pack",
+          "price": 50.99,
+          "available": false
+        },
+        {
+          "id": "42807228924104",
+          "label": "L / 5 Pack",
+          "price": 74.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-30T09:45:35.881Z",
       "listingId": "buce-plant:7501271040200",
       "storeSlug": "buce-plant"
     }

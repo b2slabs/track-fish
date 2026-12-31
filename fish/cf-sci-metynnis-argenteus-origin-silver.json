@@ -8,21 +8,21 @@
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Silver Dollar (Metynnis argenteus)",
-      "lastCheckedAt": "2026-12-30T09:44:00.572Z"
+      "lastCheckedAt": "2026-12-31T06:29:02.080Z"
     },
     {
       "listingId": "aquarium-fish:10925318732",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Silver Dollar",
-      "lastCheckedAt": "2026-12-30T09:44:51.740Z"
+      "lastCheckedAt": "2026-12-31T06:30:07.900Z"
     },
     {
       "listingId": "imperial-tropicals:8398123761971",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Silver Dollar (Metynnis hypsauchen)",
-      "lastCheckedAt": "2026-12-30T09:45:16.455Z"
+      "lastCheckedAt": "2026-12-31T06:30:40.198Z"
     }
   ],
   "events": [
@@ -527,6 +527,69 @@
       ],
       "listingId": "aquarium-fish:10925318732",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2026-12-31T06:30:40.198Z",
+      "price": 9.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "51235915497779",
+          "label": "1-2\" Unsexed Captive Bred",
+          "price": 5.99,
+          "available": false
+        },
+        {
+          "id": "68155947581747",
+          "label": "(5 Pack) 1-2\" Unsexed Captive Bred",
+          "price": 26.99,
+          "available": false
+        },
+        {
+          "id": "51235915530547",
+          "label": "2-3\" Unsexed Captive Bred",
+          "price": 9.99,
+          "available": false
+        },
+        {
+          "id": "68155947974963",
+          "label": "(5 Pack) 2-3\" Unsexed Captive Bred",
+          "price": 44.99,
+          "available": false
+        },
+        {
+          "id": "45612160483635",
+          "label": "1-2\" Unsexed Río Yucao",
+          "price": 9.99,
+          "available": true
+        },
+        {
+          "id": "68155945451827",
+          "label": "(5 Pack) 1-2\" Unsexed Río Yucao",
+          "price": 44.99,
+          "available": false
+        },
+        {
+          "id": "47859028721971",
+          "label": "2-3\" Unsexed Río Yucao",
+          "price": 11.99,
+          "available": false
+        },
+        {
+          "id": "68155947057459",
+          "label": "(5 Pack) 2-3\" Unsexed Río Yucao",
+          "price": 54.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-30T09:45:16.455Z",
+      "listingId": "imperial-tropicals:8398123761971",
+      "storeSlug": "imperial-tropicals"
     }
   ]
 }

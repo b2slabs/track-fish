@@ -8,7 +8,7 @@
       "storeSlug": "dans-fish",
       "storeName": "Dan's Fish",
       "commonName": "Apisto agassizii 'Blue Flame'",
-      "lastCheckedAt": "2026-12-30T09:46:31.086Z"
+      "lastCheckedAt": "2026-12-31T06:32:16.252Z"
     }
   ],
   "events": [
@@ -41,6 +41,39 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "dans-fish:10127075770666",
+      "storeSlug": "dans-fish"
+    },
+    {
+      "observedAt": "2026-12-31T06:32:16.252Z",
+      "price": 49.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "51533808828714",
+          "label": "Unsexed",
+          "price": 49.99,
+          "available": false
+        },
+        {
+          "id": "51533808861482",
+          "label": "Male",
+          "price": 49.99,
+          "available": true
+        },
+        {
+          "id": "51533808894250",
+          "label": "Female",
+          "price": 49.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-30T09:46:31.086Z",
       "listingId": "dans-fish:10127075770666",
       "storeSlug": "dans-fish"
     }

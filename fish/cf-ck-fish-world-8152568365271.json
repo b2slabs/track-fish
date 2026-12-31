@@ -8,14 +8,14 @@
       "storeSlug": "ck-fish-world",
       "storeName": "CK Fish World",
       "commonName": "Vallisneria",
-      "lastCheckedAt": "2026-12-30T09:44:23.782Z"
+      "lastCheckedAt": "2026-12-31T06:29:32.286Z"
     },
     {
       "listingId": "shrimpy-business:4805959909461",
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Vallisneria",
-      "lastCheckedAt": "2026-12-30T09:44:32.279Z"
+      "lastCheckedAt": "2026-12-31T06:29:42.724Z"
     }
   ],
   "events": [
@@ -104,6 +104,34 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "shrimpy-business:4805959909461",
+      "storeSlug": "shrimpy-business"
+    },
+    {
+      "observedAt": "2026-12-31T06:29:42.724Z",
+      "price": 9.95,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "39934837063765",
+          "label": "Potted",
+          "price": 9.95,
+          "available": true
+        },
+        {
+          "id": "68562981388578",
+          "label": "4 Pots",
+          "price": 18.95,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-30T09:44:32.279Z",
       "listingId": "shrimpy-business:4805959909461",
       "storeSlug": "shrimpy-business"
     }

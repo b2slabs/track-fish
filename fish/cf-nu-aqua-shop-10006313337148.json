@@ -8,49 +8,49 @@
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Anubias Nana ‘Petite’",
-      "lastCheckedAt": "2026-12-30T09:46:17.892Z"
+      "lastCheckedAt": "2026-12-31T06:31:59.169Z"
     },
     {
       "listingId": "shrimpy-business:4791597006933",
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Anubias Nana Petite",
-      "lastCheckedAt": "2026-12-30T09:44:32.279Z"
+      "lastCheckedAt": "2026-12-31T06:29:42.724Z"
     },
     {
       "listingId": "flip-aquatics:11309592068",
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Anubias Nana \"Petite\"",
-      "lastCheckedAt": "2026-12-30T09:44:38.507Z"
+      "lastCheckedAt": "2026-12-31T06:29:50.703Z"
     },
     {
       "listingId": "aquarium-fish:9945189876011",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Anubias Nana Petite",
-      "lastCheckedAt": "2026-12-30T09:44:51.740Z"
+      "lastCheckedAt": "2026-12-31T06:30:07.900Z"
     },
     {
       "listingId": "daku-aquatics:8741026070746",
       "storeSlug": "daku-aquatics",
       "storeName": "Daku Aquatics",
       "commonName": "Anubias Nana Petite",
-      "lastCheckedAt": "2026-12-30T09:45:33.560Z"
+      "lastCheckedAt": "2026-12-31T06:31:02.420Z"
     },
     {
       "listingId": "glass-aqua:11279073223",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Anubias Nana Petite",
-      "lastCheckedAt": "2026-12-30T09:45:57.787Z"
+      "lastCheckedAt": "2026-12-31T06:31:33.633Z"
     },
     {
       "listingId": "aqua-imports:59992",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Anubias nana ‘Petite’",
-      "lastCheckedAt": "2026-12-30T09:46:47.282Z"
+      "lastCheckedAt": "2026-12-31T06:32:36.529Z"
     }
   ],
   "events": [
@@ -726,6 +726,56 @@
       "confirmedSameUntil": "2026-12-24T06:16:02.955Z",
       "listingId": "nu-aqua-shop:10006313337148",
       "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-31T06:29:42.724Z",
+      "price": 15.95,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "32826246692949",
+          "label": "1 Plant",
+          "price": 15.95,
+          "available": true
+        },
+        {
+          "id": "68562841567522",
+          "label": "4 Plants",
+          "price": 30.95,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-30T09:44:32.279Z",
+      "listingId": "shrimpy-business:4791597006933",
+      "storeSlug": "shrimpy-business"
+    },
+    {
+      "observedAt": "2026-12-31T06:31:33.633Z",
+      "price": 12.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "52750737927",
+          "label": "Title",
+          "price": 12.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-30T09:45:57.787Z",
+      "listingId": "glass-aqua:11279073223",
+      "storeSlug": "glass-aqua"
     }
   ]
 }

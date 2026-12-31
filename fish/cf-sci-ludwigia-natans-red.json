@@ -8,21 +8,21 @@
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Ludwigia Natans Super Red",
-      "lastCheckedAt": "2026-12-30T09:44:32.279Z"
+      "lastCheckedAt": "2026-12-31T06:29:42.724Z"
     },
     {
       "listingId": "buce-plant:9364137677",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Ludwigia Natans Super Red",
-      "lastCheckedAt": "2026-12-30T09:45:35.881Z"
+      "lastCheckedAt": "2026-12-31T06:31:05.277Z"
     },
     {
       "listingId": "aqua-imports:60083",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Ludwigia natans ‘Super Red’",
-      "lastCheckedAt": "2026-12-30T09:46:47.282Z"
+      "lastCheckedAt": "2026-12-31T06:32:36.529Z"
     }
   ],
   "events": [
@@ -286,6 +286,34 @@
       ],
       "listingId": "buce-plant:9364137677",
       "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-31T06:29:42.724Z",
+      "price": 9.95,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "50451576291618",
+          "label": "Pot",
+          "price": 9.95,
+          "available": true
+        },
+        {
+          "id": "68562959139106",
+          "label": "4 Pots",
+          "price": 18.95,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-30T09:44:32.279Z",
+      "listingId": "shrimpy-business:8129653932322",
+      "storeSlug": "shrimpy-business"
     }
   ]
 }

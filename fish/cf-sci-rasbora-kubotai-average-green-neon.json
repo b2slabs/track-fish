@@ -8,14 +8,14 @@
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "Green Neon Rasbora",
-      "lastCheckedAt": "2026-12-30T09:44:13.187Z"
+      "lastCheckedAt": "2026-12-31T06:29:18.524Z"
     },
     {
       "listingId": "shrimpy-business:6715926151253",
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Green Neon Rasbora",
-      "lastCheckedAt": "2026-12-30T09:44:32.279Z"
+      "lastCheckedAt": "2026-12-31T06:29:42.724Z"
     }
   ],
   "events": [
@@ -652,6 +652,58 @@
       ],
       "listingId": "aquahuna:1866141859883",
       "storeSlug": "aquahuna"
+    },
+    {
+      "observedAt": "2026-12-31T06:29:42.724Z",
+      "price": 7.95,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "68563055804706",
+          "label": "1 Fish",
+          "price": 7.95,
+          "available": true
+        },
+        {
+          "id": "39922859638869",
+          "label": "3 Fish",
+          "price": 21.95,
+          "available": true
+        },
+        {
+          "id": "44055950426402",
+          "label": "6 Fish",
+          "price": 41.95,
+          "available": true
+        },
+        {
+          "id": "51662847410466",
+          "label": "12 Fish",
+          "price": 80.95,
+          "available": true
+        },
+        {
+          "id": "51662847443234",
+          "label": "24 Fish",
+          "price": 151.95,
+          "available": true
+        },
+        {
+          "id": "68563056165154",
+          "label": "96 Fish",
+          "price": 380.95,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-30T09:44:32.279Z",
+      "listingId": "shrimpy-business:6715926151253",
+      "storeSlug": "shrimpy-business"
     }
   ]
 }

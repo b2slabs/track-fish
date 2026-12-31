@@ -8,14 +8,14 @@
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Monte Carlo",
-      "lastCheckedAt": "2026-12-30T09:44:32.279Z"
+      "lastCheckedAt": "2026-12-31T06:29:42.724Z"
     },
     {
       "listingId": "daku-aquatics:8741035081946",
       "storeSlug": "daku-aquatics",
       "storeName": "Daku Aquatics",
       "commonName": "Monte Carlo",
-      "lastCheckedAt": "2026-12-30T09:45:33.560Z"
+      "lastCheckedAt": "2026-12-31T06:31:02.420Z"
     }
   ],
   "events": [
@@ -1026,6 +1026,56 @@
         "variants"
       ],
       "confirmedSameUntil": "2026-12-27T05:54:49.319Z",
+      "listingId": "daku-aquatics:8741035081946",
+      "storeSlug": "daku-aquatics"
+    },
+    {
+      "observedAt": "2026-12-31T06:29:42.724Z",
+      "price": 9.95,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "39976350908501",
+          "label": "Pot",
+          "price": 9.95,
+          "available": true
+        },
+        {
+          "id": "68562959991074",
+          "label": "4 Pots",
+          "price": 18.95,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-30T09:44:32.279Z",
+      "listingId": "shrimpy-business:6733294960725",
+      "storeSlug": "shrimpy-business"
+    },
+    {
+      "observedAt": "2026-12-31T06:31:02.420Z",
+      "price": 7.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "46043841265882",
+          "label": "Title",
+          "price": 7.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-30T09:45:33.560Z",
       "listingId": "daku-aquatics:8741035081946",
       "storeSlug": "daku-aquatics"
     }

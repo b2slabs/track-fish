@@ -8,14 +8,14 @@
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Shadow Mosura Shrimp",
-      "lastCheckedAt": "2026-12-30T09:44:32.279Z"
+      "lastCheckedAt": "2026-12-31T06:29:42.724Z"
     },
     {
       "listingId": "nu-aqua-shop:15470333952316",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Shadow Mosura Shrimp",
-      "lastCheckedAt": "2026-12-30T09:46:17.892Z"
+      "lastCheckedAt": "2026-12-31T06:31:59.169Z"
     }
   ],
   "events": [
@@ -168,6 +168,40 @@
       "confirmedSameUntil": "2026-12-24T06:16:02.955Z",
       "listingId": "nu-aqua-shop:15470333952316",
       "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-31T06:29:42.724Z",
+      "price": 12.95,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "68562836095266",
+          "label": "1 Shrimp",
+          "price": 12.95,
+          "available": false
+        },
+        {
+          "id": "31782389776469",
+          "label": "5 Shrimp",
+          "price": 60.95,
+          "available": false
+        },
+        {
+          "id": "68562836259106",
+          "label": "20 Shrimp",
+          "price": 128.95,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-30T09:44:32.279Z",
+      "listingId": "shrimpy-business:4532602208341",
+      "storeSlug": "shrimpy-business"
     }
   ]
 }

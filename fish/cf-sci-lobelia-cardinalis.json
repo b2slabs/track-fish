@@ -8,49 +8,49 @@
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Lobelia Cardinalis",
-      "lastCheckedAt": "2026-12-30T09:45:57.787Z"
+      "lastCheckedAt": "2026-12-31T06:31:33.633Z"
     },
     {
       "listingId": "aquarium-fish:8452031185195",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Cardinal Plant",
-      "lastCheckedAt": "2026-12-30T09:44:51.740Z"
+      "lastCheckedAt": "2026-12-31T06:30:07.900Z"
     },
     {
       "listingId": "daku-aquatics:8741038915802",
       "storeSlug": "daku-aquatics",
       "storeName": "Daku Aquatics",
       "commonName": "Cardinal Plant",
-      "lastCheckedAt": "2026-12-30T09:45:33.560Z"
+      "lastCheckedAt": "2026-12-31T06:31:02.420Z"
     },
     {
       "listingId": "nu-aqua-shop:10127078457660",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Cardinal Plant",
-      "lastCheckedAt": "2026-12-30T09:46:17.892Z"
+      "lastCheckedAt": "2026-12-31T06:31:59.169Z"
     },
     {
       "listingId": "shrimpy-business:10430573609250",
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Crimson Current Plant Bundle",
-      "lastCheckedAt": "2026-12-30T09:44:32.279Z"
+      "lastCheckedAt": "2026-12-31T06:29:42.724Z"
     },
     {
       "listingId": "shrimpy-business:10351541879074",
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Cardinal Plant (Lobelia cardinals)",
-      "lastCheckedAt": "2026-12-30T09:44:32.279Z"
+      "lastCheckedAt": "2026-12-31T06:29:42.724Z"
     },
     {
       "listingId": "flip-aquatics:7034763214950",
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Cardinal Plant | Lobelia cardinalis",
-      "lastCheckedAt": "2026-12-30T09:44:38.507Z"
+      "lastCheckedAt": "2026-12-31T06:29:50.703Z"
     },
     {
       "listingId": "aquatic-arts:1346970615894+14661433524591+14686559306095+1923350331478+8015433957655",
@@ -64,14 +64,14 @@
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Cardinal Plant (Lobelia cardinalis)",
-      "lastCheckedAt": "2026-12-30T09:46:47.282Z"
+      "lastCheckedAt": "2026-12-31T06:32:36.529Z"
     },
     {
       "listingId": "buce-plant:1333687353425+7253666693320+7254306095304+8844214413",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Lobelia Cardinalis",
-      "lastCheckedAt": "2026-12-30T09:45:35.881Z"
+      "lastCheckedAt": "2026-12-31T06:31:05.277Z"
     }
   ],
   "events": [
@@ -2285,6 +2285,80 @@
       "confirmedSameUntil": "2026-12-29T09:55:58.185Z",
       "listingId": "glass-aqua:1341637558358",
       "storeSlug": "glass-aqua"
+    },
+    {
+      "observedAt": "2026-12-31T06:29:42.724Z",
+      "price": 61.95,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "52197598298402",
+          "label": "1 Plant Each",
+          "price": 61.95,
+          "available": false
+        },
+        {
+          "id": "52197598331170",
+          "label": "2 Plants Each",
+          "price": 116.95,
+          "available": false
+        },
+        {
+          "id": "52197598363938",
+          "label": "4 Plants Each",
+          "price": 222.95,
+          "available": false
+        },
+        {
+          "id": "52197598396706",
+          "label": "8 Plants Each",
+          "price": 420.95,
+          "available": false
+        },
+        {
+          "id": "68562859950370",
+          "label": "32 Plants Each",
+          "price": 990.95,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-30T09:44:32.279Z",
+      "listingId": "shrimpy-business:10430573609250",
+      "storeSlug": "shrimpy-business"
+    },
+    {
+      "observedAt": "2026-12-31T06:29:42.724Z",
+      "price": 10.95,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "52068801315106",
+          "label": "1 Plant",
+          "price": 10.95,
+          "available": true
+        },
+        {
+          "id": "68562841796898",
+          "label": "4 Plants",
+          "price": 20.95,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-30T09:44:32.279Z",
+      "listingId": "shrimpy-business:10351541879074",
+      "storeSlug": "shrimpy-business"
     }
   ]
 }

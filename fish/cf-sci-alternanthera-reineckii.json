@@ -8,42 +8,42 @@
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Scarlet Temple",
-      "lastCheckedAt": "2026-12-30T09:44:32.279Z"
+      "lastCheckedAt": "2026-12-31T06:29:42.724Z"
     },
     {
       "listingId": "imperial-tropicals:8398166229299",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Scarlet Temple (Alternanthera reineckii)",
-      "lastCheckedAt": "2026-12-30T09:45:16.455Z"
+      "lastCheckedAt": "2026-12-31T06:30:40.198Z"
     },
     {
       "listingId": "aquarium-fish:10105515639083+10106542162219+10113560576299",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Scarlet Temple Plant",
-      "lastCheckedAt": "2026-12-30T09:44:51.740Z"
+      "lastCheckedAt": "2026-12-31T06:30:07.900Z"
     },
     {
       "listingId": "buce-plant:10590174029+10624582349+1317161107537+1353958457425+1367199121489+1367533289553+413607690280+435746635816+435746766888+477456793640+6928575791304+8227247063240+9182762317+9520263245",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Alternanthera Lilacina",
-      "lastCheckedAt": "2026-12-30T09:45:35.881Z"
+      "lastCheckedAt": "2026-12-31T06:31:05.277Z"
     },
     {
       "listingId": "flip-aquatics:6612165165158",
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Scarlet Temple | Alternanthera reineckii",
-      "lastCheckedAt": "2026-12-30T09:44:38.507Z"
+      "lastCheckedAt": "2026-12-31T06:29:50.703Z"
     },
     {
       "listingId": "glass-aqua:1329357553750",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Alternanthera Lilacina",
-      "lastCheckedAt": "2026-12-30T09:45:57.787Z"
+      "lastCheckedAt": "2026-12-31T06:31:33.633Z"
     },
     {
       "listingId": "aquatic-arts:1321477079126+1923636363350+6766766194774",
@@ -57,14 +57,14 @@
       "storeSlug": "daku-aquatics",
       "storeName": "Daku Aquatics",
       "commonName": "Scarlet Temple ‘Rosanervig’",
-      "lastCheckedAt": "2026-12-30T09:45:33.560Z"
+      "lastCheckedAt": "2026-12-31T06:31:02.420Z"
     },
     {
       "listingId": "aqua-imports:60023",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Alternanthera lilacina",
-      "lastCheckedAt": "2026-12-30T09:46:47.282Z"
+      "lastCheckedAt": "2026-12-31T06:32:36.529Z"
     }
   ],
   "events": [
@@ -4783,6 +4783,56 @@
       "confirmedSameUntil": "2026-12-29T09:55:29.102Z",
       "listingId": "buce-plant:10590174029+10624582349+1317161107537+1353958457425+1367199121489+1367533289553+413607690280+435746635816+435746766888+477456793640+6928575791304+8227247063240+9182762317+9520263245",
       "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-31T06:29:42.724Z",
+      "price": 9.95,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "49048263852322",
+          "label": "1 Plant",
+          "price": 9.95,
+          "available": true
+        },
+        {
+          "id": "68562981028130",
+          "label": "4 Plants",
+          "price": 18.95,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-30T09:44:32.279Z",
+      "listingId": "shrimpy-business:9446901776674",
+      "storeSlug": "shrimpy-business"
+    },
+    {
+      "observedAt": "2026-12-31T06:29:50.703Z",
+      "price": 8.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "39386754089062",
+          "label": "Title",
+          "price": 8.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-30T09:44:38.507Z",
+      "listingId": "flip-aquatics:6612165165158",
+      "storeSlug": "flip-aquatics"
     }
   ]
 }

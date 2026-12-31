@@ -8,14 +8,14 @@
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Yellow Finned Hillstream Loach",
-      "lastCheckedAt": "2026-12-30T09:44:32.279Z"
+      "lastCheckedAt": "2026-12-31T06:29:42.724Z"
     },
     {
       "listingId": "aqua-imports:184193",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Yellow Fin Hillstream Loach (Labigastromyzon cf. fangi)",
-      "lastCheckedAt": "2026-12-30T09:46:47.282Z"
+      "lastCheckedAt": "2026-12-31T06:32:36.529Z"
     }
   ],
   "events": [
@@ -198,6 +198,40 @@
       ],
       "listingId": "aqua-imports:184193",
       "storeSlug": "aqua-imports"
+    },
+    {
+      "observedAt": "2026-12-31T06:29:42.724Z",
+      "price": 26.95,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "49924598268194",
+          "label": "1 Fish",
+          "price": 26.95,
+          "available": true
+        },
+        {
+          "id": "49924598300962",
+          "label": "2 Fish",
+          "price": 50.95,
+          "available": true
+        },
+        {
+          "id": "68563106365730",
+          "label": "8 Fish",
+          "price": 106.95,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-30T09:44:32.279Z",
+      "listingId": "shrimpy-business:9729805910306",
+      "storeSlug": "shrimpy-business"
     }
   ]
 }

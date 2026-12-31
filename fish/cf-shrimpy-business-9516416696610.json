@@ -8,14 +8,14 @@
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Blue Jelly Shrimp",
-      "lastCheckedAt": "2026-12-30T09:44:32.279Z"
+      "lastCheckedAt": "2026-12-31T06:29:42.724Z"
     },
     {
       "listingId": "nu-aqua-shop:10025721659708",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Blue Jelly Shrimp",
-      "lastCheckedAt": "2026-12-30T09:46:17.892Z"
+      "lastCheckedAt": "2026-12-31T06:31:59.169Z"
     }
   ],
   "events": [
@@ -311,6 +311,64 @@
       "confirmedSameUntil": "2026-12-24T06:16:02.955Z",
       "listingId": "nu-aqua-shop:10025721659708",
       "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-31T06:29:42.724Z",
+      "price": 6.95,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "68562690900258",
+          "label": "1 Shrimp",
+          "price": 6.95,
+          "available": true
+        },
+        {
+          "id": "49245192159522",
+          "label": "5 Shrimp",
+          "price": 32.95,
+          "available": true
+        },
+        {
+          "id": "49245192192290",
+          "label": "10 Shrimp",
+          "price": 61.95,
+          "available": true
+        },
+        {
+          "id": "49245192225058",
+          "label": "Breeder Pack",
+          "price": 68.95,
+          "available": true
+        },
+        {
+          "id": "51662840267042",
+          "label": "20 Shrimp",
+          "price": 117.95,
+          "available": true
+        },
+        {
+          "id": "51662840299810",
+          "label": "40 Shrimp",
+          "price": 221.95,
+          "available": true
+        },
+        {
+          "id": "68562691293474",
+          "label": "160 Shrimp",
+          "price": 555.95,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-30T09:44:32.279Z",
+      "listingId": "shrimpy-business:9516416696610",
+      "storeSlug": "shrimpy-business"
     }
   ]
 }

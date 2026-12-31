@@ -8,7 +8,7 @@
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Doctor Fish (Algae Eater) - Garra Rufa",
-      "lastCheckedAt": "2026-12-30T09:44:32.279Z"
+      "lastCheckedAt": "2026-12-31T06:29:42.724Z"
     }
   ],
   "events": [
@@ -359,6 +359,59 @@
         "available",
         "variants"
       ],
+      "listingId": "shrimpy-business:8953615089954",
+      "storeSlug": "shrimpy-business"
+    },
+    {
+      "observedAt": "2026-12-31T06:29:42.724Z",
+      "price": 6.95,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "68563003277602",
+          "label": "1 Fish",
+          "price": 6.95,
+          "available": true
+        },
+        {
+          "id": "47751091290402",
+          "label": "3 Fish",
+          "price": 18.95,
+          "available": true
+        },
+        {
+          "id": "48830315528482",
+          "label": "6 Fish",
+          "price": 36.95,
+          "available": true
+        },
+        {
+          "id": "51662843019554",
+          "label": "12 Fish",
+          "price": 69.95,
+          "available": true
+        },
+        {
+          "id": "51662843052322",
+          "label": "24 Fish",
+          "price": 132.95,
+          "available": true
+        },
+        {
+          "id": "68563003638050",
+          "label": "96 Fish",
+          "price": 332.95,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-30T09:44:32.279Z",
       "listingId": "shrimpy-business:8953615089954",
       "storeSlug": "shrimpy-business"
     }

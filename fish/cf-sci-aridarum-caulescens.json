@@ -8,7 +8,7 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Aridarum Caulecens Sabertooth",
-      "lastCheckedAt": "2026-12-30T09:45:35.881Z"
+      "lastCheckedAt": "2026-12-31T06:31:05.277Z"
     }
   ],
   "events": [
@@ -108,6 +108,40 @@
         "price",
         "variants"
       ],
+      "listingId": "buce-plant:5647843009",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2026-12-31T06:31:05.277Z",
+      "price": 17.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "17369525825",
+          "label": "Small Form",
+          "price": 17.99,
+          "available": false
+        },
+        {
+          "id": "37772917965000",
+          "label": "Large Form",
+          "price": 19.99,
+          "available": false
+        },
+        {
+          "id": "44795344224456",
+          "label": "XL Form",
+          "price": 24.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-30T09:45:35.881Z",
       "listingId": "buce-plant:5647843009",
       "storeSlug": "buce-plant"
     }

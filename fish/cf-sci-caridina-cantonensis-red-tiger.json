@@ -8,28 +8,28 @@
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "Fancy Red Tiger Shrimp",
-      "lastCheckedAt": "2026-12-30T09:44:13.187Z"
+      "lastCheckedAt": "2026-12-31T06:29:18.524Z"
     },
     {
       "listingId": "shrimpy-business:4366929133653",
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Red Fancy Tiger Shrimp",
-      "lastCheckedAt": "2026-12-30T09:44:32.279Z"
+      "lastCheckedAt": "2026-12-31T06:29:42.724Z"
     },
     {
       "listingId": "flip-aquatics:11443485316",
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Red Fancy Tiger Shrimp",
-      "lastCheckedAt": "2026-12-30T09:44:38.507Z"
+      "lastCheckedAt": "2026-12-31T06:29:50.703Z"
     },
     {
       "listingId": "nu-aqua-shop:15470355382588",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Red Fancy Tiger Shrimp",
-      "lastCheckedAt": "2026-12-30T09:46:17.892Z"
+      "lastCheckedAt": "2026-12-31T06:31:59.169Z"
     }
   ],
   "events": [
@@ -395,6 +395,58 @@
       "confirmedSameUntil": "2026-12-24T06:16:02.955Z",
       "listingId": "nu-aqua-shop:15470355382588",
       "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-31T06:29:42.724Z",
+      "price": 9.95,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "68563090899234",
+          "label": "1 Shrimp",
+          "price": 9.95,
+          "available": true
+        },
+        {
+          "id": "31811784310869",
+          "label": "3 Shrimp",
+          "price": 27.95,
+          "available": true
+        },
+        {
+          "id": "31216107061333",
+          "label": "6 Shrimp",
+          "price": 52.95,
+          "available": true
+        },
+        {
+          "id": "51662854619426",
+          "label": "12 Shrimp",
+          "price": 100.95,
+          "available": true
+        },
+        {
+          "id": "51662854652194",
+          "label": "24 Shrimp",
+          "price": 190.95,
+          "available": true
+        },
+        {
+          "id": "68563091095842",
+          "label": "96 Shrimp",
+          "price": 476.95,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-30T09:44:32.279Z",
+      "listingId": "shrimpy-business:4366929133653",
+      "storeSlug": "shrimpy-business"
     }
   ]
 }

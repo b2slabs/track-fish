@@ -15,49 +15,49 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Exclamation Rasbora",
-      "lastCheckedAt": "2026-12-30T09:44:51.740Z"
+      "lastCheckedAt": "2026-12-31T06:30:07.900Z"
     },
     {
       "listingId": "aquahuna:1774271103019",
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "Exclamation Point Rasbora",
-      "lastCheckedAt": "2026-12-30T09:44:13.187Z"
+      "lastCheckedAt": "2026-12-31T06:29:18.524Z"
     },
     {
       "listingId": "shrimpy-business:9101521715490",
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Exclamation Point Rasbora",
-      "lastCheckedAt": "2026-12-30T09:44:32.279Z"
+      "lastCheckedAt": "2026-12-31T06:29:42.724Z"
     },
     {
       "listingId": "nu-aqua-shop:10145117307196",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Exclamation Point Rasbora",
-      "lastCheckedAt": "2026-12-30T09:46:17.892Z"
+      "lastCheckedAt": "2026-12-31T06:31:59.169Z"
     },
     {
       "listingId": "flip-aquatics:458425040936",
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Exclamation Point Rasbora | Boraras urophthalmoides",
-      "lastCheckedAt": "2026-12-30T09:44:38.507Z"
+      "lastCheckedAt": "2026-12-31T06:29:50.703Z"
     },
     {
       "listingId": "dans-fish:10127082488106",
       "storeSlug": "dans-fish",
       "storeName": "Dan's Fish",
       "commonName": "Exclamation Point Rasbora",
-      "lastCheckedAt": "2026-12-30T09:46:31.086Z"
+      "lastCheckedAt": "2026-12-31T06:32:16.252Z"
     },
     {
       "listingId": "aqua-imports:46042",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Exclamation Point / Least Rasbora (Boraras urophthalmoides)",
-      "lastCheckedAt": "2026-12-30T09:46:47.282Z"
+      "lastCheckedAt": "2026-12-31T06:32:36.529Z"
     }
   ],
   "events": [
@@ -1523,6 +1523,59 @@
       "confirmedSameUntil": "2026-12-29T09:56:24.664Z",
       "listingId": "nu-aqua-shop:10145117307196",
       "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2026-12-31T06:29:42.724Z",
+      "price": 5.95,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "68563004588322",
+          "label": "1 Fish",
+          "price": 5.95,
+          "available": true
+        },
+        {
+          "id": "48201736257826",
+          "label": "3 Fish",
+          "price": 16.95,
+          "available": true
+        },
+        {
+          "id": "48201736290594",
+          "label": "6 Fish",
+          "price": 31.95,
+          "available": true
+        },
+        {
+          "id": "51662842495266",
+          "label": "12 Fish",
+          "price": 59.95,
+          "available": true
+        },
+        {
+          "id": "51662842528034",
+          "label": "24 Fish",
+          "price": 113.95,
+          "available": true
+        },
+        {
+          "id": "68563005079842",
+          "label": "96 Fish",
+          "price": 284.95,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-30T09:44:32.279Z",
+      "listingId": "shrimpy-business:9101521715490",
+      "storeSlug": "shrimpy-business"
     }
   ]
 }
