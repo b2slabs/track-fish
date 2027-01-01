@@ -8,14 +8,14 @@
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Gold Clown Knife (Chitala ornata)",
-      "lastCheckedAt": "2026-12-31T06:29:02.080Z"
+      "lastCheckedAt": "2027-01-01T07:01:02.539Z"
     },
     {
       "listingId": "aqua-imports:40049",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Gold Clown Knifefish (Chitala ornata)",
-      "lastCheckedAt": "2026-12-31T06:32:36.529Z"
+      "lastCheckedAt": "2027-01-01T07:03:03.261Z"
     }
   ],
   "events": [
@@ -86,6 +86,35 @@
       ],
       "listingId": "aqua-imports:40049",
       "storeSlug": "aqua-imports"
+    },
+    {
+      "observedAt": "2027-01-01T07:01:02.539Z",
+      "price": 25,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "42837142831313",
+          "label": "3-4\"",
+          "price": 25,
+          "available": false
+        },
+        {
+          "id": "43260046049489",
+          "label": "5-6”",
+          "price": 40,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-31T06:29:02.080Z",
+      "listingId": "monster-aquarium:7663464382673",
+      "storeSlug": "monster-aquarium"
     }
   ]
 }

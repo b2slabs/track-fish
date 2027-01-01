@@ -8,14 +8,14 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Green Dwarf Farlowella Catfish",
-      "lastCheckedAt": "2026-12-31T06:30:07.900Z"
+      "lastCheckedAt": "2027-01-01T07:01:39.854Z"
     },
     {
       "listingId": "aqua-imports:54741",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Green Dwarf Farlowella (Acestridium dichromum)",
-      "lastCheckedAt": "2026-12-31T06:32:36.529Z"
+      "lastCheckedAt": "2027-01-01T07:03:03.261Z"
     }
   ],
   "events": [
@@ -232,6 +232,28 @@
       ],
       "listingId": "aquarium-fish:8807525286187",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2027-01-01T07:03:03.261Z",
+      "price": 9.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "54741",
+          "label": "Default",
+          "price": 9.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-31T06:32:36.529Z",
+      "listingId": "aqua-imports:54741",
+      "storeSlug": "aqua-imports"
     }
   ]
 }

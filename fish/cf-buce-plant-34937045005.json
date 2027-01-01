@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Hygrophila Siamensis",
-      "lastCheckedAt": "2026-12-31T06:31:05.277Z"
+      "lastCheckedAt": "2027-01-01T07:02:11.902Z"
     },
     {
       "listingId": "glass-aqua:1356364316758",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Hygrophila Siamensis",
-      "lastCheckedAt": "2026-12-31T06:31:33.633Z"
+      "lastCheckedAt": "2027-01-01T07:02:27.610Z"
     }
   ],
   "events": [
@@ -182,6 +182,35 @@
       ],
       "listingId": "buce-plant:34937045005",
       "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2027-01-01T07:02:27.610Z",
+      "price": 6.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "12711315046486",
+          "label": "Bunch",
+          "price": 6.99,
+          "available": false
+        },
+        {
+          "id": "12429814300758",
+          "label": "Aquatic Farmer Tissue Culture",
+          "price": 9.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-31T06:31:33.633Z",
+      "listingId": "glass-aqua:1356364316758",
+      "storeSlug": "glass-aqua"
     }
   ]
 }

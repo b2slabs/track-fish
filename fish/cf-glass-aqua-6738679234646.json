@@ -8,14 +8,14 @@
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Bucephalandra Mini Coin",
-      "lastCheckedAt": "2026-12-31T06:31:33.633Z"
+      "lastCheckedAt": "2027-01-01T07:02:27.610Z"
     },
     {
       "listingId": "aqua-imports:121624",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Bucephalandra ‘Mini Coin’",
-      "lastCheckedAt": "2026-12-31T06:32:36.529Z"
+      "lastCheckedAt": "2027-01-01T07:03:03.261Z"
     }
   ],
   "events": [
@@ -64,6 +64,34 @@
       ],
       "listingId": "aqua-imports:121624",
       "storeSlug": "aqua-imports"
+    },
+    {
+      "observedAt": "2027-01-01T07:02:27.610Z",
+      "price": 15.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "44616328183894",
+          "label": "Potted",
+          "price": 15.99,
+          "available": true
+        },
+        {
+          "id": "44616328216662",
+          "label": "Loose (Bare Root - Small)",
+          "price": 7.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-31T06:31:33.633Z",
+      "listingId": "glass-aqua:6738679234646",
+      "storeSlug": "glass-aqua"
     }
   ]
 }

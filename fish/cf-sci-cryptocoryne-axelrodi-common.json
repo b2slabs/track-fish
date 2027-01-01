@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Cryptocoryne Axelrodi",
-      "lastCheckedAt": "2026-12-31T06:31:05.277Z"
+      "lastCheckedAt": "2027-01-01T07:02:11.902Z"
     },
     {
       "listingId": "glass-aqua:6613756969046",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Cryptocoryne Axelrodi",
-      "lastCheckedAt": "2026-12-31T06:31:33.633Z"
+      "lastCheckedAt": "2027-01-01T07:02:27.610Z"
     }
   ],
   "events": [
@@ -255,6 +255,33 @@
       ],
       "listingId": "buce-plant:6911741100232",
       "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2027-01-01T07:02:27.610Z",
+      "price": 7.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "44623557525590",
+          "label": "Potted",
+          "price": 7.99,
+          "available": true
+        },
+        {
+          "id": "44623557558358",
+          "label": "UNS Tissue Culture",
+          "price": 11.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-31T06:31:33.633Z",
+      "listingId": "glass-aqua:6613756969046",
+      "storeSlug": "glass-aqua"
     }
   ]
 }

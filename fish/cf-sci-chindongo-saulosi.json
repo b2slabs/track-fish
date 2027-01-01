@@ -8,21 +8,21 @@
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Chindongo saulosi",
-      "lastCheckedAt": "2026-12-31T06:30:40.198Z"
+      "lastCheckedAt": "2027-01-01T07:01:57.642Z"
     },
     {
       "listingId": "dans-fish:10127114830122",
       "storeSlug": "dans-fish",
       "storeName": "Dan's Fish",
       "commonName": "Chindongo saulosi",
-      "lastCheckedAt": "2026-12-31T06:32:16.252Z"
+      "lastCheckedAt": "2027-01-01T07:02:51.670Z"
     },
     {
       "listingId": "wet-spot-tropical-fish:679631",
       "storeSlug": "wet-spot-tropical-fish",
       "storeName": "The Wet Spot Tropical Fish",
       "commonName": "Chindongo saulosi",
-      "lastCheckedAt": "2026-12-31T06:32:27.684Z"
+      "lastCheckedAt": "2027-01-01T07:02:58.111Z"
     }
   ],
   "events": [
@@ -97,6 +97,40 @@
       ],
       "listingId": "wet-spot-tropical-fish:679631",
       "storeSlug": "wet-spot-tropical-fish"
+    },
+    {
+      "observedAt": "2027-01-01T07:01:57.642Z",
+      "price": 12.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "45224042823987",
+          "label": "1-2\" Unsexed",
+          "price": 12.99,
+          "available": true
+        },
+        {
+          "id": "45224042955059",
+          "label": "2-3\" Female",
+          "price": 19.99,
+          "available": false
+        },
+        {
+          "id": "45224042856755",
+          "label": "2-3\" Male",
+          "price": 24.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-31T06:30:40.198Z",
+      "listingId": "imperial-tropicals:8303244837171",
+      "storeSlug": "imperial-tropicals"
     }
   ]
 }

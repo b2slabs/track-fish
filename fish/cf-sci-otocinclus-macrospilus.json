@@ -8,21 +8,21 @@
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Otocinclus Catfish (Tank-Bred)",
-      "lastCheckedAt": "2026-12-31T06:29:42.724Z"
+      "lastCheckedAt": "2027-01-01T07:01:25.771Z"
     },
     {
       "listingId": "aquahuna:6578892013643",
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "Otocinclus",
-      "lastCheckedAt": "2026-12-31T06:29:18.524Z"
+      "lastCheckedAt": "2027-01-01T07:01:11.860Z"
     },
     {
       "listingId": "nu-aqua-shop:10006358950204",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Otocinclus",
-      "lastCheckedAt": "2026-12-31T06:31:59.169Z"
+      "lastCheckedAt": "2027-01-01T07:02:42.100Z"
     },
     {
       "listingId": "aquatic-arts:1941276131414+9112786927895",
@@ -36,35 +36,35 @@
       "storeSlug": "ck-fish-world",
       "storeName": "CK Fish World",
       "commonName": "Oto Catfish",
-      "lastCheckedAt": "2026-12-31T06:29:32.286Z"
+      "lastCheckedAt": "2027-01-01T07:01:19.544Z"
     },
     {
       "listingId": "monster-aquarium:6992785801425",
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Otto Catfish (Macrotocinclus affinis)",
-      "lastCheckedAt": "2026-12-31T06:29:02.080Z"
+      "lastCheckedAt": "2027-01-01T07:01:02.539Z"
     },
     {
       "listingId": "wet-spot-tropical-fish:683114+688368",
       "storeSlug": "wet-spot-tropical-fish",
       "storeName": "The Wet Spot Tropical Fish",
       "commonName": "Otocinclus sp.",
-      "lastCheckedAt": "2026-12-31T06:32:27.684Z"
+      "lastCheckedAt": "2027-01-01T07:02:58.111Z"
     },
     {
       "listingId": "imperial-tropicals:8398086766899",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Amazon otocinclus (Otocinclus macrospilus)",
-      "lastCheckedAt": "2026-12-31T06:30:40.198Z"
+      "lastCheckedAt": "2027-01-01T07:01:57.642Z"
     },
     {
       "listingId": "aqua-imports:157873",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Amazon Otocinclus (Otocinclus cf. macrospilus)",
-      "lastCheckedAt": "2026-12-31T06:32:36.529Z"
+      "lastCheckedAt": "2027-01-01T07:03:03.261Z"
     }
   ],
   "events": [
@@ -2250,6 +2250,46 @@
       "confirmedSameUntil": "2026-12-30T09:44:32.279Z",
       "listingId": "shrimpy-business:8714146414882",
       "storeSlug": "shrimpy-business"
+    },
+    {
+      "observedAt": "2027-01-01T07:01:57.642Z",
+      "price": 2.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "45612071485747",
+          "label": "0.5-1\" Unsexed Río Cusiana",
+          "price": 2.99,
+          "available": true
+        },
+        {
+          "id": "45612071518515",
+          "label": "(10 Pack) 0.5-1\" Unsexed Río Cusiana",
+          "price": 24.99,
+          "available": false
+        },
+        {
+          "id": "68155728199987",
+          "label": "0.5-1\" Unsexed Río Yavarí",
+          "price": 2.99,
+          "available": false
+        },
+        {
+          "id": "68155728789811",
+          "label": "(10 Pack) 0.5-1\" Unsexed Río Yavarí",
+          "price": 24.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-31T06:30:40.198Z",
+      "listingId": "imperial-tropicals:8398086766899",
+      "storeSlug": "imperial-tropicals"
     }
   ]
 }

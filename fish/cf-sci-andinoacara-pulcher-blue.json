@@ -8,14 +8,14 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Blue Acara Cichlid",
-      "lastCheckedAt": "2026-12-31T06:30:07.900Z"
+      "lastCheckedAt": "2027-01-01T07:01:39.854Z"
     },
     {
       "listingId": "imperial-tropicals:8398095384883",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Blue Acara (Andinoacara pulcher)",
-      "lastCheckedAt": "2026-12-31T06:30:40.198Z"
+      "lastCheckedAt": "2027-01-01T07:01:57.642Z"
     },
     {
       "listingId": "imperial-tropicals:10141344727347",
@@ -398,6 +398,40 @@
       ],
       "listingId": "aquarium-fish:5951942726",
       "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2027-01-01T07:01:57.642Z",
+      "price": 14.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "45612092981555",
+          "label": "1-2” Unsexed",
+          "price": 9.99,
+          "available": false
+        },
+        {
+          "id": "46470322553139",
+          "label": "2-3\" Unsexed",
+          "price": 14.99,
+          "available": true
+        },
+        {
+          "id": "54080751567155",
+          "label": "3-4\" Unsexed",
+          "price": 24.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-31T06:30:40.198Z",
+      "listingId": "imperial-tropicals:8398095384883",
+      "storeSlug": "imperial-tropicals"
     }
   ]
 }

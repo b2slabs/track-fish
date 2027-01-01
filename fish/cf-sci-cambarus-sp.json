@@ -8,7 +8,7 @@
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "CrayFish (Cambarus sp)",
-      "lastCheckedAt": "2026-12-31T06:29:02.080Z"
+      "lastCheckedAt": "2027-01-01T07:01:02.539Z"
     }
   ],
   "events": [
@@ -41,6 +41,39 @@
       "changedFields": [
         "first-observed"
       ],
+      "listingId": "monster-aquarium:6970175783121",
+      "storeSlug": "monster-aquarium"
+    },
+    {
+      "observedAt": "2027-01-01T07:01:02.539Z",
+      "price": 15.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "40854077309137",
+          "label": "Electric Blue 2-3\"",
+          "price": 15.99,
+          "available": true
+        },
+        {
+          "id": "40854077341905",
+          "label": "Orange 2-3\"",
+          "price": 17.99,
+          "available": true
+        },
+        {
+          "id": "40854077374673",
+          "label": "White 2-3\"",
+          "price": 17.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-31T06:29:02.080Z",
       "listingId": "monster-aquarium:6970175783121",
       "storeSlug": "monster-aquarium"
     }

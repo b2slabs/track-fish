@@ -8,7 +8,7 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Peacock Cichlid Albino",
-      "lastCheckedAt": "2026-12-31T06:30:07.900Z"
+      "lastCheckedAt": "2027-01-01T07:01:39.854Z"
     }
   ],
   "events": [
@@ -245,6 +245,41 @@
         "price",
         "variants"
       ],
+      "listingId": "aquarium-fish:5648245254",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2027-01-01T07:01:39.854Z",
+      "price": 6.06,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "1567031918617",
+          "label": "Small (1\")",
+          "price": 6.06,
+          "available": false
+        },
+        {
+          "id": "1021902979097",
+          "label": "Medium (2\")",
+          "price": 13.37,
+          "available": false
+        },
+        {
+          "id": "17622630278",
+          "label": "Large (3\")",
+          "price": 20.58,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-31T06:30:07.900Z",
       "listingId": "aquarium-fish:5648245254",
       "storeSlug": "aquarium-fish"
     }

@@ -8,14 +8,14 @@
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Perlmutt (Labidochromis sp. \"Perlmutt\")",
-      "lastCheckedAt": "2026-12-31T06:30:40.198Z"
+      "lastCheckedAt": "2027-01-01T07:01:57.642Z"
     },
     {
       "listingId": "aquarium-fish:10123815747883+791796285559",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Hongi Cichlid",
-      "lastCheckedAt": "2026-12-31T06:30:07.900Z"
+      "lastCheckedAt": "2027-01-01T07:01:39.854Z"
     }
   ],
   "events": [
@@ -465,6 +465,40 @@
         "variants"
       ],
       "confirmedSameUntil": "2026-12-24T06:15:02.566Z",
+      "listingId": "imperial-tropicals:8398147813683",
+      "storeSlug": "imperial-tropicals"
+    },
+    {
+      "observedAt": "2027-01-01T07:01:57.642Z",
+      "price": 9.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "45612211700019",
+          "label": "1-2” Unsexed",
+          "price": 9.99,
+          "available": true
+        },
+        {
+          "id": "68139958436147",
+          "label": "2-3” Unsexed",
+          "price": 14.99,
+          "available": false
+        },
+        {
+          "id": "68140115493171",
+          "label": "3-4” Unsexed",
+          "price": 24.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-31T06:30:40.198Z",
       "listingId": "imperial-tropicals:8398147813683",
       "storeSlug": "imperial-tropicals"
     }

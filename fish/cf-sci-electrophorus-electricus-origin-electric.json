@@ -8,21 +8,21 @@
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Electric Eel (Electrophorus electricus)",
-      "lastCheckedAt": "2026-12-31T06:29:02.080Z"
+      "lastCheckedAt": "2027-01-01T07:01:02.539Z"
     },
     {
       "listingId": "aquarium-fish:6658924806",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Electric Eel",
-      "lastCheckedAt": "2026-12-31T06:30:07.900Z"
+      "lastCheckedAt": "2027-01-01T07:01:39.854Z"
     },
     {
       "listingId": "aqua-imports:40110",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Electric Eel (Electrophorus varii)",
-      "lastCheckedAt": "2026-12-31T06:32:36.529Z"
+      "lastCheckedAt": "2027-01-01T07:03:03.261Z"
     }
   ],
   "events": [
@@ -292,6 +292,47 @@
         "variants"
       ],
       "confirmedSameUntil": "2026-12-29T09:53:22.326Z",
+      "listingId": "monster-aquarium:7086027931857",
+      "storeSlug": "monster-aquarium"
+    },
+    {
+      "observedAt": "2027-01-01T07:01:02.539Z",
+      "price": 75,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "41302706553041",
+          "label": "3-4”",
+          "price": 35,
+          "available": false
+        },
+        {
+          "id": "41303034069201",
+          "label": "6-7”",
+          "price": 75,
+          "available": true
+        },
+        {
+          "id": "41172622409937",
+          "label": "7-8”",
+          "price": 95,
+          "available": false
+        },
+        {
+          "id": "41172601864401",
+          "label": "11-12”",
+          "price": 200,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2026-12-31T06:29:02.080Z",
       "listingId": "monster-aquarium:7086027931857",
       "storeSlug": "monster-aquarium"
     }
