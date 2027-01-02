@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Pogostemon Sampsonii",
-      "lastCheckedAt": "2027-01-01T07:02:11.902Z"
+      "lastCheckedAt": "2027-01-02T06:27:24.815Z"
     },
     {
       "listingId": "glass-aqua:3932390719574",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Pogostemon Sampsonii",
-      "lastCheckedAt": "2027-01-01T07:02:27.610Z"
+      "lastCheckedAt": "2027-01-02T06:27:52.688Z"
     }
   ],
   "events": [
@@ -101,6 +101,50 @@
       ],
       "listingId": "buce-plant:436009926696",
       "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2027-01-02T06:27:24.815Z",
+      "price": 4.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "3736286396456",
+          "label": "Title",
+          "price": 4.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2027-01-01T07:02:11.902Z",
+      "listingId": "buce-plant:436009926696",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2027-01-02T06:27:52.688Z",
+      "price": 7.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "29414062063702",
+          "label": "Title",
+          "price": 7.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2027-01-01T07:02:27.610Z",
+      "listingId": "glass-aqua:3932390719574",
+      "storeSlug": "glass-aqua"
     }
   ]
 }

@@ -15,42 +15,42 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Cory Hastatus",
-      "lastCheckedAt": "2027-01-01T07:01:39.854Z"
+      "lastCheckedAt": "2027-01-02T06:26:27.455Z"
     },
     {
       "listingId": "dans-fish:10127107195178",
       "storeSlug": "dans-fish",
       "storeName": "Dan's Fish",
       "commonName": "Corydoras hastatus",
-      "lastCheckedAt": "2027-01-01T07:02:51.670Z"
+      "lastCheckedAt": "2027-01-02T06:28:34.898Z"
     },
     {
       "listingId": "wet-spot-tropical-fish:682585+695400",
       "storeSlug": "wet-spot-tropical-fish",
       "storeName": "The Wet Spot Tropical Fish",
       "commonName": "Corydoras hastatus",
-      "lastCheckedAt": "2027-01-01T07:02:58.111Z"
+      "lastCheckedAt": "2027-01-02T06:28:46.207Z"
     },
     {
       "listingId": "nationwide-aquatics-usa:8503919640729",
       "storeSlug": "nationwide-aquatics-usa",
       "storeName": "Nationwide Aquatics USA",
       "commonName": "Tail Spot Pygmy Cory (Gastrodermus hastatus)",
-      "lastCheckedAt": "2027-01-01T07:01:23.430Z"
+      "lastCheckedAt": "2027-01-02T06:25:58.242Z"
     },
     {
       "listingId": "aqua-imports:152641+39543",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Tail Spot Pygmy Cory (Gastrodermus hastatus)",
-      "lastCheckedAt": "2027-01-01T07:03:03.261Z"
+      "lastCheckedAt": "2027-01-02T06:28:55.057Z"
     },
     {
       "listingId": "nu-aqua-shop:10006360686908",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Tail Spot Pygmy Cory",
-      "lastCheckedAt": "2027-01-01T07:02:42.100Z"
+      "lastCheckedAt": "2027-01-02T06:28:17.815Z"
     }
   ],
   "events": [
@@ -830,6 +830,56 @@
       "confirmedSameUntil": "2026-12-29T09:56:24.664Z",
       "listingId": "nu-aqua-shop:10006360686908",
       "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2027-01-02T06:26:27.455Z",
+      "price": 14.19,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "32563044548689",
+          "label": "Title",
+          "price": 14.19,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2027-01-01T07:01:39.854Z",
+      "listingId": "aquarium-fish:4676233199697",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2027-01-02T06:28:46.207Z",
+      "price": 14.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "695400",
+          "label": "Default",
+          "price": 14.99,
+          "available": true
+        },
+        {
+          "id": "682585",
+          "label": "Default",
+          "price": 14.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2027-01-01T07:02:58.111Z",
+      "listingId": "wet-spot-tropical-fish:682585+695400",
+      "storeSlug": "wet-spot-tropical-fish"
     }
   ]
 }

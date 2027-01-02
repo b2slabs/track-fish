@@ -8,21 +8,21 @@
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Short Body Tiger Oscar (Astronotus ocellatus)",
-      "lastCheckedAt": "2027-01-01T07:01:02.539Z"
+      "lastCheckedAt": "2027-01-02T06:25:21.081Z"
     },
     {
       "listingId": "aquarium-fish:5951733062",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Tiger Oscar",
-      "lastCheckedAt": "2027-01-01T07:01:39.854Z"
+      "lastCheckedAt": "2027-01-02T06:26:27.455Z"
     },
     {
       "listingId": "imperial-tropicals:8398037483827",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Tiger Oscar (Astronotus ocellatus)",
-      "lastCheckedAt": "2027-01-01T07:01:57.642Z"
+      "lastCheckedAt": "2027-01-02T06:26:59.745Z"
     },
     {
       "listingId": "aquatic-arts:4508614099030",
@@ -36,7 +36,7 @@
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Nemo Tiger Oscar (Astronotus ocellatus)",
-      "lastCheckedAt": "2027-01-01T07:03:03.261Z"
+      "lastCheckedAt": "2027-01-02T06:28:55.057Z"
     }
   ],
   "events": [
@@ -477,6 +477,34 @@
         "price",
         "variants"
       ],
+      "listingId": "aquarium-fish:5951733062",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2027-01-02T06:26:27.455Z",
+      "price": 25.79,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "44878033289515",
+          "label": "Small (1.5-2\")",
+          "price": 16.69,
+          "available": false
+        },
+        {
+          "id": "44878033322283",
+          "label": "Medium (2-3\")",
+          "price": 25.79,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2027-01-01T07:01:39.854Z",
       "listingId": "aquarium-fish:5951733062",
       "storeSlug": "aquarium-fish"
     }

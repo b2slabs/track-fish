@@ -8,14 +8,14 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Niger Triggerfish",
-      "lastCheckedAt": "2027-01-01T07:01:39.854Z"
+      "lastCheckedAt": "2027-01-02T06:26:27.455Z"
     },
     {
       "listingId": "aqua-imports:107121",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Niger Triggerfish (Odonus niger)",
-      "lastCheckedAt": "2027-01-01T07:03:03.261Z"
+      "lastCheckedAt": "2027-01-02T06:28:55.057Z"
     }
   ],
   "events": [
@@ -327,6 +327,40 @@
         "price",
         "variants"
       ],
+      "listingId": "aquarium-fish:10028990497067",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2027-01-02T06:26:27.455Z",
+      "price": 80.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "50985254584619",
+          "label": "Small (1-2\")",
+          "price": 50.79,
+          "available": false
+        },
+        {
+          "id": "50985254650155",
+          "label": "Medium (2-3\")",
+          "price": 80.99,
+          "available": true
+        },
+        {
+          "id": "50985254715691",
+          "label": "Large (3-5\")",
+          "price": 135.19,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2027-01-01T07:01:39.854Z",
       "listingId": "aquarium-fish:10028990497067",
       "storeSlug": "aquarium-fish"
     }

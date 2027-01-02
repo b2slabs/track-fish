@@ -15,49 +15,49 @@
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Turquoise Rainbowfish | Melanotaenia lacustris",
-      "lastCheckedAt": "2027-01-01T07:01:30.278Z"
+      "lastCheckedAt": "2027-01-02T06:26:10.100Z"
     },
     {
       "listingId": "aquahuna:6826411196491",
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "Turquoise Rainbow Fish Size ML",
-      "lastCheckedAt": "2027-01-01T07:01:11.860Z"
+      "lastCheckedAt": "2027-01-02T06:25:37.737Z"
     },
     {
       "listingId": "aquarium-fish:6007396422",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Turquoise Rainbowfish",
-      "lastCheckedAt": "2027-01-01T07:01:39.854Z"
+      "lastCheckedAt": "2027-01-02T06:26:27.455Z"
     },
     {
       "listingId": "imperial-tropicals:8398019297587",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Turquoise Rainbowfish (Melanotaenia lacustris)",
-      "lastCheckedAt": "2027-01-01T07:01:57.642Z"
+      "lastCheckedAt": "2027-01-02T06:26:59.745Z"
     },
     {
       "listingId": "dans-fish:10127072624938",
       "storeSlug": "dans-fish",
       "storeName": "Dan's Fish",
       "commonName": "Turquoise Rainbowfish",
-      "lastCheckedAt": "2027-01-01T07:02:51.670Z"
+      "lastCheckedAt": "2027-01-02T06:28:34.898Z"
     },
     {
       "listingId": "aqua-imports:98033",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Turquoise Rainbow (Melanotaenia lacustris)",
-      "lastCheckedAt": "2027-01-01T07:03:03.261Z"
+      "lastCheckedAt": "2027-01-02T06:28:55.057Z"
     },
     {
       "listingId": "nu-aqua-shop:10324060111164",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Turquoise Rainbow - M/L",
-      "lastCheckedAt": "2027-01-01T07:02:42.100Z"
+      "lastCheckedAt": "2027-01-02T06:28:17.815Z"
     }
   ],
   "events": [
@@ -701,6 +701,96 @@
       "confirmedSameUntil": "2026-12-24T06:16:02.955Z",
       "listingId": "nu-aqua-shop:10324060111164",
       "storeSlug": "nu-aqua-shop"
+    },
+    {
+      "observedAt": "2027-01-02T06:26:27.455Z",
+      "price": 11.82,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "32422157582417",
+          "label": "Medium",
+          "price": 11.82,
+          "available": true
+        },
+        {
+          "id": "32422157615185",
+          "label": "Small",
+          "price": 5.03,
+          "available": false
+        },
+        {
+          "id": "44666817839403",
+          "label": "Large",
+          "price": 15.03,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2027-01-01T07:01:39.854Z",
+      "listingId": "aquarium-fish:6007396422",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2027-01-02T06:26:59.745Z",
+      "price": 14.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "45611829297459",
+          "label": "1-2\" Unsexed",
+          "price": 12.99,
+          "available": false
+        },
+        {
+          "id": "45611829330227",
+          "label": "2-3” Unsexed",
+          "price": 14.99,
+          "available": true
+        },
+        {
+          "id": "45611829362995",
+          "label": "3-4\" Unsexed",
+          "price": 19.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2027-01-01T07:01:57.642Z",
+      "listingId": "imperial-tropicals:8398019297587",
+      "storeSlug": "imperial-tropicals"
+    },
+    {
+      "observedAt": "2027-01-02T06:28:55.057Z",
+      "price": 8.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "98033",
+          "label": "Default",
+          "price": 8.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2027-01-01T07:03:03.261Z",
+      "listingId": "aqua-imports:98033",
+      "storeSlug": "aqua-imports"
     }
   ]
 }

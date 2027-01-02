@@ -8,14 +8,14 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Coral Hogfish",
-      "lastCheckedAt": "2027-01-01T07:01:39.854Z"
+      "lastCheckedAt": "2027-01-02T06:26:27.455Z"
     },
     {
       "listingId": "aqua-imports:131606",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Eclipse Hogfish (Bodianus mesothorax)",
-      "lastCheckedAt": "2027-01-01T07:03:03.261Z"
+      "lastCheckedAt": "2027-01-02T06:28:55.057Z"
     }
   ],
   "events": [
@@ -237,6 +237,40 @@
         "price",
         "variants"
       ],
+      "listingId": "aquarium-fish:9258825100",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2027-01-02T06:26:27.455Z",
+      "price": 66.19,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "32267646664785",
+          "label": "Small (1.5-2\")",
+          "price": 66.19,
+          "available": true
+        },
+        {
+          "id": "32267646632017",
+          "label": "Medium (2-3.5\")",
+          "price": 104.99,
+          "available": true
+        },
+        {
+          "id": "51420571828523",
+          "label": "Large (3.5-5\")",
+          "price": 131.59,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2027-01-01T07:01:39.854Z",
       "listingId": "aquarium-fish:9258825100",
       "storeSlug": "aquarium-fish"
     }

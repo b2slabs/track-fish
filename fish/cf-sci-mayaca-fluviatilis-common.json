@@ -8,35 +8,35 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Mayaca Fluviatilis",
-      "lastCheckedAt": "2027-01-01T07:02:11.902Z"
+      "lastCheckedAt": "2027-01-02T06:27:24.815Z"
     },
     {
       "listingId": "glass-aqua:7481395576918",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Mayaca Fluviatilis",
-      "lastCheckedAt": "2027-01-01T07:02:27.610Z"
+      "lastCheckedAt": "2027-01-02T06:27:52.688Z"
     },
     {
       "listingId": "shrimpy-business:9488872210722",
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Mayaca Fluviatilis",
-      "lastCheckedAt": "2027-01-01T07:01:25.771Z"
+      "lastCheckedAt": "2027-01-02T06:26:02.093Z"
     },
     {
       "listingId": "daku-aquatics:9425468948698",
       "storeSlug": "daku-aquatics",
       "storeName": "Daku Aquatics",
       "commonName": "Mayaca Fluviatilis",
-      "lastCheckedAt": "2027-01-01T07:02:10.183Z"
+      "lastCheckedAt": "2027-01-02T06:27:22.047Z"
     },
     {
       "listingId": "nu-aqua-shop:10006358360380",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Mayaca Fluviatilis",
-      "lastCheckedAt": "2027-01-01T07:02:42.100Z"
+      "lastCheckedAt": "2027-01-02T06:28:17.815Z"
     }
   ],
   "events": [
@@ -546,6 +546,61 @@
       "confirmedSameUntil": "2026-12-31T06:31:05.277Z",
       "listingId": "buce-plant:28995616781",
       "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2027-01-02T06:27:24.815Z",
+      "price": 7.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "199466450957",
+          "label": "Lead Bunch",
+          "price": 7.99,
+          "available": false
+        },
+        {
+          "id": "12396650430545",
+          "label": "3 Bunches + 1 Free",
+          "price": 23.97,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "listingId": "buce-plant:28995616781",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2027-01-02T06:27:52.688Z",
+      "price": 11.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "45790493605974",
+          "label": "Bunch",
+          "price": 7.99,
+          "available": false
+        },
+        {
+          "id": "45790493638742",
+          "label": "UNS Tissue Culture",
+          "price": 11.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2027-01-01T07:02:27.610Z",
+      "listingId": "glass-aqua:7481395576918",
+      "storeSlug": "glass-aqua"
     }
   ]
 }

@@ -8,28 +8,28 @@
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Zebrina Pike Fish (Crenicichla zebrina)",
-      "lastCheckedAt": "2027-01-01T07:01:02.539Z"
+      "lastCheckedAt": "2027-01-02T06:25:21.081Z"
     },
     {
       "listingId": "aquarium-fish:223105187865",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Zebrina Pike Cichlid",
-      "lastCheckedAt": "2027-01-01T07:01:39.854Z"
+      "lastCheckedAt": "2027-01-02T06:26:27.455Z"
     },
     {
       "listingId": "imperial-tropicals:8547955015987",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Zebra Pike Cichlid (Crenicichla zebrina)",
-      "lastCheckedAt": "2027-01-01T07:01:57.642Z"
+      "lastCheckedAt": "2027-01-02T06:26:59.745Z"
     },
     {
       "listingId": "aqua-imports:37739+71760",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Percna Pike Cichlid (Lugubria percna)",
-      "lastCheckedAt": "2027-01-01T07:03:03.261Z"
+      "lastCheckedAt": "2027-01-02T06:28:55.057Z"
     },
     {
       "listingId": "nationwide-aquatics-usa:8620125683865",
@@ -37,6 +37,13 @@
       "storeName": "Nationwide Aquatics USA",
       "commonName": "Zebra Pike Cichlid (Crenicichla zebrina)",
       "lastCheckedAt": "2026-03-26T03:00:00.000Z"
+    },
+    {
+      "listingId": "nationwide-aquatics-usa:15650552873113",
+      "storeSlug": "nationwide-aquatics-usa",
+      "storeName": "Nationwide Aquatics USA",
+      "commonName": "Zebra Pike Cichlid (Crenicichla zebrina)",
+      "lastCheckedAt": "2027-01-02T06:25:58.242Z"
     }
   ],
   "events": [
@@ -533,6 +540,48 @@
         "price",
         "variants"
       ],
+      "listingId": "aquarium-fish:223105187865",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2027-01-02T06:25:58.242Z",
+      "price": 99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "68708951457945",
+          "label": "Title",
+          "price": 99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "first-observed"
+      ],
+      "listingId": "nationwide-aquatics-usa:15650552873113",
+      "storeSlug": "nationwide-aquatics-usa"
+    },
+    {
+      "observedAt": "2027-01-02T06:26:27.455Z",
+      "price": 173.19,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "1708456214553",
+          "label": "Title",
+          "price": 173.19,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2027-01-01T07:01:39.854Z",
       "listingId": "aquarium-fish:223105187865",
       "storeSlug": "aquarium-fish"
     }

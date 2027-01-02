@@ -8,14 +8,14 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Regal Angelfish",
-      "lastCheckedAt": "2027-01-01T07:01:39.854Z"
+      "lastCheckedAt": "2027-01-02T06:26:27.455Z"
     },
     {
       "listingId": "aqua-imports:85287",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Regal Angelfish",
-      "lastCheckedAt": "2027-01-01T07:03:03.261Z"
+      "lastCheckedAt": "2027-01-02T06:28:55.057Z"
     }
   ],
   "events": [
@@ -273,6 +273,46 @@
         "price",
         "variants"
       ],
+      "listingId": "aquarium-fish:7807012550",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2027-01-02T06:26:27.455Z",
+      "price": 327.89,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "25254937606",
+          "label": "Red Sea / Medium (3-4\")",
+          "price": 394.59,
+          "available": false
+        },
+        {
+          "id": "761683279897",
+          "label": "Red Sea / Large (4-5\")",
+          "price": 460.19,
+          "available": true
+        },
+        {
+          "id": "51338716184875",
+          "label": "Indo-Pacific / Medium (3-4\")",
+          "price": 327.89,
+          "available": true
+        },
+        {
+          "id": "51338716217643",
+          "label": "Indo-Pacific / Large (4-5\")",
+          "price": 350.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2027-01-01T07:01:39.854Z",
       "listingId": "aquarium-fish:7807012550",
       "storeSlug": "aquarium-fish"
     }

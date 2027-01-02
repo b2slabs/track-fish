@@ -8,21 +8,21 @@
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Silver Dollar (Metynnis argenteus)",
-      "lastCheckedAt": "2027-01-01T07:01:02.539Z"
+      "lastCheckedAt": "2027-01-02T06:25:21.081Z"
     },
     {
       "listingId": "aquarium-fish:10925318732",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Silver Dollar",
-      "lastCheckedAt": "2027-01-01T07:01:39.854Z"
+      "lastCheckedAt": "2027-01-02T06:26:27.455Z"
     },
     {
       "listingId": "imperial-tropicals:8398123761971",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Silver Dollar (Metynnis hypsauchen)",
-      "lastCheckedAt": "2027-01-01T07:01:57.642Z"
+      "lastCheckedAt": "2027-01-02T06:26:59.745Z"
     }
   ],
   "events": [
@@ -590,6 +590,28 @@
       "confirmedSameUntil": "2026-12-30T09:45:16.455Z",
       "listingId": "imperial-tropicals:8398123761971",
       "storeSlug": "imperial-tropicals"
+    },
+    {
+      "observedAt": "2027-01-02T06:26:27.455Z",
+      "price": 18.19,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "40811142028",
+          "label": "Title",
+          "price": 18.19,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2027-01-01T07:01:39.854Z",
+      "listingId": "aquarium-fish:10925318732",
+      "storeSlug": "aquarium-fish"
     }
   ]
 }

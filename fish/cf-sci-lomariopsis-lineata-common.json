@@ -8,35 +8,35 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Subwassertang",
-      "lastCheckedAt": "2027-01-01T07:02:11.902Z"
+      "lastCheckedAt": "2027-01-02T06:27:24.815Z"
     },
     {
       "listingId": "ck-fish-world:8733719298263",
       "storeSlug": "ck-fish-world",
       "storeName": "CK Fish World",
       "commonName": "Subwassertang (Golfball)",
-      "lastCheckedAt": "2027-01-01T07:01:19.544Z"
+      "lastCheckedAt": "2027-01-02T06:25:51.591Z"
     },
     {
       "listingId": "shrimpy-business:9893161894178",
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Subwassertang",
-      "lastCheckedAt": "2027-01-01T07:01:25.771Z"
+      "lastCheckedAt": "2027-01-02T06:26:02.093Z"
     },
     {
       "listingId": "flip-aquatics:11309337476",
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Subwassertang",
-      "lastCheckedAt": "2027-01-01T07:01:30.278Z"
+      "lastCheckedAt": "2027-01-02T06:26:10.100Z"
     },
     {
       "listingId": "daku-aquatics:8741028036826",
       "storeSlug": "daku-aquatics",
       "storeName": "Daku Aquatics",
       "commonName": "Subwassertang",
-      "lastCheckedAt": "2027-01-01T07:02:10.183Z"
+      "lastCheckedAt": "2027-01-02T06:27:22.047Z"
     }
   ],
   "events": [
@@ -3055,6 +3055,56 @@
       "confirmedSameUntil": "2026-12-31T06:29:50.703Z",
       "listingId": "flip-aquatics:11309337476",
       "storeSlug": "flip-aquatics"
+    },
+    {
+      "observedAt": "2027-01-02T06:26:10.100Z",
+      "price": 9.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "40760392155238",
+          "label": "Cup Portion",
+          "price": 9.99,
+          "available": false
+        },
+        {
+          "id": "40760392188006",
+          "label": "3x3 Mat",
+          "price": 14.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "available",
+        "variants"
+      ],
+      "listingId": "flip-aquatics:11309337476",
+      "storeSlug": "flip-aquatics"
+    },
+    {
+      "observedAt": "2027-01-02T06:27:22.047Z",
+      "price": 9.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "46043827011802",
+          "label": "Title",
+          "price": 9.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "available",
+        "variants"
+      ],
+      "confirmedSameUntil": "2027-01-01T07:02:10.183Z",
+      "listingId": "daku-aquatics:8741028036826",
+      "storeSlug": "daku-aquatics"
     }
   ]
 }

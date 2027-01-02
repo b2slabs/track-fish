@@ -8,14 +8,14 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Humu Triggerfish",
-      "lastCheckedAt": "2027-01-01T07:01:39.854Z"
+      "lastCheckedAt": "2027-01-02T06:26:27.455Z"
     },
     {
       "listingId": "aqua-imports:89347",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Picasso Triggerfish (Rhinecanthus aculeatus)",
-      "lastCheckedAt": "2027-01-01T07:03:03.261Z"
+      "lastCheckedAt": "2027-01-02T06:28:55.057Z"
     }
   ],
   "events": [
@@ -360,6 +360,40 @@
         "price",
         "variants"
       ],
+      "listingId": "aquarium-fish:10072942084395",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2027-01-02T06:26:27.455Z",
+      "price": 37.22,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "51231773458731",
+          "label": "Small (1-2\")",
+          "price": 37.22,
+          "available": true
+        },
+        {
+          "id": "51231773524267",
+          "label": "Medium (2-3\")",
+          "price": 54.65,
+          "available": true
+        },
+        {
+          "id": "51231773589803",
+          "label": "Large (3-5\")",
+          "price": 100.55,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2027-01-01T07:01:39.854Z",
       "listingId": "aquarium-fish:10072942084395",
       "storeSlug": "aquarium-fish"
     }

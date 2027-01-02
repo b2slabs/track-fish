@@ -8,21 +8,21 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Veil Tail Angelfish",
-      "lastCheckedAt": "2027-01-01T07:01:39.854Z"
+      "lastCheckedAt": "2027-01-02T06:26:27.455Z"
     },
     {
       "listingId": "imperial-tropicals:8397983711539+8547955179827",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Assorted Veil-Tail Angelfish (Pterophyllum scalare)",
-      "lastCheckedAt": "2027-01-01T07:01:57.642Z"
+      "lastCheckedAt": "2027-01-02T06:26:59.745Z"
     },
     {
       "listingId": "aqua-imports:116271",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Veiltail Angelfish (Pterophyllum scalare)",
-      "lastCheckedAt": "2027-01-01T07:03:03.261Z"
+      "lastCheckedAt": "2027-01-02T06:28:55.057Z"
     }
   ],
   "events": [
@@ -753,6 +753,46 @@
         "price",
         "variants"
       ],
+      "listingId": "aquarium-fish:5993627846",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2027-01-02T06:26:27.455Z",
+      "price": 27.69,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "18968669126",
+          "label": "Medium",
+          "price": 27.69,
+          "available": true
+        },
+        {
+          "id": "8657526030455",
+          "label": "Jumbo",
+          "price": 63.69,
+          "available": false
+        },
+        {
+          "id": "49066594697515",
+          "label": "Small",
+          "price": 19.19,
+          "available": false
+        },
+        {
+          "id": "49066601382187",
+          "label": "Large",
+          "price": 36.89,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2027-01-01T07:01:39.854Z",
       "listingId": "aquarium-fish:5993627846",
       "storeSlug": "aquarium-fish"
     }

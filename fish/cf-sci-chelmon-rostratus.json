@@ -8,14 +8,14 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Copperband Butterflyfish",
-      "lastCheckedAt": "2027-01-01T07:01:39.854Z"
+      "lastCheckedAt": "2027-01-02T06:26:27.455Z"
     },
     {
       "listingId": "aqua-imports:85072",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Copperband Butterfly (Chelmon rostratus)",
-      "lastCheckedAt": "2027-01-01T07:03:03.261Z"
+      "lastCheckedAt": "2027-01-02T06:28:55.057Z"
     }
   ],
   "events": [
@@ -301,6 +301,40 @@
         "price",
         "variants"
       ],
+      "listingId": "aquarium-fish:8843635084",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2027-01-02T06:26:27.455Z",
+      "price": 105.29,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "51326789550379",
+          "label": "Small/Medium (2-2.5\")",
+          "price": 105.29,
+          "available": true
+        },
+        {
+          "id": "30518227788",
+          "label": "Medium (2.5-4\")",
+          "price": 152.39,
+          "available": true
+        },
+        {
+          "id": "51326786961707",
+          "label": "Large (4-6\")",
+          "price": 175.59,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2027-01-01T07:01:39.854Z",
       "listingId": "aquarium-fish:8843635084",
       "storeSlug": "aquarium-fish"
     }

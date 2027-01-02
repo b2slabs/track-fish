@@ -15,35 +15,35 @@
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Glossostigma",
-      "lastCheckedAt": "2027-01-01T07:01:30.278Z"
+      "lastCheckedAt": "2027-01-02T06:26:10.100Z"
     },
     {
       "listingId": "glass-aqua:11277472199",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Glossostigma Elatinoides",
-      "lastCheckedAt": "2027-01-01T07:02:27.610Z"
+      "lastCheckedAt": "2027-01-02T06:27:52.688Z"
     },
     {
       "listingId": "aquarium-fish:10106554122539+6260537222",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Glossostigma",
-      "lastCheckedAt": "2027-01-01T07:01:39.854Z"
+      "lastCheckedAt": "2027-01-02T06:26:27.455Z"
     },
     {
       "listingId": "buce-plant:2843554578513+8554729613+9625843469",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Glossostigma Elatinoides",
-      "lastCheckedAt": "2027-01-01T07:02:11.902Z"
+      "lastCheckedAt": "2027-01-02T06:27:24.815Z"
     },
     {
       "listingId": "aqua-imports:70884",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Glossostigma (Glossostigma elatinoides)",
-      "lastCheckedAt": "2027-01-01T07:03:03.261Z"
+      "lastCheckedAt": "2027-01-02T06:28:55.057Z"
     }
   ],
   "events": [
@@ -507,6 +507,34 @@
       ],
       "listingId": "buce-plant:2843554578513+8554729613+9625843469",
       "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2027-01-02T06:26:27.455Z",
+      "price": 8.39,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "51386927186219",
+          "label": "Each",
+          "price": 12.29,
+          "available": false
+        },
+        {
+          "id": "19809607366",
+          "label": "Glossostigma",
+          "price": 8.39,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2027-01-01T07:01:39.854Z",
+      "listingId": "aquarium-fish:10106554122539+6260537222",
+      "storeSlug": "aquarium-fish"
     }
   ]
 }

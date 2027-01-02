@@ -8,21 +8,21 @@
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "Diamond Tetra",
-      "lastCheckedAt": "2027-01-01T07:01:11.860Z"
+      "lastCheckedAt": "2027-01-02T06:25:37.737Z"
     },
     {
       "listingId": "global-exoticquatics:8322223866048",
       "storeSlug": "global-exoticquatics",
       "storeName": "Global Exoticquatics",
       "commonName": "Diamond Tetra",
-      "lastCheckedAt": "2027-01-01T07:02:37.370Z"
+      "lastCheckedAt": "2027-01-02T06:28:09.796Z"
     },
     {
       "listingId": "nu-aqua-shop:10006315434300",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Diamond Tetra",
-      "lastCheckedAt": "2027-01-01T07:02:42.100Z"
+      "lastCheckedAt": "2027-01-02T06:28:17.815Z"
     },
     {
       "listingId": "aquatic-arts:4868873977942",
@@ -36,28 +36,28 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Diamond Tetra",
-      "lastCheckedAt": "2027-01-01T07:01:39.854Z"
+      "lastCheckedAt": "2027-01-02T06:26:27.455Z"
     },
     {
       "listingId": "imperial-tropicals:8397986365747",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Diamond Tetra (Moenkhausia pittieri)",
-      "lastCheckedAt": "2027-01-01T07:01:57.642Z"
+      "lastCheckedAt": "2027-01-02T06:26:59.745Z"
     },
     {
       "listingId": "dans-fish:10127097561386",
       "storeSlug": "dans-fish",
       "storeName": "Dan's Fish",
       "commonName": "Diamond Tetra",
-      "lastCheckedAt": "2027-01-01T07:02:51.670Z"
+      "lastCheckedAt": "2027-01-02T06:28:34.898Z"
     },
     {
       "listingId": "aqua-imports:112589",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Diamond Tetra (Moenkhausia pittieri)",
-      "lastCheckedAt": "2027-01-01T07:03:03.261Z"
+      "lastCheckedAt": "2027-01-02T06:28:55.057Z"
     }
   ],
   "events": [
@@ -1919,6 +1919,73 @@
       "type": "change",
       "changedFields": [
         "available",
+        "variants"
+      ],
+      "listingId": "imperial-tropicals:8397986365747",
+      "storeSlug": "imperial-tropicals"
+    },
+    {
+      "observedAt": "2027-01-02T06:26:27.455Z",
+      "price": 7.59,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "32601749979217",
+          "label": "Medium",
+          "price": 7.59,
+          "available": false
+        },
+        {
+          "id": "32601750011985",
+          "label": "Large",
+          "price": 9.79,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2027-01-01T07:01:39.854Z",
+      "listingId": "aquarium-fish:4853009478",
+      "storeSlug": "aquarium-fish"
+    },
+    {
+      "observedAt": "2027-01-02T06:26:59.745Z",
+      "price": 14.99,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "45611750195507",
+          "label": "(3 Pack) 1-2\" Unsexed",
+          "price": 14.99,
+          "available": false
+        },
+        {
+          "id": "50258203083059",
+          "label": "(10 Pack) 1-2\" Unsexed",
+          "price": 39.99,
+          "available": false
+        },
+        {
+          "id": "68148386431283",
+          "label": "(3 Pack) 0.5-1\" Unsexed Casuarito",
+          "price": 29.99,
+          "available": false
+        },
+        {
+          "id": "68148389380403",
+          "label": "(10 Pack) 0.5-1\" Unsexed Casuarito",
+          "price": 89.99,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
         "variants"
       ],
       "listingId": "imperial-tropicals:8397986365747",

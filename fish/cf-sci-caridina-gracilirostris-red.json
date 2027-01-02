@@ -15,14 +15,14 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Rudolf the Red Nose Shrimp",
-      "lastCheckedAt": "2027-01-01T07:01:39.854Z"
+      "lastCheckedAt": "2027-01-02T06:26:27.455Z"
     },
     {
       "listingId": "buce-plant:7552032866504",
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Red Nose Shrimp",
-      "lastCheckedAt": "2027-01-01T07:02:11.902Z"
+      "lastCheckedAt": "2027-01-02T06:27:24.815Z"
     }
   ],
   "events": [
@@ -291,6 +291,28 @@
       ],
       "listingId": "buce-plant:7552032866504",
       "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2027-01-02T06:26:27.455Z",
+      "price": 9.79,
+      "currency": "USD",
+      "available": false,
+      "variants": [
+        {
+          "id": "12849440325702",
+          "label": "Title",
+          "price": 9.79,
+          "available": false
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2027-01-01T07:01:39.854Z",
+      "listingId": "aquarium-fish:1457654825030",
+      "storeSlug": "aquarium-fish"
     }
   ]
 }

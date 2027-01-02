@@ -8,42 +8,42 @@
       "storeSlug": "monster-aquarium",
       "storeName": "Monster Aquarium",
       "commonName": "Fiji Red Discus (Symphysodon aequifasciatus)",
-      "lastCheckedAt": "2027-01-01T07:01:02.539Z"
+      "lastCheckedAt": "2027-01-02T06:25:21.081Z"
     },
     {
       "listingId": "aquahuna:15236562714699+15280490217547",
       "storeSlug": "aquahuna",
       "storeName": "AquaHuna",
       "commonName": "Red Melon Discus",
-      "lastCheckedAt": "2027-01-01T07:01:11.860Z"
+      "lastCheckedAt": "2027-01-02T06:25:37.737Z"
     },
     {
       "listingId": "aquarium-fish:6189870982+9240533452",
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Red Marlboro Discus",
-      "lastCheckedAt": "2027-01-01T07:01:39.854Z"
+      "lastCheckedAt": "2027-01-02T06:26:27.455Z"
     },
     {
       "listingId": "aqua-imports:130303+39156+70070+80605",
       "storeSlug": "aqua-imports",
       "storeName": "Aqua Imports",
       "commonName": "Red Alenquer Discus (Symphysodon aequifasciatus)",
-      "lastCheckedAt": "2027-01-01T07:03:03.261Z"
+      "lastCheckedAt": "2027-01-02T06:28:55.057Z"
     },
     {
       "listingId": "imperial-tropicals:8398137557299+8398137688371",
       "storeSlug": "imperial-tropicals",
       "storeName": "Imperial Tropicals",
       "commonName": "Marlboro Red Discus (Symphysodon aequifasciata)",
-      "lastCheckedAt": "2027-01-01T07:01:57.642Z"
+      "lastCheckedAt": "2027-01-02T06:26:59.745Z"
     },
     {
       "listingId": "global-exoticquatics:10249365782720+10332458221760",
       "storeSlug": "global-exoticquatics",
       "storeName": "Global Exoticquatics",
       "commonName": "Red Alenquer Discus",
-      "lastCheckedAt": "2027-01-01T07:02:37.370Z"
+      "lastCheckedAt": "2027-01-02T06:28:09.796Z"
     }
   ],
   "events": [
@@ -1305,6 +1305,58 @@
       "confirmedSameUntil": "2026-12-28T06:44:08.028Z",
       "listingId": "monster-aquarium:6967217553617+7032808964305+7032809455825+7032809586897+7032809685201+7097590317265+7424884375761",
       "storeSlug": "monster-aquarium"
+    },
+    {
+      "observedAt": "2027-01-02T06:26:27.455Z",
+      "price": 75.79,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "39544943214673",
+          "label": "Medium (1.5-2\")",
+          "price": 86.59,
+          "available": false
+        },
+        {
+          "id": "32019209932",
+          "label": "Large (2.5-3\")",
+          "price": 97.39,
+          "available": false
+        },
+        {
+          "id": "12633358532678",
+          "label": "Extra Large (4\")",
+          "price": 162.29,
+          "available": false
+        },
+        {
+          "id": "19603260166",
+          "label": "X-Large (4\")",
+          "price": 140.69,
+          "available": false
+        },
+        {
+          "id": "12633098813510",
+          "label": "Large (2.5-3\")",
+          "price": 97.39,
+          "available": true
+        },
+        {
+          "id": "39544979750993",
+          "label": "Medium (1.5-2\")",
+          "price": 75.79,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2027-01-01T07:01:39.854Z",
+      "listingId": "aquarium-fish:6189870982+9240533452",
+      "storeSlug": "aquarium-fish"
     }
   ]
 }

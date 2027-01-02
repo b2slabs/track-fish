@@ -15,28 +15,28 @@
       "storeSlug": "aquarium-fish",
       "storeName": "AquariumFish.com",
       "commonName": "Emerald Brochis Cory",
-      "lastCheckedAt": "2027-01-01T07:01:39.854Z"
+      "lastCheckedAt": "2027-01-02T06:26:27.455Z"
     },
     {
       "listingId": "nu-aqua-shop:10160059285820",
       "storeSlug": "nu-aqua-shop",
       "storeName": "NU Aqua Shop",
       "commonName": "Emerald Brochis Cory",
-      "lastCheckedAt": "2027-01-01T07:02:42.100Z"
+      "lastCheckedAt": "2027-01-02T06:28:17.815Z"
     },
     {
       "listingId": "shrimpy-business:9377531724066",
       "storeSlug": "shrimpy-business",
       "storeName": "Shrimpy Business",
       "commonName": "Emerald Brochis Corydoras (Tank-Bred)",
-      "lastCheckedAt": "2027-01-01T07:01:25.771Z"
+      "lastCheckedAt": "2027-01-02T06:26:02.093Z"
     },
     {
       "listingId": "flip-aquatics:7161656901734",
       "storeSlug": "flip-aquatics",
       "storeName": "Flip Aquatics",
       "commonName": "Emerald Cory | Corydoras splendens",
-      "lastCheckedAt": "2027-01-01T07:01:30.278Z"
+      "lastCheckedAt": "2027-01-02T06:26:10.100Z"
     }
   ],
   "events": [
@@ -1042,6 +1042,40 @@
       "confirmedSameUntil": "2026-12-31T06:29:50.703Z",
       "listingId": "flip-aquatics:7161656901734",
       "storeSlug": "flip-aquatics"
+    },
+    {
+      "observedAt": "2027-01-02T06:26:27.455Z",
+      "price": 10.19,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "32538895253585",
+          "label": "Small",
+          "price": 10.19,
+          "available": true
+        },
+        {
+          "id": "32538895286353",
+          "label": "Medium",
+          "price": 13.59,
+          "available": false
+        },
+        {
+          "id": "32538895319121",
+          "label": "Large",
+          "price": 16.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2027-01-01T07:01:39.854Z",
+      "listingId": "aquarium-fish:6319031174",
+      "storeSlug": "aquarium-fish"
     }
   ]
 }

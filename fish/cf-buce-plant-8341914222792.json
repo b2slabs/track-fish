@@ -8,14 +8,14 @@
       "storeSlug": "buce-plant",
       "storeName": "Buce Plant",
       "commonName": "Jade Rhino Stone",
-      "lastCheckedAt": "2027-01-01T07:02:11.902Z"
+      "lastCheckedAt": "2027-01-02T06:27:24.815Z"
     },
     {
       "listingId": "glass-aqua:8034665267286",
       "storeSlug": "glass-aqua",
       "storeName": "Glass Aqua",
       "commonName": "Jade Rhino Stone",
-      "lastCheckedAt": "2027-01-01T07:02:27.610Z"
+      "lastCheckedAt": "2027-01-02T06:27:52.688Z"
     }
   ],
   "events": [
@@ -125,6 +125,62 @@
       ],
       "listingId": "buce-plant:8341914222792",
       "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2027-01-02T06:27:24.815Z",
+      "price": 104.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "45210763395272",
+          "label": "10LB PACK",
+          "price": 47.99,
+          "available": false
+        },
+        {
+          "id": "45210762772680",
+          "label": "30LB PACK",
+          "price": 104.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2027-01-01T07:02:11.902Z",
+      "listingId": "buce-plant:8341914222792",
+      "storeSlug": "buce-plant"
+    },
+    {
+      "observedAt": "2027-01-02T06:27:52.688Z",
+      "price": 104.99,
+      "currency": "USD",
+      "available": true,
+      "variants": [
+        {
+          "id": "45720611389526",
+          "label": "10LB",
+          "price": 47.99,
+          "available": false
+        },
+        {
+          "id": "45720611422294",
+          "label": "30LB",
+          "price": 104.99,
+          "available": true
+        }
+      ],
+      "type": "change",
+      "changedFields": [
+        "price",
+        "variants"
+      ],
+      "confirmedSameUntil": "2027-01-01T07:02:27.610Z",
+      "listingId": "glass-aqua:8034665267286",
+      "storeSlug": "glass-aqua"
     }
   ]
 }
